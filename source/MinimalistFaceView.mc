@@ -8,7 +8,22 @@ import Toybox.Time.Gregorian;
 class MinimalistFaceView extends WatchUi.WatchFace {
 
     private const COLOR_BG = 0x000000;
-    private var isSleeping = false; 
+    private var isSleeping = false;
+
+    // Last rendered values: skip redraws when nothing visible changed
+    private var lastTime = null;
+    private var lastDate = null;
+    private var lastBattery = null;
+    private var batteryStr = "";
+
+    // Battery is polled at most once per minute
+    private var batteryPct = -1;
+    private var batteryMinute = -1;
+
+    // Cached layout references (avoid findDrawableById every tick)
+    private var timeLabel = null;
+    private var dateLabel = null;
+    private var batteryLabel = null;
 
     function initialize() {
         WatchFace.initialize();
@@ -19,31 +34,54 @@ class MinimalistFaceView extends WatchUi.WatchFace {
         setLayout(Rez.Layouts.WatchFace(dc));
     }
 
-    function onShow() as Void {}
+    function onShow() as Void {
+        // Force a full repaint whenever the face is shown
+        invalidateCache();
+    }
 
     function onEnterSleep() as Void {
         isSleeping = true;
-        WatchUi.requestUpdate(); 
+        WatchUi.requestUpdate();
     }
 
     function onExitSleep() as Void {
         isSleeping = false;
-        WatchUi.requestUpdate(); 
+        invalidateCache();
+        WatchUi.requestUpdate();
     }
 
     function onHide() as Void {}
 
+    // Forget the rendered state so the next tick repaints (e.g. after wake)
+    function invalidateCache() as Void {
+        lastTime = null;
+        lastDate = null;
+        lastBattery = null;
+        batteryPct = -1;
+        batteryMinute = -1;
+    }
+
+    // Fetch the XML labels once and reuse them (findDrawableById walks the tree)
+    function bindLabels() as Void {
+        if (timeLabel == null) {
+            timeLabel = View.findDrawableById("HoursAndMinutes") as Text;
+            dateLabel = View.findDrawableById("Date") as Text;
+            batteryLabel = View.findDrawableById("Battery") as Text;
+        }
+    }
+
     // 2. Main execution loop using the Layout tree
     function onUpdate(dc as Dc) as Void {
-        // Background - Clear display to solid black
-        dc.setColor(COLOR_BG, COLOR_BG);
-        dc.clear();
-
         // ── SLEEP MODE CHECK ─────────────────────────────────
         // Returns empty, bypassing text population if sleeping
         if (isSleeping) {
-            return; 
+            dc.setColor(COLOR_BG, COLOR_BG);
+            dc.clear();
+            return;
         }
+
+        // Fetch the XML labels once and reuse them
+        bindLabels();
 
         // ── AWAKE DATA CALCULATIONS ──────────────────────────
         var clockTime = System.getClockTime();
@@ -59,7 +97,7 @@ class MinimalistFaceView extends WatchUi.WatchFace {
         var timeStr = hours.format("%02d") + ":" + clockTime.min.format("%02d");
 
         // Calculate Date: <daycode>.<month>.<day>.<yy>
-                // e.g. Saturday 12 Dec 2026 -> Sa.12.12.26
+        // e.g. Saturday 12 Dec 2026 -> Sa.12.12.26
         var greg = Gregorian.info(now, Time.FORMAT_SHORT);
         var dow = greg.day_of_week;          // 1 = Sunday ... 7 = Saturday
         var dom = greg.day;
@@ -76,34 +114,57 @@ class MinimalistFaceView extends WatchUi.WatchFace {
         var dateStr = dayCode + "." + mon.format("%02d") + "." + dom.format("%02d") + "." + (yr % 100).format("%02d");
 
         // Calculate Battery: 10 characters, one per 10%
-                var sysStats = System.getSystemStats();
-                var batteryPct = sysStats.battery.toNumber();
-                var filledBars = Math.ceil(batteryPct / 10);
-                if (filledBars < 0) { filledBars = 0; }
-                if (filledBars > 10) { filledBars = 10; }
+        // Read the system stats at most once per minute
+        if (batteryPct < 0 || clockTime.min != batteryMinute) {
+            batteryPct = System.getSystemStats().battery.toNumber();
+            batteryMinute = clockTime.min;
 
-                // Battery as 10 characters: | for filled, . for empty
-                var batteryStr = "";
-                for (var i = 0; i < 10; i++) {
-                    if (i < filledBars) {
-                        batteryStr = batteryStr + "|";
-                    } else {
-                        batteryStr = batteryStr + ".";
-                    }
+            var filledBars = Math.ceil(batteryPct / 10);
+            if (filledBars < 0) { filledBars = 0; }
+            if (filledBars > 10) { filledBars = 10; }
+
+            // Battery as 10 characters: | for filled, . for empty
+            batteryStr = "";
+            for (var i = 0; i < 10; i++) {
+                if (i < filledBars) {
+                    batteryStr = batteryStr + "|";
+                } else {
+                    batteryStr = batteryStr + ".";
                 }
+            }
+        }
 
-        // ── BIND STRINGS TO LAYOUT LABELS ─────────────────────
-        // Fetch labels by their unique XML element ID and inject computed values
-        var timeLabel    = View.findDrawableById("HoursAndMinutes") as Text;
-        var dateLabel    = View.findDrawableById("Date") as Text;
-        var batteryLabel = View.findDrawableById("Battery") as Text;
+        // ── SKIP REDRAW WHEN NOTHING CHANGED ─────────────────
+        // Time changes once a minute, date once a day, battery rarely.
+        // Leave the last frame on screen otherwise.
+        if (timeStr == lastTime && dateStr == lastDate && batteryStr == lastBattery) {
+            return;
+        }
 
-        if (timeLabel != null) {    timeLabel.setText(timeStr); }
-        if (dateLabel != null) {    dateLabel.setText(dateStr); }
-        if (batteryLabel != null) { batteryLabel.setText(batteryStr); }
+        var oldTime    = lastTime;
+        var oldDate    = lastDate;
+        var oldBattery = lastBattery;
+
+        lastTime = timeStr;
+        lastDate = dateStr;
+        lastBattery = batteryStr;
+
+        // ── RENDER ONLY WHAT CHANGED ─────────────────────────
+        dc.setColor(COLOR_BG, COLOR_BG);
+        dc.clear();
+
+        if (timeLabel != null && timeStr != oldTime) {
+            timeLabel.setText(timeStr);
+        }
+        if (dateLabel != null && dateStr != oldDate) {
+            dateLabel.setText(dateStr);
+        }
+        if (batteryLabel != null && batteryStr != oldBattery) {
+            batteryLabel.setText(batteryStr);
+        }
 
         // ── EXECUTE LAYOUT RENDER ────────────────────────────
         // Calls parent framework to draw XML labels with specified alignments automatically
         View.onUpdate(dc);
-            }
-        }
+    }
+}
