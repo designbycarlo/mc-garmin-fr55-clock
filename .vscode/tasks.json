@@ -1,0 +1,53 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build: Forerunner 55",
+      "type": "shell",
+      "command": "monkeyc",
+      "args": [
+        "-f", "monkey.jungle",
+        "-o", "bin/MinimalistFace.prg",
+        "-d", "fr55",
+        "-y", "developer_key.der"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [],
+      "detail": "Compile the watch face for Forerunner 55"
+    },
+    {
+      "label": "Run: Simulator (fr55)",
+      "type": "shell",
+      "command": "monkeydoapp",
+      "args": [
+        "-d", "fr55",
+        "-f", "bin/MinimalistFace.prg"
+      ],
+      "dependsOn": "Build: Forerunner 55",
+      "group": "test",
+      "problemMatcher": [],
+      "detail": "Launch the watch face in the Garmin simulator"
+    },
+    {
+      "label": "Build & Run: Forerunner 55",
+      "type": "shell",
+      "command": "monkeyc",
+      "args": [
+        "-f", "monkey.jungle",
+        "-o", "bin/MinimalistFace.prg",
+        "-d", "fr55",
+        "-y", "developer_key.der",
+        "-r"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": false
+      },
+      "problemMatcher": [],
+      "detail": "Build and immediately run on simulator (single command)"
+    }
+  ]
+}

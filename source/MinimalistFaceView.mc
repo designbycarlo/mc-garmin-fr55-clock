@@ -58,15 +58,39 @@ class MinimalistFaceView extends WatchUi.WatchFace {
         }
         var timeStr = hours.format("%02d") + ":" + clockTime.min.format("%02d");
 
-        // Calculate Date
-        var greg = Gregorian.info(now, Time.FORMAT_MEDIUM);
-        var dayOfWeekStr = (greg.day_of_week instanceof Lang.String) ? greg.day_of_week.toUpper() : greg.day_of_week;
-        var monthStr = (greg.month instanceof Lang.String) ? greg.month.toUpper() : greg.month;
-        var dateStr = Lang.format("$1$ $2$ $3$", [dayOfWeekStr, greg.day.format("%02d"), monthStr]);
+        // Calculate Date: <daycode>.<month>.<day>.<yy>
+                // e.g. Saturday 12 Dec 2026 -> Sa.12.12.26
+        var greg = Gregorian.info(now, Time.FORMAT_SHORT);
+        var dow = greg.day_of_week;          // 1 = Sunday ... 7 = Saturday
+        var dom = greg.day;
+        var mon = greg.month;
+        var yr  = greg.year;
+        var dayCode;
+        if (dow == 1)      { dayCode = "Su"; }
+        else if (dow == 2) { dayCode = "M";  }
+        else if (dow == 3) { dayCode = "T";  }
+        else if (dow == 4) { dayCode = "W";  }
+        else if (dow == 5) { dayCode = "Th"; }
+        else if (dow == 6) { dayCode = "F";  }
+        else               { dayCode = "Sa"; }
+        var dateStr = dayCode + "." + mon.format("%02d") + "." + dom.format("%02d") + "." + (yr % 100).format("%02d");
 
-        // Calculate Battery
-        var sysStats = System.getSystemStats();
-        var batStr   = sysStats.battery.toNumber().format("%d") + "%";
+        // Calculate Battery: 10 characters, one per 10%
+                var sysStats = System.getSystemStats();
+                var batteryPct = sysStats.battery.toNumber();
+                var filledBars = Math.ceil(batteryPct / 10);
+                if (filledBars < 0) { filledBars = 0; }
+                if (filledBars > 10) { filledBars = 10; }
+
+                // Battery as 10 characters: | for filled, . for empty
+                var batteryStr = "";
+                for (var i = 0; i < 10; i++) {
+                    if (i < filledBars) {
+                        batteryStr = batteryStr + "|";
+                    } else {
+                        batteryStr = batteryStr + ".";
+                    }
+                }
 
         // ── BIND STRINGS TO LAYOUT LABELS ─────────────────────
         // Fetch labels by their unique XML element ID and inject computed values
@@ -76,10 +100,10 @@ class MinimalistFaceView extends WatchUi.WatchFace {
 
         if (timeLabel != null) {    timeLabel.setText(timeStr); }
         if (dateLabel != null) {    dateLabel.setText(dateStr); }
-        if (batteryLabel != null) { batteryLabel.setText(batStr); }
+        if (batteryLabel != null) { batteryLabel.setText(batteryStr); }
 
         // ── EXECUTE LAYOUT RENDER ────────────────────────────
         // Calls parent framework to draw XML labels with specified alignments automatically
         View.onUpdate(dc);
-    }
-}
+            }
+        }
