@@ -1,6 +1,6 @@
 <resources>
     <fonts>
-        <font id="dseg7Time" filename="dseg7Time.fnt" />
-        <font id="dseg7Text" filename="dseg7Text.fnt" />
+        <font id="matrixTime" filename="matrixTime.fnt" />
+        <font id="matrixText" filename="matrixText.fnt" />
     </fonts>
 </resources>

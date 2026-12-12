@@ -10,23 +10,23 @@ module Rez {
     } // Drawables
 
     module Fonts {
-        (:initialized) var dseg7Time as ResourceId;
-        (:initialized) var dseg7Text as ResourceId;
+        (:initialized) var matrixTime as ResourceId;
+        (:initialized) var matrixText as ResourceId;
     } // Fonts
 
     module Layouts {
         function WatchFaceBrutalist(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
-            var local_Rez_Fonts_dseg7Time = (WatchUi.loadResource($.Rez.Fonts.dseg7Time) as WatchUi.FontResource);
-            var local_Rez_Fonts_dseg7Text = (WatchUi.loadResource($.Rez.Fonts.dseg7Text) as WatchUi.FontResource);
+            var local_Rez_Fonts_matrixTime = (WatchUi.loadResource($.Rez.Fonts.matrixTime) as WatchUi.FontResource);
+            var local_Rez_Fonts_matrixText = (WatchUi.loadResource($.Rez.Fonts.matrixText) as WatchUi.FontResource);
             var rez_cmp_local_var_dc_getHeight = dc.getHeight();
 
             var rez_cmp_local_var_dc_getWidth = dc.getWidth();
 
-            var rez_cmp_local_text_HoursAndMinutes = new WatchUi.Text({:identifier=>"HoursAndMinutes", :color=>0xFFFFFF, :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>(rez_cmp_local_var_dc_getHeight * (36 / 100.0)), :justification=>Graphics.TEXT_JUSTIFY_CENTER|Graphics.TEXT_JUSTIFY_VCENTER, :font=>local_Rez_Fonts_dseg7Time});
+            var rez_cmp_local_text_HoursAndMinutes = new WatchUi.Text({:identifier=>"HoursAndMinutes", :color=>0xFFFFFF, :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>(rez_cmp_local_var_dc_getHeight * (36 / 100.0)), :justification=>Graphics.TEXT_JUSTIFY_CENTER|Graphics.TEXT_JUSTIFY_VCENTER, :font=>local_Rez_Fonts_matrixTime});
 
-            var rez_cmp_local_text_Date = new WatchUi.Text({:identifier=>"Date", :color=>0xFFFFFF, :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>(rez_cmp_local_var_dc_getHeight * (62 / 100.0)), :justification=>Graphics.TEXT_JUSTIFY_CENTER|Graphics.TEXT_JUSTIFY_VCENTER, :font=>local_Rez_Fonts_dseg7Text});
+            var rez_cmp_local_text_Date = new WatchUi.Text({:identifier=>"Date", :color=>0xFFFFFF, :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>(rez_cmp_local_var_dc_getHeight * (62 / 100.0)), :justification=>Graphics.TEXT_JUSTIFY_CENTER|Graphics.TEXT_JUSTIFY_VCENTER, :font=>local_Rez_Fonts_matrixText});
 
-            var rez_cmp_local_text_Battery = new WatchUi.Text({:identifier=>"Battery", :color=>0xFFFFFF, :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>(rez_cmp_local_var_dc_getHeight * (80 / 100.0)), :justification=>Graphics.TEXT_JUSTIFY_CENTER|Graphics.TEXT_JUSTIFY_VCENTER, :font=>local_Rez_Fonts_dseg7Text});
+            var rez_cmp_local_text_Battery = new WatchUi.Text({:identifier=>"Battery", :color=>0xFFFFFF, :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>(rez_cmp_local_var_dc_getHeight * (80 / 100.0)), :justification=>Graphics.TEXT_JUSTIFY_CENTER|Graphics.TEXT_JUSTIFY_VCENTER, :font=>local_Rez_Fonts_matrixText});
 
             return [rez_cmp_local_text_HoursAndMinutes, rez_cmp_local_text_Date, rez_cmp_local_text_Battery] as Array<WatchUi.Drawable>;
         }

@@ -1,5 +1,5 @@
-DSEG7 Classic bitmap derivatives (dseg7Time.fnt/.png, dseg7Text.fnt/.png)
+MatrixType Display bitmap derivatives (matrixTime.fnt/.png, matrixText.fnt/.png)
 
-Generated from "DSEG7 Classic" (DSEG v0.46) by keshikan (https://github.com/keshikan/DSEG).
-Original font license: see DSEG-LICENSE.txt (included in this folder).
-Derived bitmap fonts are distributed under the same DSEG license.
+Generated from "MatrixType Display" by GGBotNet (1001 Fonts, https://www.1001fonts.com/matrixtype-font.html).
+Released into the Public Domain (free for personal and commercial use).
+Derived bitmap fonts are in the public domain.

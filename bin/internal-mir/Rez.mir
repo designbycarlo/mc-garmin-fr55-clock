@@ -26,10 +26,10 @@ module Rez {
         [ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 12; ]
         <init> {
         }
-        [ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 13; @position = 27; initialized = true; @symbol_vardef = [dseg7Time,13,27,36]; @symbol_type<0> = [ResourceId,13,40,50]; ]
-        var dseg7Time as ResourceId;
-        [ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 14; @position = 27; initialized = true; @symbol_vardef = [dseg7Text,14,27,36]; @symbol_type<0> = [ResourceId,14,40,50]; ]
-        var dseg7Text as ResourceId;
+        [ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 13; @position = 27; initialized = true; @symbol_vardef = [matrixTime,13,27,37]; @symbol_type<0> = [ResourceId,13,41,51]; ]
+        var matrixTime as ResourceId;
+        [ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 14; @position = 27; initialized = true; @symbol_vardef = [matrixText,14,27,37]; @symbol_type<0> = [ResourceId,14,41,51]; ]
+        var matrixText as ResourceId;
     }
     [ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\bin\gen\006-B3869-00\source\Rez.mcgen"; @line = 17; @symbol_moduledef = [Layouts,17,11,18]; ]
     module Layouts {
@@ -41,48 +41,48 @@ module Rez {
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_bin_gen_006_B3869_00_source_Rez_mcgen_18_82_32_8_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\bin\gen\006-B3869-00\source\Rez.mcgen" 19 12 ]
             [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_bin_gen_006_B3869_00_source_Rez_mcgen_18_82_32_8_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_bin_gen_006_B3869_00_source_Rez_mcgen_18_82_32_8_stop" ]
-            %local_Rez_Fonts_dseg7Time.1 = local;
-            symbol [ local_Rez_Fonts_dseg7Time %local_Rez_Fonts_dseg7Time.1 19 16 41 ];
-            symbol [ WatchUi %tmp.1 19 45 52 ];
+            %local_Rez_Fonts_matrixTime.1 = local;
+            symbol [ local_Rez_Fonts_matrixTime %local_Rez_Fonts_matrixTime.1 19 16 42 ];
+            symbol [ WatchUi %tmp.1 19 46 53 ];
             %tmp.1 = getm $.Toybox.WatchUi;
-            symbol [ loadResource %tmp.2 19 53 65 ];
+            symbol [ loadResource %tmp.2 19 54 66 ];
             %tmp.2 = getv function %tmp.1 :loadResource;
-            symbol [ $ %tmp.3 19 66 67 ];
+            symbol [ $ %tmp.3 19 67 68 ];
             %tmp.3 = getm $;
-            symbol [ Rez %tmp.4 19 68 71 ];
+            symbol [ Rez %tmp.4 19 69 72 ];
             %tmp.4 = getv %tmp.3 :Rez;
-            symbol [ Fonts %tmp.5 19 72 77 ];
+            symbol [ Fonts %tmp.5 19 73 78 ];
             %tmp.5 = getv %tmp.4 :Fonts;
-            symbol [ dseg7Time %tmp.6 19 78 87 ];
-            %tmp.6 = getv %tmp.5 :dseg7Time;
+            symbol [ matrixTime %tmp.6 19 79 89 ];
+            %tmp.6 = getv %tmp.5 :matrixTime;
             %tmp.7 = invoke %tmp.1 %tmp.2(%tmp.6);
             %tmp.8 = as %tmp.7 WatchUi.FontResource;
-            symbol [ WatchUi %tmp.8 19 92 99 ];
-            symbol [ FontResource %tmp.8 19 100 112 ];
-            lputv %local_Rez_Fonts_dseg7Time.1 %tmp.8;
-            symbol [ local_Rez_Fonts_dseg7Time %local_Rez_Fonts_dseg7Time.1 19 16 41 ];
+            symbol [ WatchUi %tmp.8 19 94 101 ];
+            symbol [ FontResource %tmp.8 19 102 114 ];
+            lputv %local_Rez_Fonts_matrixTime.1 %tmp.8;
+            symbol [ local_Rez_Fonts_matrixTime %local_Rez_Fonts_matrixTime.1 19 16 42 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\bin\gen\006-B3869-00\source\Rez.mcgen" 20 12 ]
             [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_bin_gen_006_B3869_00_source_Rez_mcgen_18_82_32_8_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_bin_gen_006_B3869_00_source_Rez_mcgen_18_82_32_8_stop" ]
-            %local_Rez_Fonts_dseg7Text.2 = local;
-            symbol [ local_Rez_Fonts_dseg7Text %local_Rez_Fonts_dseg7Text.2 20 16 41 ];
-            symbol [ WatchUi %tmp.9 20 45 52 ];
+            %local_Rez_Fonts_matrixText.2 = local;
+            symbol [ local_Rez_Fonts_matrixText %local_Rez_Fonts_matrixText.2 20 16 42 ];
+            symbol [ WatchUi %tmp.9 20 46 53 ];
             %tmp.9 = getm $.Toybox.WatchUi;
-            symbol [ loadResource %tmp.10 20 53 65 ];
+            symbol [ loadResource %tmp.10 20 54 66 ];
             %tmp.10 = getv function %tmp.9 :loadResource;
-            symbol [ $ %tmp.11 20 66 67 ];
+            symbol [ $ %tmp.11 20 67 68 ];
             %tmp.11 = getm $;
-            symbol [ Rez %tmp.12 20 68 71 ];
+            symbol [ Rez %tmp.12 20 69 72 ];
             %tmp.12 = getv %tmp.11 :Rez;
-            symbol [ Fonts %tmp.13 20 72 77 ];
+            symbol [ Fonts %tmp.13 20 73 78 ];
             %tmp.13 = getv %tmp.12 :Fonts;
-            symbol [ dseg7Text %tmp.14 20 78 87 ];
-            %tmp.14 = getv %tmp.13 :dseg7Text;
+            symbol [ matrixText %tmp.14 20 79 89 ];
+            %tmp.14 = getv %tmp.13 :matrixText;
             %tmp.15 = invoke %tmp.9 %tmp.10(%tmp.14);
             %tmp.16 = as %tmp.15 WatchUi.FontResource;
-            symbol [ WatchUi %tmp.16 20 92 99 ];
-            symbol [ FontResource %tmp.16 20 100 112 ];
-            lputv %local_Rez_Fonts_dseg7Text.2 %tmp.16;
-            symbol [ local_Rez_Fonts_dseg7Text %local_Rez_Fonts_dseg7Text.2 20 16 41 ];
+            symbol [ WatchUi %tmp.16 20 94 101 ];
+            symbol [ FontResource %tmp.16 20 102 114 ];
+            lputv %local_Rez_Fonts_matrixText.2 %tmp.16;
+            symbol [ local_Rez_Fonts_matrixText %local_Rez_Fonts_matrixText.2 20 16 42 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\bin\gen\006-B3869-00\source\Rez.mcgen" 21 12 ]
             [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_bin_gen_006_B3869_00_source_Rez_mcgen_18_82_32_8_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_bin_gen_006_B3869_00_source_Rez_mcgen_18_82_32_8_stop" ]
             %rez_cmp_local_var_dc_getHeight.3 = local;
@@ -157,8 +157,8 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_bin_gen_006_B3869_00_sou
             %tmp.62 = aputv %tmp.61 %tmp.55 %tmp.60;
             %tmp.64 = const :font;
             symbol [ font %tmp.64 25 300 304 const ];
-            %tmp.65 = lgetv %local_Rez_Fonts_dseg7Time.1;
-            symbol [ local_Rez_Fonts_dseg7Time %tmp.65 25 306 331 ];
+            %tmp.65 = lgetv %local_Rez_Fonts_matrixTime.1;
+            symbol [ local_Rez_Fonts_matrixTime %tmp.65 25 306 332 ];
             %tmp.66 = dup %tmp.62;
             %tmp.67 = aputv %tmp.66 %tmp.64 %tmp.65;
             %tmp.23 = newc %tmp.26 (%tmp.67);
@@ -216,8 +216,8 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_bin_gen_006_B3869_00_sou
             %tmp.107 = aputv %tmp.106 %tmp.100 %tmp.105;
             %tmp.109 = const :font;
             symbol [ font %tmp.109 27 278 282 const ];
-            %tmp.110 = lgetv %local_Rez_Fonts_dseg7Text.2;
-            symbol [ local_Rez_Fonts_dseg7Text %tmp.110 27 284 309 ];
+            %tmp.110 = lgetv %local_Rez_Fonts_matrixText.2;
+            symbol [ local_Rez_Fonts_matrixText %tmp.110 27 284 310 ];
             %tmp.111 = dup %tmp.107;
             %tmp.112 = aputv %tmp.111 %tmp.109 %tmp.110;
             %tmp.68 = newc %tmp.71 (%tmp.112);
@@ -275,8 +275,8 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_bin_gen_006_B3869_00_sou
             %tmp.152 = aputv %tmp.151 %tmp.145 %tmp.150;
             %tmp.154 = const :font;
             symbol [ font %tmp.154 29 284 288 const ];
-            %tmp.155 = lgetv %local_Rez_Fonts_dseg7Text.2;
-            symbol [ local_Rez_Fonts_dseg7Text %tmp.155 29 290 315 ];
+            %tmp.155 = lgetv %local_Rez_Fonts_matrixText.2;
+            symbol [ local_Rez_Fonts_matrixText %tmp.155 29 290 316 ];
             %tmp.156 = dup %tmp.152;
             %tmp.157 = aputv %tmp.156 %tmp.154 %tmp.155;
             %tmp.113 = newc %tmp.116 (%tmp.157);
