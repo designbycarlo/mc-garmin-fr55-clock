@@ -74,10 +74,10 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView
         %tmp.4 = getv ? :Rez;
         symbol [ Layouts %tmp.5 34 22 29 ];
         %tmp.5 = getv %tmp.4 :Layouts;
-        symbol [ WatchFace %tmp.6 34 30 39 ];
-        %tmp.6 = getv function %tmp.5 :WatchFace;
+        symbol [ WatchFaceBrutalist %tmp.6 34 30 48 ];
+        %tmp.6 = getv function %tmp.5 :WatchFaceBrutalist;
         %tmp.7 = lgetv %dc;
-        symbol [ dc %tmp.7 34 40 42 ];
+        symbol [ dc %tmp.7 34 49 51 ];
         %tmp.8 = invoke %tmp.5 %tmp.6(%tmp.7);
         invoke %tmp.1 %tmp.2(%tmp.8);
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_33_40_35_4_stop:

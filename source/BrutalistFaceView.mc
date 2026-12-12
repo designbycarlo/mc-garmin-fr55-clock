@@ -31,7 +31,7 @@ class BrutalistFaceView extends WatchUi.WatchFace {
 
     // 1. Inflate and bind the XML layout resource tree structure
     function onLayout(dc as Dc) as Void {
-        setLayout(Rez.Layouts.WatchFace(dc));
+        setLayout(Rez.Layouts.WatchFaceBrutalist(dc));
     }
 
     function onShow() as Void {

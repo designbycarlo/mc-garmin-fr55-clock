@@ -1,0 +1,5 @@
+<resources>
+    <fonts>
+        <font id="brutalist7seg" filename="brutalist7seg.fnt" filter="0123456789" />
+    </fonts>
+</resources>
