@@ -4,6 +4,7 @@ import Toybox.System;
 import Toybox.WatchUi;
 import Toybox.Time;
 import Toybox.Time.Gregorian;
+import Toybox.Notifications;
 
 class BrutalistFaceView extends WatchUi.WatchFace {
 
@@ -24,6 +25,7 @@ class BrutalistFaceView extends WatchUi.WatchFace {
     private var timeLabel = null;
     private var dateLabel = null;
     private var batteryLabel = null;
+    private var notifDotLabel = null;
 
     function initialize() {
         WatchFace.initialize();
@@ -35,9 +37,10 @@ class BrutalistFaceView extends WatchUi.WatchFace {
     }
 
     function onShow() as Void {
-        // Force a full repaint whenever the face is shown
-        invalidateCache();
-    }
+            Notifications.registerForNotificationMessages(self.method(:onNotificationMessage));
+            // Force a full repaint whenever the face is shown
+            invalidateCache();
+        }
 
     function onEnterSleep() as Void {
         isSleeping = true;
@@ -51,6 +54,15 @@ class BrutalistFaceView extends WatchUi.WatchFace {
     }
 
     function onHide() as Void {}
+
+    function onNotificationMessage(message as Notifications.NotificationMessage) as Void {
+        if (message.type == Notifications.NOTIFICATION_MESSAGE_TYPE_DISMISSED) {
+            if (notifDotLabel != null) { notifDotLabel.setVisible(false); }
+        } else {
+            if (notifDotLabel != null) { notifDotLabel.setVisible(true); }
+        }
+        invalidateCache();
+    }
 
     // Forget the rendered state so the next tick repaints (e.g. after wake)
     function invalidateCache() as Void {
@@ -67,6 +79,7 @@ class BrutalistFaceView extends WatchUi.WatchFace {
             timeLabel = View.findDrawableById("HoursAndMinutes") as Text;
             dateLabel = View.findDrawableById("Date") as Text;
             batteryLabel = View.findDrawableById("Battery") as Text;
+            notifDotLabel = View.findDrawableById("NotifDot") as Text;
         }
     }
 

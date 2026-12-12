@@ -2,7 +2,7 @@
 <debugInfo>
     <manifest filename="C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\manifest-brutalist.xml"/>
     <pcToLineNum>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="1" lineNum="8" parent="globals/BrutalistFaceView" pc="268435460" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="1" lineNum="9" parent="globals/BrutalistFaceView" pc="268435460" symbol="&lt;init&gt;"/>
         <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceApp.mc" id="2" lineNum="19" parent="globals" pc="268435479" symbol="getApp"/>
         <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceApp.mc" id="2" lineNum="20" parent="globals" pc="268435489" symbol="getApp"/>
         <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="3" lineNum="7" parent="globals/Rez" pc="268435505" symbol="&lt;init&gt;"/>
@@ -11,234 +11,247 @@
         <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceApp.mc" id="6" lineNum="5" parent="globals/BrutalistFaceApp" pc="268435567" symbol="&lt;init&gt;"/>
         <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceApp.mc" id="7" lineNum="19" parent="globals" pc="268435586" symbol="getBrutalistApp"/>
         <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceApp.mc" id="7" lineNum="20" parent="globals" pc="268435596" symbol="getBrutalistApp"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="8" lineNum="47" parent="globals/BrutalistFaceView" pc="268435612" symbol="onExitSleep"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="8" lineNum="48" parent="globals/BrutalistFaceView" pc="268435614" symbol="onExitSleep"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="8" lineNum="49" parent="globals/BrutalistFaceView" pc="268435624" symbol="onExitSleep"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="8" lineNum="50" parent="globals/BrutalistFaceView" pc="268435636" symbol="onExitSleep"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="9" lineNum="37" parent="globals/BrutalistFaceView" pc="268435653" symbol="onShow"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="9" lineNum="39" parent="globals/BrutalistFaceView" pc="268435655" symbol="onShow"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="10" lineNum="33" parent="globals/BrutalistFaceView" pc="268435668" symbol="onLayout"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="10" lineNum="34" parent="globals/BrutalistFaceView" pc="268435670" symbol="onLayout"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="11" lineNum="65" parent="globals/BrutalistFaceView" pc="268435712" symbol="bindLabels"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="11" lineNum="66" parent="globals/BrutalistFaceView" pc="268435714" symbol="bindLabels"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="11" lineNum="67" parent="globals/BrutalistFaceView" pc="268435726" symbol="bindLabels"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="11" lineNum="68" parent="globals/BrutalistFaceView" pc="268435760" symbol="bindLabels"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="11" lineNum="69" parent="globals/BrutalistFaceView" pc="268435794" symbol="bindLabels"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="12" lineNum="56" parent="globals/BrutalistFaceView" pc="268435832" symbol="invalidateCache"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="12" lineNum="57" parent="globals/BrutalistFaceView" pc="268435834" symbol="invalidateCache"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="12" lineNum="58" parent="globals/BrutalistFaceView" pc="268435843" symbol="invalidateCache"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="12" lineNum="59" parent="globals/BrutalistFaceView" pc="268435852" symbol="invalidateCache"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="12" lineNum="60" parent="globals/BrutalistFaceView" pc="268435861" symbol="invalidateCache"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="12" lineNum="61" parent="globals/BrutalistFaceView" pc="268435874" symbol="invalidateCache"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="13" lineNum="42" parent="globals/BrutalistFaceView" pc="268435888" symbol="onEnterSleep"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="13" lineNum="43" parent="globals/BrutalistFaceView" pc="268435890" symbol="onEnterSleep"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="13" lineNum="44" parent="globals/BrutalistFaceView" pc="268435900" symbol="onEnterSleep"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="14" lineNum="28" parent="globals/BrutalistFaceView" pc="268435917" symbol="initialize"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="14" lineNum="29" parent="globals/BrutalistFaceView" pc="268435919" symbol="initialize"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="74" parent="globals/BrutalistFaceView" pc="268435938" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="77" parent="globals/BrutalistFaceView" pc="268435942" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="78" parent="globals/BrutalistFaceView" pc="268435953" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="79" parent="globals/BrutalistFaceView" pc="268435975" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="80" parent="globals/BrutalistFaceView" pc="268435987" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="84" parent="globals/BrutalistFaceView" pc="268435991" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="87" parent="globals/BrutalistFaceView" pc="268436003" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="88" parent="globals/BrutalistFaceView" pc="268436020" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="91" parent="globals/BrutalistFaceView" pc="268436037" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="92" parent="globals/BrutalistFaceView" pc="268436060" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="93" parent="globals/BrutalistFaceView" pc="268436070" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="94" parent="globals/BrutalistFaceView" pc="268436076" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="95" parent="globals/BrutalistFaceView" pc="268436086" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="97" parent="globals/BrutalistFaceView" pc="268436112" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="101" parent="globals/BrutalistFaceView" pc="268436153" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="102" parent="globals/BrutalistFaceView" pc="268436177" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="103" parent="globals/BrutalistFaceView" pc="268436187" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="104" parent="globals/BrutalistFaceView" pc="268436197" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="105" parent="globals/BrutalistFaceView" pc="268436207" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="107" parent="globals/BrutalistFaceView" pc="268436217" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="107" parent="globals/BrutalistFaceView" pc="268436228" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="108" parent="globals/BrutalistFaceView" pc="268436238" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="108" parent="globals/BrutalistFaceView" pc="268436249" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="109" parent="globals/BrutalistFaceView" pc="268436259" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="109" parent="globals/BrutalistFaceView" pc="268436270" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="110" parent="globals/BrutalistFaceView" pc="268436280" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="110" parent="globals/BrutalistFaceView" pc="268436291" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="111" parent="globals/BrutalistFaceView" pc="268436301" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="111" parent="globals/BrutalistFaceView" pc="268436312" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="112" parent="globals/BrutalistFaceView" pc="268436322" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="112" parent="globals/BrutalistFaceView" pc="268436333" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="113" parent="globals/BrutalistFaceView" pc="268436343" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="114" parent="globals/BrutalistFaceView" pc="268436350" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="118" parent="globals/BrutalistFaceView" pc="268436429" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="119" parent="globals/BrutalistFaceView" pc="268436466" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="120" parent="globals/BrutalistFaceView" pc="268436504" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="122" parent="globals/BrutalistFaceView" pc="268436520" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="123" parent="globals/BrutalistFaceView" pc="268436551" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="123" parent="globals/BrutalistFaceView" pc="268436562" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="124" parent="globals/BrutalistFaceView" pc="268436572" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="124" parent="globals/BrutalistFaceView" pc="268436583" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="127" parent="globals/BrutalistFaceView" pc="268436593" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="128" parent="globals/BrutalistFaceView" pc="268436606" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="129" parent="globals/BrutalistFaceView" pc="268436624" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="130" parent="globals/BrutalistFaceView" pc="268436632" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="132" parent="globals/BrutalistFaceView" pc="268436657" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="140" parent="globals/BrutalistFaceView" pc="268436695" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="141" parent="globals/BrutalistFaceView" pc="268436743" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="144" parent="globals/BrutalistFaceView" pc="268436747" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="145" parent="globals/BrutalistFaceView" pc="268436757" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="146" parent="globals/BrutalistFaceView" pc="268436767" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="148" parent="globals/BrutalistFaceView" pc="268436777" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="149" parent="globals/BrutalistFaceView" pc="268436787" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="150" parent="globals/BrutalistFaceView" pc="268436797" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="153" parent="globals/BrutalistFaceView" pc="268436813" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="154" parent="globals/BrutalistFaceView" pc="268436835" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="156" parent="globals/BrutalistFaceView" pc="268436847" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="157" parent="globals/BrutalistFaceView" pc="268436868" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="159" parent="globals/BrutalistFaceView" pc="268436891" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="160" parent="globals/BrutalistFaceView" pc="268436912" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="162" parent="globals/BrutalistFaceView" pc="268436935" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="163" parent="globals/BrutalistFaceView" pc="268436962" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="16" lineNum="168" parent="globals/BrutalistFaceView" pc="268436991" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="17" lineNum="47" parent="globals/MinimalistFaceView" pc="268437016" symbol="onExitSleep"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="17" lineNum="48" parent="globals/MinimalistFaceView" pc="268437018" symbol="onExitSleep"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="17" lineNum="49" parent="globals/MinimalistFaceView" pc="268437028" symbol="onExitSleep"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="17" lineNum="50" parent="globals/MinimalistFaceView" pc="268437040" symbol="onExitSleep"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="18" lineNum="37" parent="globals/MinimalistFaceView" pc="268437057" symbol="onShow"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="18" lineNum="39" parent="globals/MinimalistFaceView" pc="268437059" symbol="onShow"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="19" lineNum="33" parent="globals/MinimalistFaceView" pc="268437072" symbol="onLayout"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="19" lineNum="34" parent="globals/MinimalistFaceView" pc="268437074" symbol="onLayout"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="20" lineNum="65" parent="globals/MinimalistFaceView" pc="268437116" symbol="bindLabels"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="20" lineNum="66" parent="globals/MinimalistFaceView" pc="268437118" symbol="bindLabels"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="20" lineNum="67" parent="globals/MinimalistFaceView" pc="268437130" symbol="bindLabels"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="20" lineNum="68" parent="globals/MinimalistFaceView" pc="268437164" symbol="bindLabels"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="20" lineNum="69" parent="globals/MinimalistFaceView" pc="268437198" symbol="bindLabels"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="21" lineNum="56" parent="globals/MinimalistFaceView" pc="268437236" symbol="invalidateCache"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="21" lineNum="57" parent="globals/MinimalistFaceView" pc="268437238" symbol="invalidateCache"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="21" lineNum="58" parent="globals/MinimalistFaceView" pc="268437247" symbol="invalidateCache"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="21" lineNum="59" parent="globals/MinimalistFaceView" pc="268437256" symbol="invalidateCache"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="21" lineNum="60" parent="globals/MinimalistFaceView" pc="268437265" symbol="invalidateCache"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="21" lineNum="61" parent="globals/MinimalistFaceView" pc="268437278" symbol="invalidateCache"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="22" lineNum="42" parent="globals/MinimalistFaceView" pc="268437292" symbol="onEnterSleep"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="22" lineNum="43" parent="globals/MinimalistFaceView" pc="268437294" symbol="onEnterSleep"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="22" lineNum="44" parent="globals/MinimalistFaceView" pc="268437304" symbol="onEnterSleep"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="23" lineNum="28" parent="globals/MinimalistFaceView" pc="268437321" symbol="initialize"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="23" lineNum="29" parent="globals/MinimalistFaceView" pc="268437323" symbol="initialize"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="74" parent="globals/MinimalistFaceView" pc="268437342" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="77" parent="globals/MinimalistFaceView" pc="268437346" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="78" parent="globals/MinimalistFaceView" pc="268437357" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="79" parent="globals/MinimalistFaceView" pc="268437379" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="80" parent="globals/MinimalistFaceView" pc="268437391" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="84" parent="globals/MinimalistFaceView" pc="268437395" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="87" parent="globals/MinimalistFaceView" pc="268437407" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="88" parent="globals/MinimalistFaceView" pc="268437424" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="91" parent="globals/MinimalistFaceView" pc="268437441" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="92" parent="globals/MinimalistFaceView" pc="268437464" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="93" parent="globals/MinimalistFaceView" pc="268437474" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="94" parent="globals/MinimalistFaceView" pc="268437480" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="95" parent="globals/MinimalistFaceView" pc="268437490" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="97" parent="globals/MinimalistFaceView" pc="268437516" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="101" parent="globals/MinimalistFaceView" pc="268437563" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="102" parent="globals/MinimalistFaceView" pc="268437587" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="103" parent="globals/MinimalistFaceView" pc="268437597" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="104" parent="globals/MinimalistFaceView" pc="268437607" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="105" parent="globals/MinimalistFaceView" pc="268437617" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="107" parent="globals/MinimalistFaceView" pc="268437627" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="107" parent="globals/MinimalistFaceView" pc="268437638" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="108" parent="globals/MinimalistFaceView" pc="268437648" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="108" parent="globals/MinimalistFaceView" pc="268437659" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="109" parent="globals/MinimalistFaceView" pc="268437669" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="109" parent="globals/MinimalistFaceView" pc="268437680" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="110" parent="globals/MinimalistFaceView" pc="268437690" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="110" parent="globals/MinimalistFaceView" pc="268437701" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="111" parent="globals/MinimalistFaceView" pc="268437711" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="111" parent="globals/MinimalistFaceView" pc="268437722" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="112" parent="globals/MinimalistFaceView" pc="268437732" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="112" parent="globals/MinimalistFaceView" pc="268437743" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="113" parent="globals/MinimalistFaceView" pc="268437753" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="114" parent="globals/MinimalistFaceView" pc="268437760" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="118" parent="globals/MinimalistFaceView" pc="268437839" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="119" parent="globals/MinimalistFaceView" pc="268437876" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="120" parent="globals/MinimalistFaceView" pc="268437914" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="122" parent="globals/MinimalistFaceView" pc="268437930" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="123" parent="globals/MinimalistFaceView" pc="268437961" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="123" parent="globals/MinimalistFaceView" pc="268437972" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="124" parent="globals/MinimalistFaceView" pc="268437982" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="124" parent="globals/MinimalistFaceView" pc="268437993" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="127" parent="globals/MinimalistFaceView" pc="268438003" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="128" parent="globals/MinimalistFaceView" pc="268438016" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="129" parent="globals/MinimalistFaceView" pc="268438034" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="130" parent="globals/MinimalistFaceView" pc="268438042" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="132" parent="globals/MinimalistFaceView" pc="268438067" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="140" parent="globals/MinimalistFaceView" pc="268438105" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="141" parent="globals/MinimalistFaceView" pc="268438153" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="144" parent="globals/MinimalistFaceView" pc="268438157" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="145" parent="globals/MinimalistFaceView" pc="268438167" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="146" parent="globals/MinimalistFaceView" pc="268438177" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="148" parent="globals/MinimalistFaceView" pc="268438187" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="149" parent="globals/MinimalistFaceView" pc="268438197" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="150" parent="globals/MinimalistFaceView" pc="268438207" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="153" parent="globals/MinimalistFaceView" pc="268438223" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="154" parent="globals/MinimalistFaceView" pc="268438245" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="156" parent="globals/MinimalistFaceView" pc="268438257" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="157" parent="globals/MinimalistFaceView" pc="268438278" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="159" parent="globals/MinimalistFaceView" pc="268438301" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="160" parent="globals/MinimalistFaceView" pc="268438322" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="162" parent="globals/MinimalistFaceView" pc="268438345" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="163" parent="globals/MinimalistFaceView" pc="268438372" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="25" lineNum="168" parent="globals/MinimalistFaceView" pc="268438401" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceApp.mc" id="26" lineNum="11" parent="globals/MinimalistFaceApp" pc="268438426" symbol="onStart"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceApp.mc" id="27" lineNum="14" parent="globals/MinimalistFaceApp" pc="268438429" symbol="getInitialView"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceApp.mc" id="27" lineNum="15" parent="globals/MinimalistFaceApp" pc="268438431" symbol="getInitialView"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceApp.mc" id="28" lineNum="7" parent="globals/MinimalistFaceApp" pc="268438468" symbol="initialize"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceApp.mc" id="28" lineNum="8" parent="globals/MinimalistFaceApp" pc="268438470" symbol="initialize"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceApp.mc" id="29" lineNum="12" parent="globals/MinimalistFaceApp" pc="268438489" symbol="onStop"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceApp.mc" id="30" lineNum="11" parent="globals/BrutalistFaceApp" pc="268438492" symbol="onStart"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceApp.mc" id="31" lineNum="14" parent="globals/BrutalistFaceApp" pc="268438495" symbol="getInitialView"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceApp.mc" id="31" lineNum="15" parent="globals/BrutalistFaceApp" pc="268438497" symbol="getInitialView"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceApp.mc" id="32" lineNum="7" parent="globals/BrutalistFaceApp" pc="268438534" symbol="initialize"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceApp.mc" id="32" lineNum="8" parent="globals/BrutalistFaceApp" pc="268438536" symbol="initialize"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceApp.mc" id="33" lineNum="12" parent="globals/BrutalistFaceApp" pc="268438555" symbol="onStop"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="34" lineNum="36" parent="globals/Rez/Layouts" pc="268438558" symbol="WatchFace"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="34" lineNum="37" parent="globals/Rez/Layouts" pc="268438570" symbol="WatchFace"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="34" lineNum="39" parent="globals/Rez/Layouts" pc="268438583" symbol="WatchFace"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="34" lineNum="41" parent="globals/Rez/Layouts" pc="268438596" symbol="WatchFace"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="34" lineNum="43" parent="globals/Rez/Layouts" pc="268438714" symbol="WatchFace"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="34" lineNum="45" parent="globals/Rez/Layouts" pc="268438832" symbol="WatchFace"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="34" lineNum="47" parent="globals/Rez/Layouts" pc="268438950" symbol="WatchFace"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="35" lineNum="19" parent="globals/Rez/Layouts" pc="268438987" symbol="WatchFaceBrutalist"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="35" lineNum="20" parent="globals/Rez/Layouts" pc="268438999" symbol="WatchFaceBrutalist"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="35" lineNum="21" parent="globals/Rez/Layouts" pc="268439040" symbol="WatchFaceBrutalist"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="35" lineNum="22" parent="globals/Rez/Layouts" pc="268439081" symbol="WatchFaceBrutalist"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="35" lineNum="23" parent="globals/Rez/Layouts" pc="268439122" symbol="WatchFaceBrutalist"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="35" lineNum="25" parent="globals/Rez/Layouts" pc="268439135" symbol="WatchFaceBrutalist"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="35" lineNum="27" parent="globals/Rez/Layouts" pc="268439148" symbol="WatchFaceBrutalist"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="35" lineNum="29" parent="globals/Rez/Layouts" pc="268439263" symbol="WatchFaceBrutalist"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="35" lineNum="31" parent="globals/Rez/Layouts" pc="268439378" symbol="WatchFaceBrutalist"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="35" lineNum="33" parent="globals/Rez/Layouts" pc="268439493" symbol="WatchFaceBrutalist"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="8" lineNum="50" parent="globals/BrutalistFaceView" pc="268435612" symbol="onExitSleep"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="8" lineNum="51" parent="globals/BrutalistFaceView" pc="268435614" symbol="onExitSleep"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="8" lineNum="52" parent="globals/BrutalistFaceView" pc="268435624" symbol="onExitSleep"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="8" lineNum="53" parent="globals/BrutalistFaceView" pc="268435636" symbol="onExitSleep"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="9" lineNum="39" parent="globals/BrutalistFaceView" pc="268435653" symbol="onShow"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="9" lineNum="40" parent="globals/BrutalistFaceView" pc="268435655" symbol="onShow"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="9" lineNum="42" parent="globals/BrutalistFaceView" pc="268435687" symbol="onShow"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="10" lineNum="35" parent="globals/BrutalistFaceView" pc="268435700" symbol="onLayout"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="10" lineNum="36" parent="globals/BrutalistFaceView" pc="268435702" symbol="onLayout"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="11" lineNum="77" parent="globals/BrutalistFaceView" pc="268435744" symbol="bindLabels"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="11" lineNum="78" parent="globals/BrutalistFaceView" pc="268435746" symbol="bindLabels"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="11" lineNum="79" parent="globals/BrutalistFaceView" pc="268435758" symbol="bindLabels"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="11" lineNum="80" parent="globals/BrutalistFaceView" pc="268435792" symbol="bindLabels"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="11" lineNum="81" parent="globals/BrutalistFaceView" pc="268435826" symbol="bindLabels"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="11" lineNum="82" parent="globals/BrutalistFaceView" pc="268435860" symbol="bindLabels"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="12" lineNum="68" parent="globals/BrutalistFaceView" pc="268435898" symbol="invalidateCache"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="12" lineNum="69" parent="globals/BrutalistFaceView" pc="268435900" symbol="invalidateCache"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="12" lineNum="70" parent="globals/BrutalistFaceView" pc="268435909" symbol="invalidateCache"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="12" lineNum="71" parent="globals/BrutalistFaceView" pc="268435918" symbol="invalidateCache"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="12" lineNum="72" parent="globals/BrutalistFaceView" pc="268435927" symbol="invalidateCache"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="12" lineNum="73" parent="globals/BrutalistFaceView" pc="268435940" symbol="invalidateCache"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="13" lineNum="45" parent="globals/BrutalistFaceView" pc="268435954" symbol="onEnterSleep"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="13" lineNum="46" parent="globals/BrutalistFaceView" pc="268435956" symbol="onEnterSleep"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="13" lineNum="47" parent="globals/BrutalistFaceView" pc="268435966" symbol="onEnterSleep"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="14" lineNum="58" parent="globals/BrutalistFaceView" pc="268435983" symbol="onNotificationMessage"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="14" lineNum="59" parent="globals/BrutalistFaceView" pc="268435985" symbol="onNotificationMessage"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="14" lineNum="60" parent="globals/BrutalistFaceView" pc="268436009" symbol="onNotificationMessage"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="14" lineNum="60" parent="globals/BrutalistFaceView" pc="268436022" symbol="onNotificationMessage"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="14" lineNum="62" parent="globals/BrutalistFaceView" pc="268436048" symbol="onNotificationMessage"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="14" lineNum="62" parent="globals/BrutalistFaceView" pc="268436061" symbol="onNotificationMessage"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="14" lineNum="64" parent="globals/BrutalistFaceView" pc="268436084" symbol="onNotificationMessage"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="15" lineNum="30" parent="globals/BrutalistFaceView" pc="268436097" symbol="initialize"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="15" lineNum="31" parent="globals/BrutalistFaceView" pc="268436099" symbol="initialize"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="87" parent="globals/BrutalistFaceView" pc="268436118" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="90" parent="globals/BrutalistFaceView" pc="268436122" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="91" parent="globals/BrutalistFaceView" pc="268436133" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="92" parent="globals/BrutalistFaceView" pc="268436155" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="93" parent="globals/BrutalistFaceView" pc="268436167" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="97" parent="globals/BrutalistFaceView" pc="268436171" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="100" parent="globals/BrutalistFaceView" pc="268436183" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="101" parent="globals/BrutalistFaceView" pc="268436200" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="104" parent="globals/BrutalistFaceView" pc="268436217" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="105" parent="globals/BrutalistFaceView" pc="268436240" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="106" parent="globals/BrutalistFaceView" pc="268436250" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="107" parent="globals/BrutalistFaceView" pc="268436256" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="108" parent="globals/BrutalistFaceView" pc="268436266" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="110" parent="globals/BrutalistFaceView" pc="268436292" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="114" parent="globals/BrutalistFaceView" pc="268436333" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="115" parent="globals/BrutalistFaceView" pc="268436357" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="116" parent="globals/BrutalistFaceView" pc="268436367" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="117" parent="globals/BrutalistFaceView" pc="268436377" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="118" parent="globals/BrutalistFaceView" pc="268436387" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="120" parent="globals/BrutalistFaceView" pc="268436397" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="120" parent="globals/BrutalistFaceView" pc="268436408" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="121" parent="globals/BrutalistFaceView" pc="268436418" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="121" parent="globals/BrutalistFaceView" pc="268436429" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="122" parent="globals/BrutalistFaceView" pc="268436439" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="122" parent="globals/BrutalistFaceView" pc="268436450" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="123" parent="globals/BrutalistFaceView" pc="268436460" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="123" parent="globals/BrutalistFaceView" pc="268436471" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="124" parent="globals/BrutalistFaceView" pc="268436481" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="124" parent="globals/BrutalistFaceView" pc="268436492" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="125" parent="globals/BrutalistFaceView" pc="268436502" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="125" parent="globals/BrutalistFaceView" pc="268436513" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="126" parent="globals/BrutalistFaceView" pc="268436523" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="127" parent="globals/BrutalistFaceView" pc="268436530" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="131" parent="globals/BrutalistFaceView" pc="268436609" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="132" parent="globals/BrutalistFaceView" pc="268436646" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="133" parent="globals/BrutalistFaceView" pc="268436684" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="135" parent="globals/BrutalistFaceView" pc="268436700" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="136" parent="globals/BrutalistFaceView" pc="268436731" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="136" parent="globals/BrutalistFaceView" pc="268436742" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="137" parent="globals/BrutalistFaceView" pc="268436752" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="137" parent="globals/BrutalistFaceView" pc="268436763" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="140" parent="globals/BrutalistFaceView" pc="268436773" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="141" parent="globals/BrutalistFaceView" pc="268436786" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="142" parent="globals/BrutalistFaceView" pc="268436804" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="143" parent="globals/BrutalistFaceView" pc="268436812" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="145" parent="globals/BrutalistFaceView" pc="268436837" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="153" parent="globals/BrutalistFaceView" pc="268436875" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="154" parent="globals/BrutalistFaceView" pc="268436923" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="157" parent="globals/BrutalistFaceView" pc="268436927" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="158" parent="globals/BrutalistFaceView" pc="268436937" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="159" parent="globals/BrutalistFaceView" pc="268436947" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="161" parent="globals/BrutalistFaceView" pc="268436957" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="162" parent="globals/BrutalistFaceView" pc="268436967" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="163" parent="globals/BrutalistFaceView" pc="268436977" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="166" parent="globals/BrutalistFaceView" pc="268436993" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="167" parent="globals/BrutalistFaceView" pc="268437015" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="169" parent="globals/BrutalistFaceView" pc="268437027" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="170" parent="globals/BrutalistFaceView" pc="268437048" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="172" parent="globals/BrutalistFaceView" pc="268437071" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="173" parent="globals/BrutalistFaceView" pc="268437092" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="175" parent="globals/BrutalistFaceView" pc="268437115" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="176" parent="globals/BrutalistFaceView" pc="268437142" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceView.mc" id="17" lineNum="181" parent="globals/BrutalistFaceView" pc="268437171" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="18" lineNum="47" parent="globals/MinimalistFaceView" pc="268437196" symbol="onExitSleep"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="18" lineNum="48" parent="globals/MinimalistFaceView" pc="268437198" symbol="onExitSleep"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="18" lineNum="49" parent="globals/MinimalistFaceView" pc="268437208" symbol="onExitSleep"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="18" lineNum="50" parent="globals/MinimalistFaceView" pc="268437220" symbol="onExitSleep"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="19" lineNum="37" parent="globals/MinimalistFaceView" pc="268437237" symbol="onShow"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="19" lineNum="39" parent="globals/MinimalistFaceView" pc="268437239" symbol="onShow"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="20" lineNum="33" parent="globals/MinimalistFaceView" pc="268437252" symbol="onLayout"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="20" lineNum="34" parent="globals/MinimalistFaceView" pc="268437254" symbol="onLayout"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="21" lineNum="65" parent="globals/MinimalistFaceView" pc="268437296" symbol="bindLabels"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="21" lineNum="66" parent="globals/MinimalistFaceView" pc="268437298" symbol="bindLabels"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="21" lineNum="67" parent="globals/MinimalistFaceView" pc="268437310" symbol="bindLabels"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="21" lineNum="68" parent="globals/MinimalistFaceView" pc="268437344" symbol="bindLabels"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="21" lineNum="69" parent="globals/MinimalistFaceView" pc="268437378" symbol="bindLabels"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="22" lineNum="56" parent="globals/MinimalistFaceView" pc="268437416" symbol="invalidateCache"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="22" lineNum="57" parent="globals/MinimalistFaceView" pc="268437418" symbol="invalidateCache"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="22" lineNum="58" parent="globals/MinimalistFaceView" pc="268437427" symbol="invalidateCache"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="22" lineNum="59" parent="globals/MinimalistFaceView" pc="268437436" symbol="invalidateCache"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="22" lineNum="60" parent="globals/MinimalistFaceView" pc="268437445" symbol="invalidateCache"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="22" lineNum="61" parent="globals/MinimalistFaceView" pc="268437458" symbol="invalidateCache"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="23" lineNum="42" parent="globals/MinimalistFaceView" pc="268437472" symbol="onEnterSleep"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="23" lineNum="43" parent="globals/MinimalistFaceView" pc="268437474" symbol="onEnterSleep"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="23" lineNum="44" parent="globals/MinimalistFaceView" pc="268437484" symbol="onEnterSleep"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="24" lineNum="28" parent="globals/MinimalistFaceView" pc="268437501" symbol="initialize"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="24" lineNum="29" parent="globals/MinimalistFaceView" pc="268437503" symbol="initialize"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="74" parent="globals/MinimalistFaceView" pc="268437522" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="77" parent="globals/MinimalistFaceView" pc="268437526" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="78" parent="globals/MinimalistFaceView" pc="268437537" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="79" parent="globals/MinimalistFaceView" pc="268437559" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="80" parent="globals/MinimalistFaceView" pc="268437571" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="84" parent="globals/MinimalistFaceView" pc="268437575" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="87" parent="globals/MinimalistFaceView" pc="268437587" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="88" parent="globals/MinimalistFaceView" pc="268437604" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="91" parent="globals/MinimalistFaceView" pc="268437621" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="92" parent="globals/MinimalistFaceView" pc="268437644" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="93" parent="globals/MinimalistFaceView" pc="268437654" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="94" parent="globals/MinimalistFaceView" pc="268437660" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="95" parent="globals/MinimalistFaceView" pc="268437670" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="97" parent="globals/MinimalistFaceView" pc="268437696" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="101" parent="globals/MinimalistFaceView" pc="268437743" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="102" parent="globals/MinimalistFaceView" pc="268437767" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="103" parent="globals/MinimalistFaceView" pc="268437777" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="104" parent="globals/MinimalistFaceView" pc="268437787" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="105" parent="globals/MinimalistFaceView" pc="268437797" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="107" parent="globals/MinimalistFaceView" pc="268437807" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="107" parent="globals/MinimalistFaceView" pc="268437818" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="108" parent="globals/MinimalistFaceView" pc="268437828" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="108" parent="globals/MinimalistFaceView" pc="268437839" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="109" parent="globals/MinimalistFaceView" pc="268437849" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="109" parent="globals/MinimalistFaceView" pc="268437860" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="110" parent="globals/MinimalistFaceView" pc="268437870" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="110" parent="globals/MinimalistFaceView" pc="268437881" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="111" parent="globals/MinimalistFaceView" pc="268437891" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="111" parent="globals/MinimalistFaceView" pc="268437902" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="112" parent="globals/MinimalistFaceView" pc="268437912" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="112" parent="globals/MinimalistFaceView" pc="268437923" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="113" parent="globals/MinimalistFaceView" pc="268437933" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="114" parent="globals/MinimalistFaceView" pc="268437940" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="118" parent="globals/MinimalistFaceView" pc="268438019" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="119" parent="globals/MinimalistFaceView" pc="268438056" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="120" parent="globals/MinimalistFaceView" pc="268438094" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="122" parent="globals/MinimalistFaceView" pc="268438110" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="123" parent="globals/MinimalistFaceView" pc="268438141" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="123" parent="globals/MinimalistFaceView" pc="268438152" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="124" parent="globals/MinimalistFaceView" pc="268438162" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="124" parent="globals/MinimalistFaceView" pc="268438173" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="127" parent="globals/MinimalistFaceView" pc="268438183" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="128" parent="globals/MinimalistFaceView" pc="268438196" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="129" parent="globals/MinimalistFaceView" pc="268438214" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="130" parent="globals/MinimalistFaceView" pc="268438222" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="132" parent="globals/MinimalistFaceView" pc="268438247" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="140" parent="globals/MinimalistFaceView" pc="268438285" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="141" parent="globals/MinimalistFaceView" pc="268438333" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="144" parent="globals/MinimalistFaceView" pc="268438337" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="145" parent="globals/MinimalistFaceView" pc="268438347" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="146" parent="globals/MinimalistFaceView" pc="268438357" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="148" parent="globals/MinimalistFaceView" pc="268438367" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="149" parent="globals/MinimalistFaceView" pc="268438377" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="150" parent="globals/MinimalistFaceView" pc="268438387" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="153" parent="globals/MinimalistFaceView" pc="268438403" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="154" parent="globals/MinimalistFaceView" pc="268438425" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="156" parent="globals/MinimalistFaceView" pc="268438437" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="157" parent="globals/MinimalistFaceView" pc="268438458" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="159" parent="globals/MinimalistFaceView" pc="268438481" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="160" parent="globals/MinimalistFaceView" pc="268438502" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="162" parent="globals/MinimalistFaceView" pc="268438525" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="163" parent="globals/MinimalistFaceView" pc="268438552" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceView.mc" id="26" lineNum="168" parent="globals/MinimalistFaceView" pc="268438581" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceApp.mc" id="27" lineNum="11" parent="globals/MinimalistFaceApp" pc="268438606" symbol="onStart"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceApp.mc" id="28" lineNum="14" parent="globals/MinimalistFaceApp" pc="268438609" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceApp.mc" id="28" lineNum="15" parent="globals/MinimalistFaceApp" pc="268438611" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceApp.mc" id="29" lineNum="7" parent="globals/MinimalistFaceApp" pc="268438648" symbol="initialize"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceApp.mc" id="29" lineNum="8" parent="globals/MinimalistFaceApp" pc="268438650" symbol="initialize"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\MinimalistFaceApp.mc" id="30" lineNum="12" parent="globals/MinimalistFaceApp" pc="268438669" symbol="onStop"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceApp.mc" id="31" lineNum="11" parent="globals/BrutalistFaceApp" pc="268438672" symbol="onStart"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceApp.mc" id="32" lineNum="14" parent="globals/BrutalistFaceApp" pc="268438675" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceApp.mc" id="32" lineNum="15" parent="globals/BrutalistFaceApp" pc="268438677" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceApp.mc" id="33" lineNum="7" parent="globals/BrutalistFaceApp" pc="268438714" symbol="initialize"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceApp.mc" id="33" lineNum="8" parent="globals/BrutalistFaceApp" pc="268438716" symbol="initialize"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BrutalistFaceApp.mc" id="34" lineNum="12" parent="globals/BrutalistFaceApp" pc="268438735" symbol="onStop"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="35" lineNum="38" parent="globals/Rez/Layouts" pc="268438738" symbol="WatchFace"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="35" lineNum="39" parent="globals/Rez/Layouts" pc="268438750" symbol="WatchFace"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="35" lineNum="41" parent="globals/Rez/Layouts" pc="268438763" symbol="WatchFace"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="35" lineNum="43" parent="globals/Rez/Layouts" pc="268438776" symbol="WatchFace"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="35" lineNum="45" parent="globals/Rez/Layouts" pc="268438894" symbol="WatchFace"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="35" lineNum="47" parent="globals/Rez/Layouts" pc="268439012" symbol="WatchFace"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="35" lineNum="49" parent="globals/Rez/Layouts" pc="268439130" symbol="WatchFace"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="36" lineNum="19" parent="globals/Rez/Layouts" pc="268439167" symbol="WatchFaceBrutalist"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="36" lineNum="20" parent="globals/Rez/Layouts" pc="268439179" symbol="WatchFaceBrutalist"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="36" lineNum="21" parent="globals/Rez/Layouts" pc="268439220" symbol="WatchFaceBrutalist"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="36" lineNum="22" parent="globals/Rez/Layouts" pc="268439261" symbol="WatchFaceBrutalist"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="36" lineNum="23" parent="globals/Rez/Layouts" pc="268439302" symbol="WatchFaceBrutalist"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="36" lineNum="25" parent="globals/Rez/Layouts" pc="268439315" symbol="WatchFaceBrutalist"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="36" lineNum="27" parent="globals/Rez/Layouts" pc="268439328" symbol="WatchFaceBrutalist"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="36" lineNum="29" parent="globals/Rez/Layouts" pc="268439443" symbol="WatchFaceBrutalist"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="36" lineNum="31" parent="globals/Rez/Layouts" pc="268439581" symbol="WatchFaceBrutalist"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="36" lineNum="33" parent="globals/Rez/Layouts" pc="268439696" symbol="WatchFaceBrutalist"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="36" lineNum="35" parent="globals/Rez/Layouts" pc="268439811" symbol="WatchFaceBrutalist"/>
     </pcToLineNum>
     <symbolTable>
         <entry id="8388639" module="true" symbol="Graphics"/>
-        <entry field="true" id="38" symbol="matrixDate"/>
+        <entry field="true" id="40" symbol="matrixDate"/>
+        <entry field="true" id="8389346" symbol="text"/>
         <entry field="true" id="22" symbol="&lt;globals/BrutalistFaceView/&lt;&gt;lastTime&gt;"/>
+        <entry field="true" id="23" symbol="&lt;globals/BrutalistFaceView/&lt;&gt;notifDotLabel&gt;"/>
         <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
         <entry id="7" object="true" symbol="BrutalistFaceApp"/>
-        <entry field="true" id="26" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;batteryMinute&gt;"/>
-        <entry id="36" method="true" symbol="WatchFaceBrutalist"/>
+        <entry field="true" id="28" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;batteryMinute&gt;"/>
+        <entry id="38" method="true" symbol="WatchFaceBrutalist"/>
         <entry field="true" id="17" symbol="&lt;globals/BrutalistFaceView/&lt;&gt;dateLabel&gt;"/>
         <entry field="true" id="21" symbol="&lt;globals/BrutalistFaceView/&lt;&gt;lastDate&gt;"/>
         <entry field="true" id="14" symbol="&lt;globals/BrutalistFaceView/&lt;&gt;batteryPct&gt;"/>
         <entry id="8388924" module="true" symbol="Gregorian"/>
-        <entry field="true" id="27" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;batteryPct&gt;"/>
+        <entry field="true" id="29" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;batteryPct&gt;"/>
         <entry field="true" id="8388611" module="true" symbol="Toybox"/>
-        <entry field="true" id="39" symbol="matrixTime"/>
+        <entry field="true" id="41" symbol="matrixTime"/>
         <entry id="11" method="true" symbol="getBrutalistApp"/>
         <entry id="16" method="true" symbol="bindLabels"/>
         <entry field="true" id="13" symbol="&lt;globals/BrutalistFaceView/&lt;&gt;batteryMinute&gt;"/>
-        <entry field="true" id="40" symbol="AppName"/>
+        <entry field="true" id="42" symbol="AppName"/>
         <entry id="6" module="true" symbol="globals/Rez/Strings"/>
+        <entry id="8391829" symbol="visible"/>
         <entry id="8388772" module="true" object="true" symbol="Fonts"/>
         <entry id="8388648" module="true" symbol="WatchUi"/>
         <entry id="2" module="true" symbol="globals/Rez"/>
-        <entry field="true" id="29" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;dateLabel&gt;"/>
+        <entry field="true" id="31" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;dateLabel&gt;"/>
         <entry id="8389124" method="true" symbol="onUpdate"/>
         <entry id="8389375" method="true" object="true" symbol="WatchFace"/>
         <entry field="true" id="8389065" symbol="locY"/>
@@ -248,14 +261,15 @@
         <entry field="true" id="19" symbol="&lt;globals/BrutalistFaceView/&lt;&gt;isSleeping&gt;"/>
         <entry id="8389275" method="true" symbol="getApp"/>
         <entry id="5" module="true" symbol="globals/Rez/Layouts"/>
+        <entry id="24" method="true" symbol="onNotificationMessage"/>
         <entry id="8" object="true" symbol="BrutalistFaceView"/>
-        <entry field="true" id="41" symbol="BrutalistFaceName"/>
+        <entry field="true" id="43" symbol="BrutalistFaceName"/>
         <entry id="8389122" method="true" symbol="onLayout"/>
-        <entry field="true" id="30" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;isSleeping&gt;"/>
+        <entry field="true" id="32" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;isSleeping&gt;"/>
         <entry id="8389376" method="true" symbol="onEnterSleep"/>
         <entry field="true" id="8389063" symbol="identifier"/>
         <entry id="8389349" symbol="justification"/>
-        <entry field="true" id="23" symbol="&lt;globals/BrutalistFaceView/&lt;&gt;timeLabel&gt;"/>
+        <entry field="true" id="25" symbol="&lt;globals/BrutalistFaceView/&lt;&gt;timeLabel&gt;"/>
         <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
         <entry field="true" id="12" symbol="&lt;globals/BrutalistFaceView/&lt;&gt;batteryLabel&gt;"/>
         <entry id="18" method="true" symbol="invalidateCache"/>
@@ -264,86 +278,89 @@
         <entry id="8388645" module="true" symbol="Time"/>
         <entry id="8388769" module="true" object="true" symbol="Rez"/>
         <entry id="8388640" module="true" symbol="Lang"/>
-        <entry field="true" id="35" symbol="LauncherIcon"/>
+        <entry field="true" id="37" symbol="LauncherIcon"/>
         <entry id="8388610" symbol="statics"/>
         <entry id="8389123" method="true" symbol="onShow"/>
         <entry id="10" object="true" symbol="MinimalistFaceView"/>
         <entry id="8389350" module="true" symbol="globals"/>
-        <entry field="true" id="25" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;batteryLabel&gt;"/>
+        <entry field="true" id="27" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;batteryLabel&gt;"/>
         <entry field="true" id="20" symbol="&lt;globals/BrutalistFaceView/&lt;&gt;lastBattery&gt;"/>
         <entry id="8388770" module="true" object="true" symbol="Strings"/>
-        <entry field="true" id="34" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;timeLabel&gt;"/>
+        <entry field="true" id="36" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;timeLabel&gt;"/>
         <entry id="8388702" method="true" symbol="initialize"/>
         <entry id="8389279" method="true" symbol="onStart"/>
         <entry id="8389280" method="true" symbol="getInitialView"/>
-        <entry field="true" id="31" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;lastBattery&gt;"/>
+        <entry field="true" id="33" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;lastBattery&gt;"/>
         <entry id="8389281" method="true" symbol="onStop"/>
         <entry field="true" id="8389347" symbol="color"/>
-        <entry field="true" id="33" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;lastTime&gt;"/>
+        <entry field="true" id="35" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;lastTime&gt;"/>
         <entry id="9" object="true" symbol="MinimalistFaceApp"/>
-        <entry id="24" module="true" symbol="Layouts"/>
+        <entry id="26" module="true" symbol="Layouts"/>
+        <entry id="8392365" module="true" symbol="Notifications"/>
         <entry id="4" module="true" symbol="globals/Rez/Fonts"/>
         <entry field="true" id="15" symbol="&lt;globals/BrutalistFaceView/&lt;&gt;batteryStr&gt;"/>
-        <entry field="true" id="32" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;lastDate&gt;"/>
+        <entry field="true" id="34" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;lastDate&gt;"/>
         <entry id="8389125" method="true" symbol="onHide"/>
-        <entry field="true" id="37" symbol="matrixBattery"/>
+        <entry field="true" id="39" symbol="matrixBattery"/>
         <entry id="8388635" module="true" symbol="Application"/>
-        <entry field="true" id="28" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;batteryStr&gt;"/>
+        <entry field="true" id="30" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;batteryStr&gt;"/>
     </symbolTable>
     <localVars>
-        <entry arg="true" endPc="268435711" name="dc" stackId="1" startPc="268435668"/>
-        <entry arg="true" endPc="268437015" name="dc" stackId="1" startPc="268435938"/>
-        <entry endPc="268437014" name="clockTime" stackId="2" startPc="268435942"/>
-        <entry endPc="268437014" name="now" stackId="3" startPc="268435942"/>
-        <entry endPc="268437014" name="is24Hour" stackId="4" startPc="268435942"/>
-        <entry endPc="268437014" name="hours" stackId="5" startPc="268435942"/>
-        <entry endPc="268437014" name="timeStr" stackId="6" startPc="268435942"/>
-        <entry endPc="268437014" name="greg" stackId="7" startPc="268435942"/>
-        <entry endPc="268437014" name="dow" stackId="8" startPc="268435942"/>
-        <entry endPc="268437014" name="dom" stackId="9" startPc="268435942"/>
-        <entry endPc="268437014" name="mon" stackId="10" startPc="268435942"/>
-        <entry endPc="268437014" name="yr" stackId="11" startPc="268435942"/>
-        <entry endPc="268437014" name="dayCode" stackId="12" startPc="268435942"/>
-        <entry endPc="268437014" name="dateStr" stackId="13" startPc="268435942"/>
-        <entry endPc="268436691" name="filledBars" stackId="14" startPc="268436466"/>
-        <entry endPc="268436691" name="i" stackId="15" startPc="268436624"/>
-        <entry endPc="268437014" name="oldTime" stackId="16" startPc="268435942"/>
-        <entry endPc="268437014" name="oldDate" stackId="17" startPc="268435942"/>
-        <entry endPc="268437014" name="oldBattery" stackId="18" startPc="268435942"/>
-        <entry arg="true" endPc="268437115" name="dc" stackId="1" startPc="268437072"/>
-        <entry arg="true" endPc="268438425" name="dc" stackId="1" startPc="268437342"/>
-        <entry endPc="268438424" name="clockTime" stackId="2" startPc="268437346"/>
-        <entry endPc="268438424" name="now" stackId="3" startPc="268437346"/>
-        <entry endPc="268438424" name="is24Hour" stackId="4" startPc="268437346"/>
-        <entry endPc="268438424" name="hours" stackId="5" startPc="268437346"/>
-        <entry endPc="268438424" name="timeStr" stackId="6" startPc="268437346"/>
-        <entry endPc="268438424" name="greg" stackId="7" startPc="268437346"/>
-        <entry endPc="268438424" name="dow" stackId="8" startPc="268437346"/>
-        <entry endPc="268438424" name="dom" stackId="9" startPc="268437346"/>
-        <entry endPc="268438424" name="mon" stackId="10" startPc="268437346"/>
-        <entry endPc="268438424" name="yr" stackId="11" startPc="268437346"/>
-        <entry endPc="268438424" name="dayCode" stackId="12" startPc="268437346"/>
-        <entry endPc="268438424" name="dateStr" stackId="13" startPc="268437346"/>
-        <entry endPc="268438101" name="filledBars" stackId="14" startPc="268437876"/>
-        <entry endPc="268438101" name="i" stackId="15" startPc="268438034"/>
-        <entry endPc="268438424" name="oldTime" stackId="16" startPc="268437346"/>
-        <entry endPc="268438424" name="oldDate" stackId="17" startPc="268437346"/>
-        <entry endPc="268438424" name="oldBattery" stackId="18" startPc="268437346"/>
-        <entry arg="true" endPc="268438986" name="dc" stackId="1" startPc="268438558"/>
-        <entry endPc="268438986" name="rez_cmp_local_var_dc_getHeight" stackId="2" startPc="268438570"/>
-        <entry endPc="268438986" name="rez_cmp_local_var_dc_getWidth" stackId="3" startPc="268438570"/>
-        <entry endPc="268438986" name="rez_cmp_local_text_HoursAndMinutes" stackId="4" startPc="268438570"/>
-        <entry endPc="268438986" name="rez_cmp_local_text_Date" stackId="5" startPc="268438570"/>
-        <entry endPc="268438986" name="rez_cmp_local_text_Battery" stackId="6" startPc="268438570"/>
-        <entry arg="true" endPc="268439529" name="dc" stackId="1" startPc="268438987"/>
-        <entry endPc="268439529" name="local_Rez_Fonts_matrixTime" stackId="2" startPc="268438999"/>
-        <entry endPc="268439529" name="local_Rez_Fonts_matrixDate" stackId="3" startPc="268438999"/>
-        <entry endPc="268439529" name="local_Rez_Fonts_matrixBattery" stackId="4" startPc="268438999"/>
-        <entry endPc="268439529" name="rez_cmp_local_var_dc_getHeight" stackId="5" startPc="268438999"/>
-        <entry endPc="268439529" name="rez_cmp_local_var_dc_getWidth" stackId="6" startPc="268438999"/>
-        <entry endPc="268439529" name="rez_cmp_local_text_HoursAndMinutes" stackId="7" startPc="268438999"/>
-        <entry endPc="268439529" name="rez_cmp_local_text_Date" stackId="8" startPc="268438999"/>
-        <entry endPc="268439529" name="rez_cmp_local_text_Battery" stackId="9" startPc="268438999"/>
+        <entry arg="true" endPc="268435743" name="dc" stackId="1" startPc="268435700"/>
+        <entry arg="true" endPc="268436096" name="message" stackId="1" startPc="268435983"/>
+        <entry arg="true" endPc="268437195" name="dc" stackId="1" startPc="268436118"/>
+        <entry endPc="268437194" name="clockTime" stackId="2" startPc="268436122"/>
+        <entry endPc="268437194" name="now" stackId="3" startPc="268436122"/>
+        <entry endPc="268437194" name="is24Hour" stackId="4" startPc="268436122"/>
+        <entry endPc="268437194" name="hours" stackId="5" startPc="268436122"/>
+        <entry endPc="268437194" name="timeStr" stackId="6" startPc="268436122"/>
+        <entry endPc="268437194" name="greg" stackId="7" startPc="268436122"/>
+        <entry endPc="268437194" name="dow" stackId="8" startPc="268436122"/>
+        <entry endPc="268437194" name="dom" stackId="9" startPc="268436122"/>
+        <entry endPc="268437194" name="mon" stackId="10" startPc="268436122"/>
+        <entry endPc="268437194" name="yr" stackId="11" startPc="268436122"/>
+        <entry endPc="268437194" name="dayCode" stackId="12" startPc="268436122"/>
+        <entry endPc="268437194" name="dateStr" stackId="13" startPc="268436122"/>
+        <entry endPc="268436871" name="filledBars" stackId="14" startPc="268436646"/>
+        <entry endPc="268436871" name="i" stackId="15" startPc="268436804"/>
+        <entry endPc="268437194" name="oldTime" stackId="16" startPc="268436122"/>
+        <entry endPc="268437194" name="oldDate" stackId="17" startPc="268436122"/>
+        <entry endPc="268437194" name="oldBattery" stackId="18" startPc="268436122"/>
+        <entry arg="true" endPc="268437295" name="dc" stackId="1" startPc="268437252"/>
+        <entry arg="true" endPc="268438605" name="dc" stackId="1" startPc="268437522"/>
+        <entry endPc="268438604" name="clockTime" stackId="2" startPc="268437526"/>
+        <entry endPc="268438604" name="now" stackId="3" startPc="268437526"/>
+        <entry endPc="268438604" name="is24Hour" stackId="4" startPc="268437526"/>
+        <entry endPc="268438604" name="hours" stackId="5" startPc="268437526"/>
+        <entry endPc="268438604" name="timeStr" stackId="6" startPc="268437526"/>
+        <entry endPc="268438604" name="greg" stackId="7" startPc="268437526"/>
+        <entry endPc="268438604" name="dow" stackId="8" startPc="268437526"/>
+        <entry endPc="268438604" name="dom" stackId="9" startPc="268437526"/>
+        <entry endPc="268438604" name="mon" stackId="10" startPc="268437526"/>
+        <entry endPc="268438604" name="yr" stackId="11" startPc="268437526"/>
+        <entry endPc="268438604" name="dayCode" stackId="12" startPc="268437526"/>
+        <entry endPc="268438604" name="dateStr" stackId="13" startPc="268437526"/>
+        <entry endPc="268438281" name="filledBars" stackId="14" startPc="268438056"/>
+        <entry endPc="268438281" name="i" stackId="15" startPc="268438214"/>
+        <entry endPc="268438604" name="oldTime" stackId="16" startPc="268437526"/>
+        <entry endPc="268438604" name="oldDate" stackId="17" startPc="268437526"/>
+        <entry endPc="268438604" name="oldBattery" stackId="18" startPc="268437526"/>
+        <entry arg="true" endPc="268439166" name="dc" stackId="1" startPc="268438738"/>
+        <entry endPc="268439166" name="rez_cmp_local_var_dc_getHeight" stackId="2" startPc="268438750"/>
+        <entry endPc="268439166" name="rez_cmp_local_var_dc_getWidth" stackId="3" startPc="268438750"/>
+        <entry endPc="268439166" name="rez_cmp_local_text_HoursAndMinutes" stackId="4" startPc="268438750"/>
+        <entry endPc="268439166" name="rez_cmp_local_text_Date" stackId="5" startPc="268438750"/>
+        <entry endPc="268439166" name="rez_cmp_local_text_Battery" stackId="6" startPc="268438750"/>
+        <entry arg="true" endPc="268439857" name="dc" stackId="1" startPc="268439167"/>
+        <entry endPc="268439857" name="local_Rez_Fonts_matrixTime" stackId="2" startPc="268439179"/>
+        <entry endPc="268439857" name="local_Rez_Fonts_matrixDate" stackId="3" startPc="268439179"/>
+        <entry endPc="268439857" name="local_Rez_Fonts_matrixBattery" stackId="4" startPc="268439179"/>
+        <entry endPc="268439857" name="rez_cmp_local_var_dc_getHeight" stackId="5" startPc="268439179"/>
+        <entry endPc="268439857" name="rez_cmp_local_var_dc_getWidth" stackId="6" startPc="268439179"/>
+        <entry endPc="268439857" name="rez_cmp_local_text_HoursAndMinutes" stackId="7" startPc="268439179"/>
+        <entry endPc="268439857" name="rez_cmp_local_text_NotifDot" stackId="8" startPc="268439179"/>
+        <entry endPc="268439857" name="rez_cmp_local_text_Date" stackId="9" startPc="268439179"/>
+        <entry endPc="268439857" name="rez_cmp_local_text_Battery" stackId="10" startPc="268439179"/>
     </localVars>
     <deviceInfo deviceVersion="45fe3cbb0de8ea0a70e12628d2697915f1272301" partNumber="006-B3869-00"/>
     <annotations>
@@ -357,14 +374,14 @@
     <dataEntryOffsetMappings>
         <dataEntry label="globals" offset="71" parentId="" symbolId="globals" type="module"/>
         <dataEntry label="globals/BrutalistFaceView" offset="166" parentId="globals" symbolId="BrutalistFaceView" type="class"/>
-        <dataEntry label="globals/Rez" offset="357" parentId="globals" symbolId="Rez" type="module"/>
-        <dataEntry label="globals/MinimalistFaceView" offset="420" parentId="globals" symbolId="MinimalistFaceView" type="class"/>
-        <dataEntry label="globals/MinimalistFaceApp" offset="611" parentId="globals" symbolId="MinimalistFaceApp" type="class"/>
-        <dataEntry label="globals/BrutalistFaceApp" offset="682" parentId="globals" symbolId="BrutalistFaceApp" type="class"/>
-        <dataEntry label="globals/Rez/Drawables" offset="753" parentId="Rez" symbolId="Drawables" type="module"/>
-        <dataEntry label="globals/Rez/Layouts" offset="792" parentId="Rez" symbolId="Layouts" type="module"/>
-        <dataEntry label="globals/Rez/Fonts" offset="839" parentId="Rez" symbolId="Fonts" type="module"/>
-        <dataEntry label="globals/Rez/Strings" offset="894" parentId="Rez" symbolId="Strings" type="module"/>
+        <dataEntry label="globals/Rez" offset="373" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/MinimalistFaceView" offset="436" parentId="globals" symbolId="MinimalistFaceView" type="class"/>
+        <dataEntry label="globals/MinimalistFaceApp" offset="627" parentId="globals" symbolId="MinimalistFaceApp" type="class"/>
+        <dataEntry label="globals/BrutalistFaceApp" offset="698" parentId="globals" symbolId="BrutalistFaceApp" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="769" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Layouts" offset="808" parentId="Rez" symbolId="Layouts" type="module"/>
+        <dataEntry label="globals/Rez/Fonts" offset="855" parentId="Rez" symbolId="Fonts" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="910" parentId="Rez" symbolId="Strings" type="module"/>
     </dataEntryOffsetMappings>
     <functions>
         <functionEntry accessMode="public" endPc="268435478" name="&lt;init&gt;" parent="BrutalistFaceView" startPc="268435460">
@@ -391,29 +408,33 @@
         <functionEntry accessMode="public" endPc="268435652" name="onExitSleep" parent="BrutalistFaceView" startPc="268435612">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435667" name="onShow" parent="BrutalistFaceView" startPc="268435653">
+        <functionEntry accessMode="public" endPc="268435699" name="onShow" parent="BrutalistFaceView" startPc="268435653">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435711" name="onLayout" parent="BrutalistFaceView" startPc="268435668">
+        <functionEntry accessMode="public" endPc="268435743" name="onLayout" parent="BrutalistFaceView" startPc="268435700">
             <param id="dc"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435831" name="bindLabels" parent="BrutalistFaceView" startPc="268435712">
+        <functionEntry accessMode="public" endPc="268435897" name="bindLabels" parent="BrutalistFaceView" startPc="268435744">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435887" name="invalidateCache" parent="BrutalistFaceView" startPc="268435832">
+        <functionEntry accessMode="public" endPc="268435953" name="invalidateCache" parent="BrutalistFaceView" startPc="268435898">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435916" name="onEnterSleep" parent="BrutalistFaceView" startPc="268435888">
+        <functionEntry accessMode="public" endPc="268435982" name="onEnterSleep" parent="BrutalistFaceView" startPc="268435954">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268435937" name="initialize" parent="BrutalistFaceView" startPc="268435917">
+        <functionEntry accessMode="public" endPc="268436096" name="onNotificationMessage" parent="BrutalistFaceView" startPc="268435983">
+            <param id="message"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436117" name="initialize" parent="BrutalistFaceView" startPc="268436097">
             <documentation/>
         </functionEntry>
         <functionEntry accessMode="public" name="onHide" parent="BrutalistFaceView">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268437015" name="onUpdate" parent="BrutalistFaceView" startPc="268435938">
+        <functionEntry accessMode="public" endPc="268437195" name="onUpdate" parent="BrutalistFaceView" startPc="268436118">
             <param id="dc"/>
             <documentation/>
         </functionEntry>
@@ -429,68 +450,68 @@
         <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268437056" name="onExitSleep" parent="MinimalistFaceView" startPc="268437016">
+        <functionEntry accessMode="public" endPc="268437236" name="onExitSleep" parent="MinimalistFaceView" startPc="268437196">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268437071" name="onShow" parent="MinimalistFaceView" startPc="268437057">
+        <functionEntry accessMode="public" endPc="268437251" name="onShow" parent="MinimalistFaceView" startPc="268437237">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268437115" name="onLayout" parent="MinimalistFaceView" startPc="268437072">
+        <functionEntry accessMode="public" endPc="268437295" name="onLayout" parent="MinimalistFaceView" startPc="268437252">
             <param id="dc"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268437235" name="bindLabels" parent="MinimalistFaceView" startPc="268437116">
+        <functionEntry accessMode="public" endPc="268437415" name="bindLabels" parent="MinimalistFaceView" startPc="268437296">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268437291" name="invalidateCache" parent="MinimalistFaceView" startPc="268437236">
+        <functionEntry accessMode="public" endPc="268437471" name="invalidateCache" parent="MinimalistFaceView" startPc="268437416">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268437320" name="onEnterSleep" parent="MinimalistFaceView" startPc="268437292">
+        <functionEntry accessMode="public" endPc="268437500" name="onEnterSleep" parent="MinimalistFaceView" startPc="268437472">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268437341" name="initialize" parent="MinimalistFaceView" startPc="268437321">
+        <functionEntry accessMode="public" endPc="268437521" name="initialize" parent="MinimalistFaceView" startPc="268437501">
             <documentation/>
         </functionEntry>
         <functionEntry accessMode="public" name="onHide" parent="MinimalistFaceView">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268438425" name="onUpdate" parent="MinimalistFaceView" startPc="268437342">
+        <functionEntry accessMode="public" endPc="268438605" name="onUpdate" parent="MinimalistFaceView" startPc="268437522">
             <param id="dc"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268438428" name="onStart" parent="MinimalistFaceApp" startPc="268438426">
+        <functionEntry accessMode="public" endPc="268438608" name="onStart" parent="MinimalistFaceApp" startPc="268438606">
             <param id="state"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268438467" name="getInitialView" parent="MinimalistFaceApp" startPc="268438429">
+        <functionEntry accessMode="public" endPc="268438647" name="getInitialView" parent="MinimalistFaceApp" startPc="268438609">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268438488" name="initialize" parent="MinimalistFaceApp" startPc="268438468">
+        <functionEntry accessMode="public" endPc="268438668" name="initialize" parent="MinimalistFaceApp" startPc="268438648">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268438491" name="onStop" parent="MinimalistFaceApp" startPc="268438489">
+        <functionEntry accessMode="public" endPc="268438671" name="onStop" parent="MinimalistFaceApp" startPc="268438669">
             <param id="state"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268438494" name="onStart" parent="BrutalistFaceApp" startPc="268438492">
+        <functionEntry accessMode="public" endPc="268438674" name="onStart" parent="BrutalistFaceApp" startPc="268438672">
             <param id="state"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268438533" name="getInitialView" parent="BrutalistFaceApp" startPc="268438495">
+        <functionEntry accessMode="public" endPc="268438713" name="getInitialView" parent="BrutalistFaceApp" startPc="268438675">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268438554" name="initialize" parent="BrutalistFaceApp" startPc="268438534">
+        <functionEntry accessMode="public" endPc="268438734" name="initialize" parent="BrutalistFaceApp" startPc="268438714">
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268438557" name="onStop" parent="BrutalistFaceApp" startPc="268438555">
+        <functionEntry accessMode="public" endPc="268438737" name="onStop" parent="BrutalistFaceApp" startPc="268438735">
             <param id="state"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268438986" name="WatchFace" parent="Layouts" startPc="268438558">
+        <functionEntry accessMode="public" endPc="268439166" name="WatchFace" parent="Layouts" startPc="268438738">
             <param id="dc"/>
             <documentation/>
         </functionEntry>
-        <functionEntry accessMode="public" endPc="268439529" name="WatchFaceBrutalist" parent="Layouts" startPc="268438987">
+        <functionEntry accessMode="public" endPc="268439857" name="WatchFaceBrutalist" parent="Layouts" startPc="268439167">
             <param id="dc"/>
             <documentation/>
         </functionEntry>

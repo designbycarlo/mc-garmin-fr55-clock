@@ -26,11 +26,13 @@ module Rez {
 
             var rez_cmp_local_text_HoursAndMinutes = new WatchUi.Text({:identifier=>"HoursAndMinutes", :color=>0xFFFFFF, :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>(rez_cmp_local_var_dc_getHeight * (36 / 100.0)), :justification=>Graphics.TEXT_JUSTIFY_CENTER|Graphics.TEXT_JUSTIFY_VCENTER, :font=>local_Rez_Fonts_matrixTime});
 
+            var rez_cmp_local_text_NotifDot = new WatchUi.Text({:identifier=>"NotifDot", :visible=>false, :color=>0xFFFFFF, :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>(rez_cmp_local_var_dc_getHeight * (20 / 100.0)), :text=>".", :justification=>Graphics.TEXT_JUSTIFY_CENTER|Graphics.TEXT_JUSTIFY_VCENTER, :font=>local_Rez_Fonts_matrixTime});
+
             var rez_cmp_local_text_Date = new WatchUi.Text({:identifier=>"Date", :color=>0xFFFFFF, :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>(rez_cmp_local_var_dc_getHeight * (62 / 100.0)), :justification=>Graphics.TEXT_JUSTIFY_CENTER|Graphics.TEXT_JUSTIFY_VCENTER, :font=>local_Rez_Fonts_matrixDate});
 
             var rez_cmp_local_text_Battery = new WatchUi.Text({:identifier=>"Battery", :color=>0xFFFFFF, :locX=>(rez_cmp_local_var_dc_getWidth * 0.5), :locY=>(rez_cmp_local_var_dc_getHeight * (80 / 100.0)), :justification=>Graphics.TEXT_JUSTIFY_CENTER|Graphics.TEXT_JUSTIFY_VCENTER, :font=>local_Rez_Fonts_matrixBattery});
 
-            return [rez_cmp_local_text_HoursAndMinutes, rez_cmp_local_text_Date, rez_cmp_local_text_Battery] as Array<WatchUi.Drawable>;
+            return [rez_cmp_local_text_HoursAndMinutes, rez_cmp_local_text_NotifDot, rez_cmp_local_text_Date, rez_cmp_local_text_Battery] as Array<WatchUi.Drawable>;
         }
 
         function WatchFace(dc as Graphics.Dc) as Array<WatchUi.Drawable> {
