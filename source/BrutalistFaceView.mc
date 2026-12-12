@@ -92,7 +92,7 @@ class BrutalistFaceView extends WatchUi.WatchFace {
             hours = hours % 12;
             hours = (hours == 0) ? 12 : hours;
         }
-        var timeStr = hours.format("%02d") + clockTime.min.format("%02d");
+        var timeStr = hours.format("%02d") + ":" + clockTime.min.format("%02d");
 
         // Calculate date: <daycode>.<month>.<day>.<yy>, e.g. Sa.12.12.26
         var greg = Gregorian.info(now, Time.FORMAT_SHORT);
