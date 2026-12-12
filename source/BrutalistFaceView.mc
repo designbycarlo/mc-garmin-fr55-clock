@@ -4,11 +4,11 @@ import Toybox.System;
 import Toybox.WatchUi;
 import Toybox.Time;
 import Toybox.Time.Gregorian;
-import Toybox.Notifications;
 
 class BrutalistFaceView extends WatchUi.WatchFace {
 
     private const COLOR_BG = 0x000000;
+
     private var isSleeping = false;
 
     // Last rendered values: skip redraws when nothing visible changed
@@ -25,22 +25,20 @@ class BrutalistFaceView extends WatchUi.WatchFace {
     private var timeLabel = null;
     private var dateLabel = null;
     private var batteryLabel = null;
-    private var notifDotLabel = null;
 
     function initialize() {
         WatchFace.initialize();
     }
 
-    // 1. Inflate and bind the XML layout resource tree structure
+    // Inflate and bind the XML layout resource tree structure
     function onLayout(dc as Dc) as Void {
         setLayout(Rez.Layouts.WatchFaceBrutalist(dc));
     }
 
     function onShow() as Void {
-            Notifications.registerForNotificationMessages(self.method(:onNotificationMessage));
-            // Force a full repaint whenever the face is shown
-            invalidateCache();
-        }
+        // Force a full repaint whenever the face is shown
+        invalidateCache();
+    }
 
     function onEnterSleep() as Void {
         isSleeping = true;
@@ -54,15 +52,6 @@ class BrutalistFaceView extends WatchUi.WatchFace {
     }
 
     function onHide() as Void {}
-
-    function onNotificationMessage(message as Notifications.NotificationMessage) as Void {
-        if (message.type == Notifications.NOTIFICATION_MESSAGE_TYPE_DISMISSED) {
-            if (notifDotLabel != null) { notifDotLabel.setVisible(false); }
-        } else {
-            if (notifDotLabel != null) { notifDotLabel.setVisible(true); }
-        }
-        invalidateCache();
-    }
 
     // Forget the rendered state so the next tick repaints (e.g. after wake)
     function invalidateCache() as Void {
@@ -79,28 +68,24 @@ class BrutalistFaceView extends WatchUi.WatchFace {
             timeLabel = View.findDrawableById("HoursAndMinutes") as Text;
             dateLabel = View.findDrawableById("Date") as Text;
             batteryLabel = View.findDrawableById("Battery") as Text;
-            notifDotLabel = View.findDrawableById("NotifDot") as Text;
         }
     }
 
-    // 2. Main execution loop using the Layout tree
+    // Main execution loop using the layout tree
     function onUpdate(dc as Dc) as Void {
-        // ── SLEEP MODE CHECK ─────────────────────────────────
-        // Returns empty, bypassing text population if sleeping
+        // Sleep mode: clear the screen
         if (isSleeping) {
             dc.setColor(COLOR_BG, COLOR_BG);
             dc.clear();
             return;
         }
 
-        // Fetch the XML labels once and reuse them
         bindLabels();
 
-        // ── AWAKE DATA CALCULATIONS ──────────────────────────
         var clockTime = System.getClockTime();
-        var now       = Time.now();
+        var now = Time.now();
 
-        // Calculate Time
+        // Calculate time
         var is24Hour = System.getDeviceSettings().is24Hour;
         var hours = clockTime.hour;
         if (!is24Hour) {
@@ -109,34 +94,43 @@ class BrutalistFaceView extends WatchUi.WatchFace {
         }
         var timeStr = hours.format("%02d") + clockTime.min.format("%02d");
 
-        // Calculate Date: <daycode>.<month>.<day>.<yy>
-        // e.g. Saturday 12 Dec 2026 -> Sa.12.12.26
+        // Calculate date: <daycode>.<month>.<day>.<yy>, e.g. Sa.12.12.26
         var greg = Gregorian.info(now, Time.FORMAT_SHORT);
         var dow = greg.day_of_week;          // 1 = Sunday ... 7 = Saturday
         var dom = greg.day;
         var mon = greg.month;
-        var yr  = greg.year;
+        var yr = greg.year;
         var dayCode;
-        if (dow == 1)      { dayCode = "Su"; }
-        else if (dow == 2) { dayCode = "M";  }
-        else if (dow == 3) { dayCode = "T";  }
-        else if (dow == 4) { dayCode = "W";  }
-        else if (dow == 5) { dayCode = "Th"; }
-        else if (dow == 6) { dayCode = "F";  }
-        else               { dayCode = "Sa"; }
+        if (dow == 1) {
+            dayCode = "Su";
+        } else if (dow == 2) {
+            dayCode = "M";
+        } else if (dow == 3) {
+            dayCode = "T";
+        } else if (dow == 4) {
+            dayCode = "W";
+        } else if (dow == 5) {
+            dayCode = "Th";
+        } else if (dow == 6) {
+            dayCode = "F";
+        } else {
+            dayCode = "Sa";
+        }
         var dateStr = dayCode + "." + mon.format("%02d") + "." + dom.format("%02d") + "." + (yr % 100).format("%02d");
 
-        // Calculate Battery: 10 characters, one per 10%
-        // Read the system stats at most once per minute
+        // Calculate battery: 10 characters, one per 10%
         if (batteryPct < 0 || clockTime.min != batteryMinute) {
             batteryPct = System.getSystemStats().battery.toNumber();
             batteryMinute = clockTime.min;
 
             var filledBars = Math.ceil(batteryPct / 10);
-            if (filledBars < 0) { filledBars = 0; }
-            if (filledBars > 10) { filledBars = 10; }
+            if (filledBars < 0) {
+                filledBars = 0;
+            }
+            if (filledBars > 10) {
+                filledBars = 10;
+            }
 
-            // Battery as 10 characters: | for filled, . for empty
             batteryStr = "";
             for (var i = 0; i < 10; i++) {
                 if (i < filledBars) {
@@ -147,22 +141,19 @@ class BrutalistFaceView extends WatchUi.WatchFace {
             }
         }
 
-        // ── SKIP REDRAW WHEN NOTHING CHANGED ─────────────────
-        // Time changes once a minute, date once a day, battery rarely.
-        // Leave the last frame on screen otherwise.
+        // Skip redraw when nothing visible changed
         if (timeStr == lastTime && dateStr == lastDate && batteryStr == lastBattery) {
             return;
         }
 
-        var oldTime    = lastTime;
-        var oldDate    = lastDate;
+        var oldTime = lastTime;
+        var oldDate = lastDate;
         var oldBattery = lastBattery;
 
         lastTime = timeStr;
         lastDate = dateStr;
         lastBattery = batteryStr;
 
-        // ── RENDER ONLY WHAT CHANGED ─────────────────────────
         dc.setColor(COLOR_BG, COLOR_BG);
         dc.clear();
 
@@ -176,8 +167,7 @@ class BrutalistFaceView extends WatchUi.WatchFace {
             batteryLabel.setText(batteryStr);
         }
 
-        // ── EXECUTE LAYOUT RENDER ────────────────────────────
-        // Calls parent framework to draw XML labels with specified alignments automatically
+        // Draw the XML layout
         View.onUpdate(dc);
     }
 }
