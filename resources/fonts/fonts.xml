@@ -1,6 +1,7 @@
 <resources>
     <fonts>
         <font id="matrixTime" filename="matrixTime.fnt" />
-        <font id="matrixText" filename="matrixText.fnt" />
+        <font id="matrixDate" filename="matrixDate.fnt" />
+        <font id="matrixBattery" filename="matrixBattery.fnt" />
     </fonts>
 </resources>
