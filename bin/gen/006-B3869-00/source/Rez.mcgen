@@ -26,6 +26,7 @@ module Rez {
     } // Layouts
 
     module Strings {
+        (:initialized) var BrutalistFaceName as ResourceId;
         (:initialized) var AppName as ResourceId;
     } // Strings
 

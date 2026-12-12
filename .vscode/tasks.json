@@ -6,10 +6,14 @@
       "type": "shell",
       "command": "monkeyc",
       "args": [
-        "-f", "monkey.jungle",
-        "-o", "bin/MinimalistFace.prg",
-        "-d", "fr55",
-        "-y", "developer_key.der"
+        "-f",
+        "monkey.jungle",
+        "-o",
+        "bin/MinimalistFace.prg",
+        "-d",
+        "fr55",
+        "-y",
+        "developer_key.der"
       ],
       "group": {
         "kind": "build",
@@ -23,8 +27,10 @@
       "type": "shell",
       "command": "monkeydoapp",
       "args": [
-        "-d", "fr55",
-        "-f", "bin/MinimalistFace.prg"
+        "-d",
+        "fr55",
+        "-f",
+        "bin/MinimalistFace.prg"
       ],
       "dependsOn": "Build: Forerunner 55",
       "group": "test",
@@ -36,10 +42,14 @@
       "type": "shell",
       "command": "monkeyc",
       "args": [
-        "-f", "monkey.jungle",
-        "-o", "bin/MinimalistFace.prg",
-        "-d", "fr55",
-        "-y", "developer_key.der",
+        "-f",
+        "monkey.jungle",
+        "-o",
+        "bin/MinimalistFace.prg",
+        "-d",
+        "fr55",
+        "-y",
+        "developer_key.der",
         "-r"
       ],
       "group": {
@@ -48,6 +58,58 @@
       },
       "problemMatcher": [],
       "detail": "Build and immediately run on simulator (single command)"
+    },
+    {
+      "label": "Build: BrutalistFace (fr55)",
+      "type": "shell",
+      "command": "monkeyc",
+      "args": [
+        "-f",
+        "monkey-brutalist.jungle",
+        "-o",
+        "bin/BrutalistFace.prg",
+        "-d",
+        "fr55",
+        "-y",
+        "developer_key.der"
+      ],
+      "group": "build",
+      "problemMatcher": [],
+      "detail": "Compile the BrutalistFace watch face for Forerunner 55"
+    },
+    {
+      "label": "Run: Simulator (BrutalistFace, fr55)",
+      "type": "shell",
+      "command": "monkeydoapp",
+      "args": [
+        "-d",
+        "fr55",
+        "-f",
+        "bin/BrutalistFace.prg"
+      ],
+      "dependsOn": "Build: BrutalistFace (fr55)",
+      "group": "test",
+      "problemMatcher": [],
+      "detail": "Launch the BrutalistFace watch face in the Garmin simulator"
+    },
+    {
+      "label": "Build & Run: BrutalistFace (fr55)",
+      "type": "shell",
+      "command": "monkeyc",
+      "args": [
+        "-f",
+        "monkey-brutalist.jungle",
+        "-o",
+        "bin/BrutalistFace.prg",
+        "-d",
+        "fr55",
+        "-y",
+        "developer_key.der",
+        "-r"
+      ],
+      "group": "build",
+      "problemMatcher": [],
+      "detail": "Build BrutalistFace and immediately run on simulator (single command)"
     }
   ]
 }
