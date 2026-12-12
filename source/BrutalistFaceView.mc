@@ -94,7 +94,7 @@ class BrutalistFaceView extends WatchUi.WatchFace {
             hours = hours % 12;
             hours = (hours == 0) ? 12 : hours;
         }
-        var timeStr = hours.format("%02d") + ":" + clockTime.min.format("%02d");
+        var timeStr = hours.format("%02d") + clockTime.min.format("%02d");
 
         // Calculate Date: <daycode>.<month>.<day>.<yy>
         // e.g. Saturday 12 Dec 2026 -> Sa.12.12.26

@@ -333,75 +333,73 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView
         %tmp.37 = getv function %tmp.36 :format;
         %tmp.38 = "%02d";
         %tmp.39 = invoke %tmp.36 %tmp.37(%tmp.38);
-        %tmp.40 = ":";
-        %tmp.41 = add %tmp.39 %tmp.40;
-        %tmp.42 = lgetv %clockTime.1;
-        symbol [ clockTime %tmp.42 97 51 60 ];
-        symbol [ min %tmp.43 97 61 64 ];
-        %tmp.43 = getv %tmp.42 :min;
-        symbol [ format %tmp.44 97 65 71 ];
-        %tmp.44 = getv function %tmp.43 :format;
-        %tmp.45 = "%02d";
-        %tmp.46 = invoke %tmp.43 %tmp.44(%tmp.45);
-        %tmp.47 = add %tmp.41 %tmp.46;
-        lputv %timeStr.5 %tmp.47;
+        %tmp.40 = lgetv %clockTime.1;
+        symbol [ clockTime %tmp.40 97 45 54 ];
+        symbol [ min %tmp.41 97 55 58 ];
+        %tmp.41 = getv %tmp.40 :min;
+        symbol [ format %tmp.42 97 59 65 ];
+        %tmp.42 = getv function %tmp.41 :format;
+        %tmp.43 = "%02d";
+        %tmp.44 = invoke %tmp.41 %tmp.42(%tmp.43);
+        %tmp.45 = add %tmp.39 %tmp.44;
+        lputv %timeStr.5 %tmp.45;
         symbol [ timeStr %timeStr.5 97 12 19 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 101 8 ]
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_74_40_169_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_74_40_169_4_stop" ]
         %greg.6 = local;
         symbol [ greg %greg.6 101 12 16 ];
-        symbol [ Gregorian %tmp.48 101 19 28 ];
-        %tmp.48 = getm $.Toybox.Time.Gregorian;
-        symbol [ info %tmp.49 101 29 33 ];
-        %tmp.49 = getv function %tmp.48 :info;
-        %tmp.50 = lgetv %now.2;
-        symbol [ now %tmp.50 101 34 37 ];
-        symbol [ Time %tmp.51 101 39 43 ];
-        %tmp.51 = getm $.Toybox.Time;
-        symbol [ FORMAT_SHORT %tmp.52 101 44 56 ];
-        %tmp.52 = getv %tmp.51 :FORMAT_SHORT;
-        %tmp.53 = invoke %tmp.48 %tmp.49(%tmp.50, %tmp.52);
-        lputv %greg.6 %tmp.53;
+        symbol [ Gregorian %tmp.46 101 19 28 ];
+        %tmp.46 = getm $.Toybox.Time.Gregorian;
+        symbol [ info %tmp.47 101 29 33 ];
+        %tmp.47 = getv function %tmp.46 :info;
+        %tmp.48 = lgetv %now.2;
+        symbol [ now %tmp.48 101 34 37 ];
+        symbol [ Time %tmp.49 101 39 43 ];
+        %tmp.49 = getm $.Toybox.Time;
+        symbol [ FORMAT_SHORT %tmp.50 101 44 56 ];
+        %tmp.50 = getv %tmp.49 :FORMAT_SHORT;
+        %tmp.51 = invoke %tmp.46 %tmp.47(%tmp.48, %tmp.50);
+        lputv %greg.6 %tmp.51;
         symbol [ greg %greg.6 101 12 16 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 102 8 ]
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_74_40_169_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_74_40_169_4_stop" ]
         %dow.7 = local;
         symbol [ dow %dow.7 102 12 15 ];
-        %tmp.54 = lgetv %greg.6;
-        symbol [ greg %tmp.54 102 18 22 ];
-        symbol [ day_of_week %tmp.55 102 23 34 ];
-        %tmp.55 = getv %tmp.54 :day_of_week;
-        lputv %dow.7 %tmp.55;
+        %tmp.52 = lgetv %greg.6;
+        symbol [ greg %tmp.52 102 18 22 ];
+        symbol [ day_of_week %tmp.53 102 23 34 ];
+        %tmp.53 = getv %tmp.52 :day_of_week;
+        lputv %dow.7 %tmp.53;
         symbol [ dow %dow.7 102 12 15 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 103 8 ]
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_74_40_169_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_74_40_169_4_stop" ]
         %dom.8 = local;
         symbol [ dom %dom.8 103 12 15 ];
-        %tmp.56 = lgetv %greg.6;
-        symbol [ greg %tmp.56 103 18 22 ];
-        symbol [ day %tmp.57 103 23 26 ];
-        %tmp.57 = getv %tmp.56 :day;
-        lputv %dom.8 %tmp.57;
+        %tmp.54 = lgetv %greg.6;
+        symbol [ greg %tmp.54 103 18 22 ];
+        symbol [ day %tmp.55 103 23 26 ];
+        %tmp.55 = getv %tmp.54 :day;
+        lputv %dom.8 %tmp.55;
         symbol [ dom %dom.8 103 12 15 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 104 8 ]
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_74_40_169_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_74_40_169_4_stop" ]
         %mon.9 = local;
         symbol [ mon %mon.9 104 12 15 ];
-        %tmp.58 = lgetv %greg.6;
-        symbol [ greg %tmp.58 104 18 22 ];
-        symbol [ month %tmp.59 104 23 28 ];
-        %tmp.59 = getv %tmp.58 :month;
-        lputv %mon.9 %tmp.59;
+        %tmp.56 = lgetv %greg.6;
+        symbol [ greg %tmp.56 104 18 22 ];
+        symbol [ month %tmp.57 104 23 28 ];
+        %tmp.57 = getv %tmp.56 :month;
+        lputv %mon.9 %tmp.57;
         symbol [ mon %mon.9 104 12 15 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 105 8 ]
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_74_40_169_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_74_40_169_4_stop" ]
         %yr.10 = local;
         symbol [ yr %yr.10 105 12 14 ];
-        %tmp.60 = lgetv %greg.6;
-        symbol [ greg %tmp.60 105 18 22 ];
-        symbol [ year %tmp.61 105 23 27 ];
-        %tmp.61 = getv %tmp.60 :year;
-        lputv %yr.10 %tmp.61;
+        %tmp.58 = lgetv %greg.6;
+        symbol [ greg %tmp.58 105 18 22 ];
+        symbol [ year %tmp.59 105 23 27 ];
+        %tmp.59 = getv %tmp.58 :year;
+        lputv %yr.10 %tmp.59;
         symbol [ yr %yr.10 105 12 14 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 106 8 ]
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_74_40_169_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_74_40_169_4_stop" ]
@@ -409,104 +407,104 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView
         symbol [ dayCode %dayCode.11 106 12 19 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 107 8 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_107_8_113_45_if_stmt:
-        %tmp.62 = lgetv %dow.7;
-        symbol [ dow %tmp.62 107 12 15 ];
-        %tmp.63 = 1;
-        %tmp.64 = eq %tmp.62 %tmp.63;
-        bf %tmp.64 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_107_8_113_45_if_false;
+        %tmp.60 = lgetv %dow.7;
+        symbol [ dow %tmp.60 107 12 15 ];
+        %tmp.61 = 1;
+        %tmp.62 = eq %tmp.60 %tmp.61;
+        bf %tmp.62 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_107_8_113_45_if_false;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_107_8_113_45_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_107_27_107_45_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 107 29 ]
-        %tmp.65 = "Su";
-        lputv %dayCode.11 %tmp.65;
+        %tmp.63 = "Su";
+        lputv %dayCode.11 %tmp.63;
         symbol [ dayCode %dayCode.11 107 29 36 ];
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_107_27_107_45_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_107_8_113_45_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_107_8_113_45_if_false:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 108 13 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_108_13_113_45_if_stmt:
-        %tmp.66 = lgetv %dow.7;
-        symbol [ dow %tmp.66 108 17 20 ];
-        %tmp.67 = 2;
-        %tmp.68 = eq %tmp.66 %tmp.67;
-        bf %tmp.68 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_108_13_113_45_if_false;
+        %tmp.64 = lgetv %dow.7;
+        symbol [ dow %tmp.64 108 17 20 ];
+        %tmp.65 = 2;
+        %tmp.66 = eq %tmp.64 %tmp.65;
+        bf %tmp.66 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_108_13_113_45_if_false;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_108_13_113_45_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_108_27_108_45_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 108 29 ]
-        %tmp.69 = "M";
-        lputv %dayCode.11 %tmp.69;
+        %tmp.67 = "M";
+        lputv %dayCode.11 %tmp.67;
         symbol [ dayCode %dayCode.11 108 29 36 ];
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_108_27_108_45_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_108_13_113_45_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_108_13_113_45_if_false:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 109 13 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_109_13_113_45_if_stmt:
-        %tmp.70 = lgetv %dow.7;
-        symbol [ dow %tmp.70 109 17 20 ];
-        %tmp.71 = 3;
-        %tmp.72 = eq %tmp.70 %tmp.71;
-        bf %tmp.72 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_109_13_113_45_if_false;
+        %tmp.68 = lgetv %dow.7;
+        symbol [ dow %tmp.68 109 17 20 ];
+        %tmp.69 = 3;
+        %tmp.70 = eq %tmp.68 %tmp.69;
+        bf %tmp.70 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_109_13_113_45_if_false;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_109_13_113_45_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_109_27_109_45_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 109 29 ]
-        %tmp.73 = "T";
-        lputv %dayCode.11 %tmp.73;
+        %tmp.71 = "T";
+        lputv %dayCode.11 %tmp.71;
         symbol [ dayCode %dayCode.11 109 29 36 ];
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_109_27_109_45_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_109_13_113_45_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_109_13_113_45_if_false:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 110 13 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_110_13_113_45_if_stmt:
-        %tmp.74 = lgetv %dow.7;
-        symbol [ dow %tmp.74 110 17 20 ];
-        %tmp.75 = 4;
-        %tmp.76 = eq %tmp.74 %tmp.75;
-        bf %tmp.76 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_110_13_113_45_if_false;
+        %tmp.72 = lgetv %dow.7;
+        symbol [ dow %tmp.72 110 17 20 ];
+        %tmp.73 = 4;
+        %tmp.74 = eq %tmp.72 %tmp.73;
+        bf %tmp.74 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_110_13_113_45_if_false;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_110_13_113_45_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_110_27_110_45_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 110 29 ]
-        %tmp.77 = "W";
-        lputv %dayCode.11 %tmp.77;
+        %tmp.75 = "W";
+        lputv %dayCode.11 %tmp.75;
         symbol [ dayCode %dayCode.11 110 29 36 ];
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_110_27_110_45_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_110_13_113_45_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_110_13_113_45_if_false:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 111 13 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_111_13_113_45_if_stmt:
-        %tmp.78 = lgetv %dow.7;
-        symbol [ dow %tmp.78 111 17 20 ];
-        %tmp.79 = 5;
-        %tmp.80 = eq %tmp.78 %tmp.79;
-        bf %tmp.80 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_111_13_113_45_if_false;
+        %tmp.76 = lgetv %dow.7;
+        symbol [ dow %tmp.76 111 17 20 ];
+        %tmp.77 = 5;
+        %tmp.78 = eq %tmp.76 %tmp.77;
+        bf %tmp.78 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_111_13_113_45_if_false;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_111_13_113_45_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_111_27_111_45_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 111 29 ]
-        %tmp.81 = "Th";
-        lputv %dayCode.11 %tmp.81;
+        %tmp.79 = "Th";
+        lputv %dayCode.11 %tmp.79;
         symbol [ dayCode %dayCode.11 111 29 36 ];
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_111_27_111_45_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_111_13_113_45_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_111_13_113_45_if_false:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 112 13 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_112_13_113_45_if_stmt:
-        %tmp.82 = lgetv %dow.7;
-        symbol [ dow %tmp.82 112 17 20 ];
-        %tmp.83 = 6;
-        %tmp.84 = eq %tmp.82 %tmp.83;
-        bf %tmp.84 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_112_13_113_45_if_else_false;
+        %tmp.80 = lgetv %dow.7;
+        symbol [ dow %tmp.80 112 17 20 ];
+        %tmp.81 = 6;
+        %tmp.82 = eq %tmp.80 %tmp.81;
+        bf %tmp.82 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_112_13_113_45_if_else_false;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_112_13_113_45_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_112_27_112_45_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 112 29 ]
-        %tmp.85 = "F";
-        lputv %dayCode.11 %tmp.85;
+        %tmp.83 = "F";
+        lputv %dayCode.11 %tmp.83;
         symbol [ dayCode %dayCode.11 112 29 36 ];
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_112_27_112_45_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_112_13_113_45_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_112_13_113_45_if_else_false:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_113_27_113_45_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 113 29 ]
-        %tmp.86 = "Sa";
-        lputv %dayCode.11 %tmp.86;
+        %tmp.84 = "Sa";
+        lputv %dayCode.11 %tmp.84;
         symbol [ dayCode %dayCode.11 113 29 36 ];
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_113_27_113_45_stop:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_112_13_113_45_if_end:
@@ -519,186 +517,186 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_74_40_169_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_74_40_169_4_stop" ]
         %dateStr.12 = local;
         symbol [ dateStr %dateStr.12 114 12 19 ];
-        %tmp.87 = lgetv %dayCode.11;
-        symbol [ dayCode %tmp.87 114 22 29 ];
-        %tmp.88 = ".";
-        %tmp.89 = add %tmp.87 %tmp.88;
-        %tmp.90 = lgetv %mon.9;
-        symbol [ mon %tmp.90 114 38 41 ];
-        symbol [ format %tmp.91 114 42 48 ];
-        %tmp.91 = getv function %tmp.90 :format;
-        %tmp.92 = "%02d";
-        %tmp.93 = invoke %tmp.90 %tmp.91(%tmp.92);
-        %tmp.94 = add %tmp.89 %tmp.93;
-        %tmp.95 = ".";
-        %tmp.96 = add %tmp.94 %tmp.95;
-        %tmp.97 = lgetv %dom.8;
-        symbol [ dom %tmp.97 114 65 68 ];
-        symbol [ format %tmp.98 114 69 75 ];
-        %tmp.98 = getv function %tmp.97 :format;
-        %tmp.99 = "%02d";
-        %tmp.100 = invoke %tmp.97 %tmp.98(%tmp.99);
-        %tmp.101 = add %tmp.96 %tmp.100;
-        %tmp.102 = ".";
-        %tmp.103 = add %tmp.101 %tmp.102;
-        %tmp.104 = lgetv %yr.10;
-        symbol [ yr %tmp.104 114 93 95 ];
-        %tmp.105 = 100;
-        %tmp.106 = mod %tmp.104 %tmp.105;
-        symbol [ format %tmp.107 114 103 109 ];
-        %tmp.107 = getv function %tmp.106 :format;
-        %tmp.108 = "%02d";
-        %tmp.109 = invoke %tmp.106 %tmp.107(%tmp.108);
-        %tmp.110 = add %tmp.103 %tmp.109;
-        lputv %dateStr.12 %tmp.110;
+        %tmp.85 = lgetv %dayCode.11;
+        symbol [ dayCode %tmp.85 114 22 29 ];
+        %tmp.86 = ".";
+        %tmp.87 = add %tmp.85 %tmp.86;
+        %tmp.88 = lgetv %mon.9;
+        symbol [ mon %tmp.88 114 38 41 ];
+        symbol [ format %tmp.89 114 42 48 ];
+        %tmp.89 = getv function %tmp.88 :format;
+        %tmp.90 = "%02d";
+        %tmp.91 = invoke %tmp.88 %tmp.89(%tmp.90);
+        %tmp.92 = add %tmp.87 %tmp.91;
+        %tmp.93 = ".";
+        %tmp.94 = add %tmp.92 %tmp.93;
+        %tmp.95 = lgetv %dom.8;
+        symbol [ dom %tmp.95 114 65 68 ];
+        symbol [ format %tmp.96 114 69 75 ];
+        %tmp.96 = getv function %tmp.95 :format;
+        %tmp.97 = "%02d";
+        %tmp.98 = invoke %tmp.95 %tmp.96(%tmp.97);
+        %tmp.99 = add %tmp.94 %tmp.98;
+        %tmp.100 = ".";
+        %tmp.101 = add %tmp.99 %tmp.100;
+        %tmp.102 = lgetv %yr.10;
+        symbol [ yr %tmp.102 114 93 95 ];
+        %tmp.103 = 100;
+        %tmp.104 = mod %tmp.102 %tmp.103;
+        symbol [ format %tmp.105 114 103 109 ];
+        %tmp.105 = getv function %tmp.104 :format;
+        %tmp.106 = "%02d";
+        %tmp.107 = invoke %tmp.104 %tmp.105(%tmp.106);
+        %tmp.108 = add %tmp.101 %tmp.107;
+        lputv %dateStr.12 %tmp.108;
         symbol [ dateStr %dateStr.12 114 12 19 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 118 8 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_118_8_135_8_if_stmt:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_118_12_118_47_begin:
-        symbol [ batteryPct %tmp.112 118 12 22 ];
-        %tmp.112 = getv ? :batteryPct;
-        %tmp.113 = 0;
-        %tmp.114 = lt %tmp.112 %tmp.113;
-        bt %tmp.114 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_118_8_135_8_if_true;
+        symbol [ batteryPct %tmp.110 118 12 22 ];
+        %tmp.110 = getv ? :batteryPct;
+        %tmp.111 = 0;
+        %tmp.112 = lt %tmp.110 %tmp.111;
+        bt %tmp.112 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_118_8_135_8_if_true;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_118_30_118_47_false:
-        %tmp.115 = lgetv %clockTime.1;
-        symbol [ clockTime %tmp.115 118 30 39 ];
-        symbol [ min %tmp.116 118 40 43 ];
-        %tmp.116 = getv %tmp.115 :min;
-        symbol [ batteryMinute %tmp.118 118 47 60 ];
-        %tmp.118 = getv ? :batteryMinute;
-        %tmp.119 = ne %tmp.116 %tmp.118;
-        push %tmp.119;
+        %tmp.113 = lgetv %clockTime.1;
+        symbol [ clockTime %tmp.113 118 30 39 ];
+        symbol [ min %tmp.114 118 40 43 ];
+        %tmp.114 = getv %tmp.113 :min;
+        symbol [ batteryMinute %tmp.116 118 47 60 ];
+        %tmp.116 = getv ? :batteryMinute;
+        %tmp.117 = ne %tmp.114 %tmp.116;
+        push %tmp.117;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_118_30_118_47_end:
-        %tmp.120 = phi [%tmp.114 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_118_12_118_47_begin] [%tmp.119 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_118_30_118_47_false] [%tmp.120 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_118_30_118_47_end];
-        bf %tmp.120 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_118_8_135_8_if_end;
+        %tmp.118 = phi [%tmp.112 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_118_12_118_47_begin] [%tmp.117 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_118_30_118_47_false] [%tmp.118 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_118_30_118_47_end];
+        bf %tmp.118 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_118_8_135_8_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_118_8_135_8_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_118_62_135_8_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 119 12 ]
-        symbol [ System %tmp.121 119 25 31 ];
-        %tmp.121 = getm $.Toybox.System;
-        symbol [ getSystemStats %tmp.122 119 32 46 ];
-        %tmp.122 = getv function %tmp.121 :getSystemStats;
-        %tmp.123 = invoke %tmp.121 %tmp.122();
-        symbol [ battery %tmp.124 119 49 56 ];
-        %tmp.124 = getv %tmp.123 :battery;
-        symbol [ toNumber %tmp.125 119 57 65 ];
-        %tmp.125 = getv function %tmp.124 :toNumber;
-        %tmp.126 = invoke %tmp.124 %tmp.125();
+        symbol [ System %tmp.119 119 25 31 ];
+        %tmp.119 = getm $.Toybox.System;
+        symbol [ getSystemStats %tmp.120 119 32 46 ];
+        %tmp.120 = getv function %tmp.119 :getSystemStats;
+        %tmp.121 = invoke %tmp.119 %tmp.120();
+        symbol [ battery %tmp.122 119 49 56 ];
+        %tmp.122 = getv %tmp.121 :battery;
+        symbol [ toNumber %tmp.123 119 57 65 ];
+        %tmp.123 = getv function %tmp.122 :toNumber;
+        %tmp.124 = invoke %tmp.122 %tmp.123();
         symbol [ batteryPct ? 119 12 22 ];
-        putv self :batteryPct %tmp.126;
+        putv self :batteryPct %tmp.124;
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 120 12 ]
-        %tmp.127 = lgetv %clockTime.1;
-        symbol [ clockTime %tmp.127 120 28 37 ];
-        symbol [ min %tmp.128 120 38 41 ];
-        %tmp.128 = getv %tmp.127 :min;
+        %tmp.125 = lgetv %clockTime.1;
+        symbol [ clockTime %tmp.125 120 28 37 ];
+        symbol [ min %tmp.126 120 38 41 ];
+        %tmp.126 = getv %tmp.125 :min;
         symbol [ batteryMinute ? 120 12 25 ];
-        putv self :batteryMinute %tmp.128;
+        putv self :batteryMinute %tmp.126;
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 122 12 ]
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_118_62_135_8_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_118_62_135_8_stop" ]
         %filledBars.13 = local;
         symbol [ filledBars %filledBars.13 122 16 26 ];
-        symbol [ Math %tmp.130 122 29 33 ];
-        %tmp.130 = getv ? :Math;
-        symbol [ ceil %tmp.131 122 34 38 ];
-        %tmp.131 = getv function %tmp.130 :ceil;
-        symbol [ batteryPct %tmp.133 122 39 49 ];
-        %tmp.133 = getv ? :batteryPct;
-        %tmp.134 = 10;
-        %tmp.135 = div %tmp.133 %tmp.134;
-        %tmp.136 = invoke %tmp.130 %tmp.131(%tmp.135);
-        lputv %filledBars.13 %tmp.136;
+        symbol [ Math %tmp.128 122 29 33 ];
+        %tmp.128 = getv ? :Math;
+        symbol [ ceil %tmp.129 122 34 38 ];
+        %tmp.129 = getv function %tmp.128 :ceil;
+        symbol [ batteryPct %tmp.131 122 39 49 ];
+        %tmp.131 = getv ? :batteryPct;
+        %tmp.132 = 10;
+        %tmp.133 = div %tmp.131 %tmp.132;
+        %tmp.134 = invoke %tmp.128 %tmp.129(%tmp.133);
+        lputv %filledBars.13 %tmp.134;
         symbol [ filledBars %filledBars.13 122 16 26 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 123 12 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_123_12_123_50_if_stmt:
-        %tmp.137 = lgetv %filledBars.13;
-        symbol [ filledBars %tmp.137 123 16 26 ];
-        %tmp.138 = 0;
-        %tmp.139 = lt %tmp.137 %tmp.138;
-        bf %tmp.139 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_123_12_123_50_if_end;
+        %tmp.135 = lgetv %filledBars.13;
+        symbol [ filledBars %tmp.135 123 16 26 ];
+        %tmp.136 = 0;
+        %tmp.137 = lt %tmp.135 %tmp.136;
+        bf %tmp.137 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_123_12_123_50_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_123_12_123_50_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_123_32_123_50_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 123 34 ]
-        %tmp.140 = 0;
-        lputv %filledBars.13 %tmp.140;
+        %tmp.138 = 0;
+        lputv %filledBars.13 %tmp.138;
         symbol [ filledBars %filledBars.13 123 34 44 ];
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_123_32_123_50_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_123_12_123_50_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_123_12_123_50_if_end:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 124 12 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_124_12_124_52_if_stmt:
-        %tmp.141 = lgetv %filledBars.13;
-        symbol [ filledBars %tmp.141 124 16 26 ];
-        %tmp.142 = 10;
-        %tmp.143 = gt %tmp.141 %tmp.142;
-        bf %tmp.143 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_124_12_124_52_if_end;
+        %tmp.139 = lgetv %filledBars.13;
+        symbol [ filledBars %tmp.139 124 16 26 ];
+        %tmp.140 = 10;
+        %tmp.141 = gt %tmp.139 %tmp.140;
+        bf %tmp.141 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_124_12_124_52_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_124_12_124_52_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_124_33_124_52_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 124 35 ]
-        %tmp.144 = 10;
-        lputv %filledBars.13 %tmp.144;
+        %tmp.142 = 10;
+        lputv %filledBars.13 %tmp.142;
         symbol [ filledBars %filledBars.13 124 35 45 ];
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_124_33_124_52_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_124_12_124_52_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_124_12_124_52_if_end:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 127 12 ]
-        %tmp.145 = "";
+        %tmp.143 = "";
         symbol [ batteryStr ? 127 12 22 ];
-        putv self :batteryStr %tmp.145;
+        putv self :batteryStr %tmp.143;
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 128 12 ]
         for @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_128_12_134_12_for_test @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_128_12_134_12_for_incr @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_128_12_134_12_for_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_128_12_134_12_for_init:
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_128_12_134_12_for_begin" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_128_12_134_12_for_end" ]
         %i.14 = local;
         symbol [ i %i.14 128 21 22 ];
-        %tmp.146 = 0;
-        lputv %i.14 %tmp.146;
+        %tmp.144 = 0;
+        lputv %i.14 %tmp.144;
         symbol [ i %i.14 128 21 22 ];
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_128_12_134_12_for_test:
-        %tmp.147 = lgetv %i.14;
-        symbol [ i %tmp.147 128 28 29 ];
-        %tmp.148 = 10;
-        %tmp.149 = lt %tmp.147 %tmp.148;
-        bf %tmp.149 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_128_12_134_12_for_end;
+        %tmp.145 = lgetv %i.14;
+        symbol [ i %tmp.145 128 28 29 ];
+        %tmp.146 = 10;
+        %tmp.147 = lt %tmp.145 %tmp.146;
+        bf %tmp.147 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_128_12_134_12_for_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_128_12_134_12_for_begin:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_128_41_134_12_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 129 16 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_129_16_133_16_if_stmt:
-        %tmp.150 = lgetv %i.14;
-        symbol [ i %tmp.150 129 20 21 ];
-        %tmp.151 = lgetv %filledBars.13;
-        symbol [ filledBars %tmp.151 129 24 34 ];
-        %tmp.152 = lt %tmp.150 %tmp.151;
-        bf %tmp.152 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_129_16_133_16_if_else_false;
+        %tmp.148 = lgetv %i.14;
+        symbol [ i %tmp.148 129 20 21 ];
+        %tmp.149 = lgetv %filledBars.13;
+        symbol [ filledBars %tmp.149 129 24 34 ];
+        %tmp.150 = lt %tmp.148 %tmp.149;
+        bf %tmp.150 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_129_16_133_16_if_else_false;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_129_16_133_16_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_129_36_131_16_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 130 20 ]
-        symbol [ batteryStr %tmp.154 130 33 43 ];
-        %tmp.154 = getv ? :batteryStr;
-        %tmp.155 = "|";
-        %tmp.156 = add %tmp.154 %tmp.155;
+        symbol [ batteryStr %tmp.152 130 33 43 ];
+        %tmp.152 = getv ? :batteryStr;
+        %tmp.153 = "|";
+        %tmp.154 = add %tmp.152 %tmp.153;
         symbol [ batteryStr ? 130 20 30 ];
-        putv self :batteryStr %tmp.156;
+        putv self :batteryStr %tmp.154;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_129_36_131_16_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_129_16_133_16_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_129_16_133_16_if_else_false:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_131_23_133_16_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 132 20 ]
-        symbol [ batteryStr %tmp.158 132 33 43 ];
-        %tmp.158 = getv ? :batteryStr;
-        %tmp.159 = ".";
-        %tmp.160 = add %tmp.158 %tmp.159;
+        symbol [ batteryStr %tmp.156 132 33 43 ];
+        %tmp.156 = getv ? :batteryStr;
+        %tmp.157 = ".";
+        %tmp.158 = add %tmp.156 %tmp.157;
         symbol [ batteryStr ? 132 20 30 ];
-        putv self :batteryStr %tmp.160;
+        putv self :batteryStr %tmp.158;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_131_23_133_16_stop:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_129_16_133_16_if_end:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_128_41_134_12_stop:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_128_12_134_12_for_incr:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 128 ]
-        %tmp.163 = lgetv %i.14;
-        symbol [ i %tmp.163 128 36 37 ];
-        %tmp.164 = add %tmp.163 1;
-        lputv %i.14 %tmp.164;
+        %tmp.161 = lgetv %i.14;
+        symbol [ i %tmp.161 128 36 37 ];
+        %tmp.162 = add %tmp.161 1;
+        lputv %i.14 %tmp.162;
         symbol [ i %i.14 128 36 37 ];
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_128_12_134_12_for_test;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_128_12_134_12_for_end:
@@ -709,32 +707,32 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_8_142_8_if_stmt:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_12_140_72_begin:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_12_140_46_begin:
-        %tmp.165 = lgetv %timeStr.5;
-        symbol [ timeStr %tmp.165 140 12 19 ];
-        symbol [ lastTime %tmp.167 140 23 31 ];
-        %tmp.167 = getv ? :lastTime;
-        %tmp.168 = eq %tmp.165 %tmp.167;
-        bf %tmp.168 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_8_142_8_if_end;
+        %tmp.163 = lgetv %timeStr.5;
+        symbol [ timeStr %tmp.163 140 12 19 ];
+        symbol [ lastTime %tmp.165 140 23 31 ];
+        %tmp.165 = getv ? :lastTime;
+        %tmp.166 = eq %tmp.163 %tmp.165;
+        bf %tmp.166 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_8_142_8_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_35_140_46_true:
-        %tmp.169 = lgetv %dateStr.12;
-        symbol [ dateStr %tmp.169 140 35 42 ];
-        symbol [ lastDate %tmp.171 140 46 54 ];
-        %tmp.171 = getv ? :lastDate;
-        %tmp.172 = eq %tmp.169 %tmp.171;
-        push %tmp.172;
+        %tmp.167 = lgetv %dateStr.12;
+        symbol [ dateStr %tmp.167 140 35 42 ];
+        symbol [ lastDate %tmp.169 140 46 54 ];
+        %tmp.169 = getv ? :lastDate;
+        %tmp.170 = eq %tmp.167 %tmp.169;
+        push %tmp.170;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_35_140_46_end:
-        %tmp.173 = phi [%tmp.168 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_12_140_46_begin] [%tmp.172 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_35_140_46_true] [%tmp.173 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_35_140_46_end];
-        bf %tmp.173 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_8_142_8_if_end;
+        %tmp.171 = phi [%tmp.166 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_12_140_46_begin] [%tmp.170 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_35_140_46_true] [%tmp.171 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_35_140_46_end];
+        bf %tmp.171 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_8_142_8_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_58_140_72_true:
-        symbol [ batteryStr %tmp.175 140 58 68 ];
-        %tmp.175 = getv ? :batteryStr;
-        symbol [ lastBattery %tmp.177 140 72 83 ];
-        %tmp.177 = getv ? :lastBattery;
-        %tmp.178 = eq %tmp.175 %tmp.177;
-        push %tmp.178;
+        symbol [ batteryStr %tmp.173 140 58 68 ];
+        %tmp.173 = getv ? :batteryStr;
+        symbol [ lastBattery %tmp.175 140 72 83 ];
+        %tmp.175 = getv ? :lastBattery;
+        %tmp.176 = eq %tmp.173 %tmp.175;
+        push %tmp.176;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_58_140_72_end:
-        %tmp.179 = phi [%tmp.173 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_12_140_72_begin] [%tmp.178 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_58_140_72_true] [%tmp.179 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_58_140_72_end];
-        bf %tmp.179 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_8_142_8_if_end;
+        %tmp.177 = phi [%tmp.171 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_12_140_72_begin] [%tmp.176 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_58_140_72_true] [%tmp.177 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_58_140_72_end];
+        bf %tmp.177 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_8_142_8_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_8_142_8_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_140_85_142_8_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 141 12 ]
@@ -746,161 +744,161 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_74_40_169_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_74_40_169_4_stop" ]
         %oldTime.15 = local;
         symbol [ oldTime %oldTime.15 144 12 19 ];
-        symbol [ lastTime %tmp.181 144 25 33 ];
-        %tmp.181 = getv ? :lastTime;
-        lputv %oldTime.15 %tmp.181;
+        symbol [ lastTime %tmp.179 144 25 33 ];
+        %tmp.179 = getv ? :lastTime;
+        lputv %oldTime.15 %tmp.179;
         symbol [ oldTime %oldTime.15 144 12 19 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 145 8 ]
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_74_40_169_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_74_40_169_4_stop" ]
         %oldDate.16 = local;
         symbol [ oldDate %oldDate.16 145 12 19 ];
-        symbol [ lastDate %tmp.183 145 25 33 ];
-        %tmp.183 = getv ? :lastDate;
-        lputv %oldDate.16 %tmp.183;
+        symbol [ lastDate %tmp.181 145 25 33 ];
+        %tmp.181 = getv ? :lastDate;
+        lputv %oldDate.16 %tmp.181;
         symbol [ oldDate %oldDate.16 145 12 19 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 146 8 ]
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_74_40_169_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_74_40_169_4_stop" ]
         %oldBattery.17 = local;
         symbol [ oldBattery %oldBattery.17 146 12 22 ];
-        symbol [ lastBattery %tmp.185 146 25 36 ];
-        %tmp.185 = getv ? :lastBattery;
-        lputv %oldBattery.17 %tmp.185;
+        symbol [ lastBattery %tmp.183 146 25 36 ];
+        %tmp.183 = getv ? :lastBattery;
+        lputv %oldBattery.17 %tmp.183;
         symbol [ oldBattery %oldBattery.17 146 12 22 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 148 8 ]
-        %tmp.186 = lgetv %timeStr.5;
-        symbol [ timeStr %tmp.186 148 19 26 ];
+        %tmp.184 = lgetv %timeStr.5;
+        symbol [ timeStr %tmp.184 148 19 26 ];
         symbol [ lastTime ? 148 8 16 ];
-        putv self :lastTime %tmp.186;
+        putv self :lastTime %tmp.184;
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 149 8 ]
-        %tmp.187 = lgetv %dateStr.12;
-        symbol [ dateStr %tmp.187 149 19 26 ];
+        %tmp.185 = lgetv %dateStr.12;
+        symbol [ dateStr %tmp.185 149 19 26 ];
         symbol [ lastDate ? 149 8 16 ];
-        putv self :lastDate %tmp.187;
+        putv self :lastDate %tmp.185;
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 150 8 ]
-        symbol [ batteryStr %tmp.189 150 22 32 ];
-        %tmp.189 = getv ? :batteryStr;
+        symbol [ batteryStr %tmp.187 150 22 32 ];
+        %tmp.187 = getv ? :batteryStr;
         symbol [ lastBattery ? 150 8 19 ];
-        putv self :lastBattery %tmp.189;
+        putv self :lastBattery %tmp.187;
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 153 8 ]
-        %tmp.190 = lgetv %dc;
-        symbol [ dc %tmp.190 153 8 10 ];
-        symbol [ setColor %tmp.191 153 11 19 ];
-        %tmp.191 = getv function %tmp.190 :setColor;
-        symbol [ COLOR_BG %tmp.193 153 20 28 ];
+        %tmp.188 = lgetv %dc;
+        symbol [ dc %tmp.188 153 8 10 ];
+        symbol [ setColor %tmp.189 153 11 19 ];
+        %tmp.189 = getv function %tmp.188 :setColor;
+        symbol [ COLOR_BG %tmp.191 153 20 28 ];
+        %tmp.191 = getv ? :COLOR_BG;
+        symbol [ COLOR_BG %tmp.193 153 30 38 ];
         %tmp.193 = getv ? :COLOR_BG;
-        symbol [ COLOR_BG %tmp.195 153 30 38 ];
-        %tmp.195 = getv ? :COLOR_BG;
-        invoke %tmp.190 %tmp.191(%tmp.193, %tmp.195);
+        invoke %tmp.188 %tmp.189(%tmp.191, %tmp.193);
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 154 8 ]
-        %tmp.196 = lgetv %dc;
-        symbol [ dc %tmp.196 154 8 10 ];
-        symbol [ clear %tmp.197 154 11 16 ];
-        %tmp.197 = getv function %tmp.196 :clear;
-        invoke %tmp.196 %tmp.197();
+        %tmp.194 = lgetv %dc;
+        symbol [ dc %tmp.194 154 8 10 ];
+        symbol [ clear %tmp.195 154 11 16 ];
+        %tmp.195 = getv function %tmp.194 :clear;
+        invoke %tmp.194 %tmp.195();
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 156 8 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_156_8_158_8_if_stmt:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_156_12_156_44_begin:
-        symbol [ timeLabel %tmp.199 156 12 21 ];
-        %tmp.199 = getv ? :timeLabel;
-        %tmp.200 = null;
-        %tmp.201 = ne %tmp.199 %tmp.200;
-        bf %tmp.201 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_156_8_158_8_if_end;
+        symbol [ timeLabel %tmp.197 156 12 21 ];
+        %tmp.197 = getv ? :timeLabel;
+        %tmp.198 = null;
+        %tmp.199 = ne %tmp.197 %tmp.198;
+        bf %tmp.199 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_156_8_158_8_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_156_33_156_44_true:
-        %tmp.202 = lgetv %timeStr.5;
-        symbol [ timeStr %tmp.202 156 33 40 ];
-        %tmp.203 = lgetv %oldTime.15;
-        symbol [ oldTime %tmp.203 156 44 51 ];
-        %tmp.204 = ne %tmp.202 %tmp.203;
-        push %tmp.204;
+        %tmp.200 = lgetv %timeStr.5;
+        symbol [ timeStr %tmp.200 156 33 40 ];
+        %tmp.201 = lgetv %oldTime.15;
+        symbol [ oldTime %tmp.201 156 44 51 ];
+        %tmp.202 = ne %tmp.200 %tmp.201;
+        push %tmp.202;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_156_33_156_44_end:
-        %tmp.205 = phi [%tmp.201 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_156_12_156_44_begin] [%tmp.204 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_156_33_156_44_true] [%tmp.205 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_156_33_156_44_end];
-        bf %tmp.205 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_156_8_158_8_if_end;
+        %tmp.203 = phi [%tmp.199 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_156_12_156_44_begin] [%tmp.202 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_156_33_156_44_true] [%tmp.203 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_156_33_156_44_end];
+        bf %tmp.203 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_156_8_158_8_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_156_8_158_8_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_156_53_158_8_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 157 12 ]
-        symbol [ timeLabel %tmp.207 157 12 21 ];
-        %tmp.207 = getv ? :timeLabel;
-        %tmp.208 = as %tmp.207 { (!Null) };
-        symbol [ setText %tmp.209 157 22 29 ];
-        %tmp.209 = getv function %tmp.208 :setText;
-        %tmp.210 = lgetv %timeStr.5;
-        symbol [ timeStr %tmp.210 157 30 37 ];
-        invoke %tmp.208 %tmp.209(%tmp.210);
+        symbol [ timeLabel %tmp.205 157 12 21 ];
+        %tmp.205 = getv ? :timeLabel;
+        %tmp.206 = as %tmp.205 { (!Null) };
+        symbol [ setText %tmp.207 157 22 29 ];
+        %tmp.207 = getv function %tmp.206 :setText;
+        %tmp.208 = lgetv %timeStr.5;
+        symbol [ timeStr %tmp.208 157 30 37 ];
+        invoke %tmp.206 %tmp.207(%tmp.208);
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_156_53_158_8_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_156_8_158_8_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_156_8_158_8_if_end:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 159 8 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_159_8_161_8_if_stmt:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_159_12_159_44_begin:
-        symbol [ dateLabel %tmp.212 159 12 21 ];
-        %tmp.212 = getv ? :dateLabel;
-        %tmp.213 = null;
-        %tmp.214 = ne %tmp.212 %tmp.213;
-        bf %tmp.214 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_159_8_161_8_if_end;
+        symbol [ dateLabel %tmp.210 159 12 21 ];
+        %tmp.210 = getv ? :dateLabel;
+        %tmp.211 = null;
+        %tmp.212 = ne %tmp.210 %tmp.211;
+        bf %tmp.212 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_159_8_161_8_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_159_33_159_44_true:
-        %tmp.215 = lgetv %dateStr.12;
-        symbol [ dateStr %tmp.215 159 33 40 ];
-        %tmp.216 = lgetv %oldDate.16;
-        symbol [ oldDate %tmp.216 159 44 51 ];
-        %tmp.217 = ne %tmp.215 %tmp.216;
-        push %tmp.217;
+        %tmp.213 = lgetv %dateStr.12;
+        symbol [ dateStr %tmp.213 159 33 40 ];
+        %tmp.214 = lgetv %oldDate.16;
+        symbol [ oldDate %tmp.214 159 44 51 ];
+        %tmp.215 = ne %tmp.213 %tmp.214;
+        push %tmp.215;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_159_33_159_44_end:
-        %tmp.218 = phi [%tmp.214 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_159_12_159_44_begin] [%tmp.217 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_159_33_159_44_true] [%tmp.218 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_159_33_159_44_end];
-        bf %tmp.218 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_159_8_161_8_if_end;
+        %tmp.216 = phi [%tmp.212 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_159_12_159_44_begin] [%tmp.215 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_159_33_159_44_true] [%tmp.216 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_159_33_159_44_end];
+        bf %tmp.216 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_159_8_161_8_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_159_8_161_8_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_159_53_161_8_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 160 12 ]
-        symbol [ dateLabel %tmp.220 160 12 21 ];
-        %tmp.220 = getv ? :dateLabel;
-        %tmp.221 = as %tmp.220 { (!Null) };
-        symbol [ setText %tmp.222 160 22 29 ];
-        %tmp.222 = getv function %tmp.221 :setText;
-        %tmp.223 = lgetv %dateStr.12;
-        symbol [ dateStr %tmp.223 160 30 37 ];
-        invoke %tmp.221 %tmp.222(%tmp.223);
+        symbol [ dateLabel %tmp.218 160 12 21 ];
+        %tmp.218 = getv ? :dateLabel;
+        %tmp.219 = as %tmp.218 { (!Null) };
+        symbol [ setText %tmp.220 160 22 29 ];
+        %tmp.220 = getv function %tmp.219 :setText;
+        %tmp.221 = lgetv %dateStr.12;
+        symbol [ dateStr %tmp.221 160 30 37 ];
+        invoke %tmp.219 %tmp.220(%tmp.221);
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_159_53_161_8_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_159_8_161_8_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_159_8_161_8_if_end:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 162 8 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_162_8_164_8_if_stmt:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_162_12_162_50_begin:
-        symbol [ batteryLabel %tmp.225 162 12 24 ];
-        %tmp.225 = getv ? :batteryLabel;
-        %tmp.226 = null;
-        %tmp.227 = ne %tmp.225 %tmp.226;
-        bf %tmp.227 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_162_8_164_8_if_end;
+        symbol [ batteryLabel %tmp.223 162 12 24 ];
+        %tmp.223 = getv ? :batteryLabel;
+        %tmp.224 = null;
+        %tmp.225 = ne %tmp.223 %tmp.224;
+        bf %tmp.225 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_162_8_164_8_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_162_36_162_50_true:
-        symbol [ batteryStr %tmp.229 162 36 46 ];
-        %tmp.229 = getv ? :batteryStr;
-        %tmp.230 = lgetv %oldBattery.17;
-        symbol [ oldBattery %tmp.230 162 50 60 ];
-        %tmp.231 = ne %tmp.229 %tmp.230;
-        push %tmp.231;
+        symbol [ batteryStr %tmp.227 162 36 46 ];
+        %tmp.227 = getv ? :batteryStr;
+        %tmp.228 = lgetv %oldBattery.17;
+        symbol [ oldBattery %tmp.228 162 50 60 ];
+        %tmp.229 = ne %tmp.227 %tmp.228;
+        push %tmp.229;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_162_36_162_50_end:
-        %tmp.232 = phi [%tmp.227 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_162_12_162_50_begin] [%tmp.231 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_162_36_162_50_true] [%tmp.232 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_162_36_162_50_end];
-        bf %tmp.232 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_162_8_164_8_if_end;
+        %tmp.230 = phi [%tmp.225 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_162_12_162_50_begin] [%tmp.229 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_162_36_162_50_true] [%tmp.230 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_162_36_162_50_end];
+        bf %tmp.230 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_162_8_164_8_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_162_8_164_8_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_162_62_164_8_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 163 12 ]
-        symbol [ batteryLabel %tmp.234 163 12 24 ];
-        %tmp.234 = getv ? :batteryLabel;
-        %tmp.235 = as %tmp.234 { (!Null) };
-        symbol [ setText %tmp.236 163 25 32 ];
-        %tmp.236 = getv function %tmp.235 :setText;
-        symbol [ batteryStr %tmp.238 163 33 43 ];
-        %tmp.238 = getv ? :batteryStr;
-        invoke %tmp.235 %tmp.236(%tmp.238);
+        symbol [ batteryLabel %tmp.232 163 12 24 ];
+        %tmp.232 = getv ? :batteryLabel;
+        %tmp.233 = as %tmp.232 { (!Null) };
+        symbol [ setText %tmp.234 163 25 32 ];
+        %tmp.234 = getv function %tmp.233 :setText;
+        symbol [ batteryStr %tmp.236 163 33 43 ];
+        %tmp.236 = getv ? :batteryStr;
+        invoke %tmp.233 %tmp.234(%tmp.236);
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_162_62_164_8_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_162_8_164_8_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_162_8_164_8_if_end:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BrutalistFaceView.mc" 168 8 ]
-        symbol [ View %tmp.240 168 8 12 ];
-        %tmp.240 = getv ? :View;
-        symbol [ onUpdate %tmp.241 168 13 21 ];
-        %tmp.241 = getv function %tmp.240 :onUpdate;
-        %tmp.242 = lgetv %dc;
-        symbol [ dc %tmp.242 168 22 24 ];
-        invoke %tmp.240 %tmp.241(%tmp.242);
+        symbol [ View %tmp.238 168 8 12 ];
+        %tmp.238 = getv ? :View;
+        symbol [ onUpdate %tmp.239 168 13 21 ];
+        %tmp.239 = getv function %tmp.238 :onUpdate;
+        %tmp.240 = lgetv %dc;
+        symbol [ dc %tmp.240 168 22 24 ];
+        invoke %tmp.238 %tmp.239(%tmp.240);
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BrutalistFaceView_mc_74_40_169_4_stop:
     }
 }
