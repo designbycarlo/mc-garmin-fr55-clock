@@ -1,5 +1,6 @@
 <resources>
     <fonts>
-        <font id="brutalist7seg" filename="brutalist7seg.fnt" filter="0123456789" />
+        <font id="casioCalc5" filename="casioCalc5.fnt" />
+        <font id="casioCalc4" filename="casioCalc4.fnt" />
     </fonts>
 </resources>

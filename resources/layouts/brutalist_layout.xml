@@ -1,7 +1,7 @@
 <resources>
     <layout id="WatchFaceBrutalist">
-        <label id="HoursAndMinutes" x="center" y="36%" font="@Fonts.brutalist7seg" color="0xFFFFFF" justification="Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER" />
-        <label id="Date" x="center" y="62%" font="Graphics.FONT_MEDIUM" color="0xFFFFFF" justification="Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER" />
-        <label id="Battery" x="center" y="80%" font="Graphics.FONT_MEDIUM" color="0xFFFFFF" justification="Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER" />
+        <label id="HoursAndMinutes" x="center" y="36%" font="@Fonts.casioCalc5" color="0xFFFFFF" justification="Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER" />
+        <label id="Date" x="center" y="62%" font="@Fonts.casioCalc4" color="0xFFFFFF" justification="Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER" />
+        <label id="Battery" x="center" y="80%" font="@Fonts.casioCalc4" color="0xFFFFFF" justification="Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER" />
     </layout>
 </resources>
