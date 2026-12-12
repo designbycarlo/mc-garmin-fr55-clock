@@ -216,6 +216,7 @@
     </pcToLineNum>
     <symbolTable>
         <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry field="true" id="37" symbol="dseg7Text"/>
         <entry field="true" id="22" symbol="&lt;globals/BrutalistFaceView/&lt;&gt;lastTime&gt;"/>
         <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
         <entry id="7" object="true" symbol="BrutalistFaceApp"/>
@@ -233,8 +234,6 @@
         <entry field="true" id="39" symbol="AppName"/>
         <entry id="6" module="true" symbol="globals/Rez/Strings"/>
         <entry id="8388772" module="true" object="true" symbol="Fonts"/>
-        <entry field="true" id="38" symbol="casioCalc5"/>
-        <entry field="true" id="37" symbol="casioCalc4"/>
         <entry id="8388648" module="true" symbol="WatchUi"/>
         <entry id="2" module="true" symbol="globals/Rez"/>
         <entry field="true" id="29" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;dateLabel&gt;"/>
@@ -250,6 +249,7 @@
         <entry id="8" object="true" symbol="BrutalistFaceView"/>
         <entry field="true" id="40" symbol="BrutalistFaceName"/>
         <entry id="8389122" method="true" symbol="onLayout"/>
+        <entry field="true" id="38" symbol="dseg7Time"/>
         <entry field="true" id="30" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;isSleeping&gt;"/>
         <entry id="8389376" method="true" symbol="onEnterSleep"/>
         <entry field="true" id="8389063" symbol="identifier"/>
@@ -334,8 +334,8 @@
         <entry endPc="268438986" name="rez_cmp_local_text_Date" stackId="5" startPc="268438570"/>
         <entry endPc="268438986" name="rez_cmp_local_text_Battery" stackId="6" startPc="268438570"/>
         <entry arg="true" endPc="268439488" name="dc" stackId="1" startPc="268438987"/>
-        <entry endPc="268439488" name="local_Rez_Fonts_casioCalc5" stackId="2" startPc="268438999"/>
-        <entry endPc="268439488" name="local_Rez_Fonts_casioCalc4" stackId="3" startPc="268438999"/>
+        <entry endPc="268439488" name="local_Rez_Fonts_dseg7Time" stackId="2" startPc="268438999"/>
+        <entry endPc="268439488" name="local_Rez_Fonts_dseg7Text" stackId="3" startPc="268438999"/>
         <entry endPc="268439488" name="rez_cmp_local_var_dc_getHeight" stackId="4" startPc="268438999"/>
         <entry endPc="268439488" name="rez_cmp_local_var_dc_getWidth" stackId="5" startPc="268438999"/>
         <entry endPc="268439488" name="rez_cmp_local_text_HoursAndMinutes" stackId="6" startPc="268438999"/>
@@ -345,9 +345,9 @@
     <deviceInfo deviceVersion="45fe3cbb0de8ea0a70e12628d2697915f1272301" partNumber="006-B3869-00"/>
     <annotations>
         <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
-        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="casioCalc4"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="dseg7Text"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="dseg7Time"/>
         <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
-        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="casioCalc5"/>
         <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="BrutalistFaceName"/>
     </annotations>
     <dataEntryOffsetMappings>

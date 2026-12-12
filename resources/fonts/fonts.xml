@@ -1,6 +1,6 @@
 <resources>
     <fonts>
-        <font id="casioCalc5" filename="casioCalc5.fnt" />
-        <font id="casioCalc4" filename="casioCalc4.fnt" />
+        <font id="dseg7Time" filename="dseg7Time.fnt" />
+        <font id="dseg7Text" filename="dseg7Text.fnt" />
     </fonts>
 </resources>

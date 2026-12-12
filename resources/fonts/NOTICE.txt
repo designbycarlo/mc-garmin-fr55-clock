@@ -1,7 +1,5 @@
-Casio Calculator Font bitmap derivatives (casioCalc4.fnt/.png, casioCalc5.fnt/.png)
+DSEG7 Classic bitmap derivatives (dseg7Time.fnt/.png, dseg7Text.fnt/.png)
 
-Generated from "CASIO-Calculator-Font" by TH3_C0N-MAN (FontStruct, fontstruction 1475969),
-based on the Casio fx-9750GII character set.
-Source: https://fontstruct.com/fontstructions/show/1475969/casio-calculator-font
-Original font license: Creative Commons BY-SA (CC BY-SA) per FontStruct.
-Derived bitmap fonts are distributed under the same CC BY-SA license.
+Generated from "DSEG7 Classic" (DSEG v0.46) by keshikan (https://github.com/keshikan/DSEG).
+Original font license: see DSEG-LICENSE.txt (included in this folder).
+Derived bitmap fonts are distributed under the same DSEG license.
