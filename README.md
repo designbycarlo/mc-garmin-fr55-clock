@@ -1,6 +1,6 @@
 # MinimalistFace — Garmin Connect IQ Watch Face
 
-<img src="scrnsht/Screenshot%202026-12-12%20182926.png" width="311" alt="MinimalistFace Preview">
+<img src="scrnsht/Screenshot%202026-12-13%20121037.png" width="311" alt="BrutalistFace Preview">
 
 A clean, dark high-contrast minimalist watch face tailored for Garmin memory-in-pixel (MIP) displays.
 
