@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
-    <iq:application entry="MinimFaceApp" id="ab2af1e9-333e-447d-ae40-8d478d0cb2ab" name="@Strings.BrutalistFaceName" minSdkVersion="3.4.0" type="watchface" version="1.0.0" launcherIcon="@Drawables.LauncherIcon">
+    <iq:application entry="MinimFaceApp" id="3e7efb49-de43-4b15-895b-927c74e994b4" name="@Strings.AppName" minSdkVersion="3.4.0" type="watchface" version="1.0.0" launcherIcon="@Drawables.LauncherIcon">
         <iq:products>
             <iq:product id="fr55"/>
         </iq:products>
@@ -15,5 +15,6 @@
         <iq:languages>
             <iq:language>eng</iq:language>
         </iq:languages>
+        <iq:barrels/>
     </iq:application>
 </iq:manifest>
