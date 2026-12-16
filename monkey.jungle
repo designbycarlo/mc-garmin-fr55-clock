@@ -1,1 +1,2 @@
 project.manifest = manifest.xml
+devicesPath = "C:/Users/Administrator/AppData/Roaming/Garmin/ConnectIQ/Devices"

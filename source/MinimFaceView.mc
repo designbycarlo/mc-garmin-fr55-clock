@@ -9,6 +9,10 @@ import Toybox.Time.Gregorian;
 // MinimFace does not display date, only time and battery
 class MinimFaceView extends BaseFaceView {
 
+    function initialize() {
+        BaseFaceView.initialize();
+    }
+
     // MinimFace overrides bindLabels since it does not have a Date label
     function bindLabels() as Void {
         if (timeLabel == null) {

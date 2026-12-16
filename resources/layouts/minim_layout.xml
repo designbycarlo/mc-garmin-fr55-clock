@@ -1,6 +1,6 @@
 <resources>
     <layout id="WatchFaceMinimFace">
-        <label id="HoursAndMinutes" x="center" y="45%" font="@Fonts.BitcountPropSingle" color="0xFFFFFF" justification="Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER" />
+        <label id="HoursAndMinutes" x="center" y="45%" font="@Fonts.matrixTime" color="0xFFFFFF" justification="Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER" />
         <label id="Battery" x="center" y="80%" font="@Fonts.matrixBattery" color="0xFFFFFF" justification="Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER" />
     </layout>
 </resources>

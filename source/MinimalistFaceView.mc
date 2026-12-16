@@ -8,6 +8,10 @@ import Toybox.Time.Gregorian;
 // Extends BaseFaceView for shared logic MinimalistFace-specific overrides
 class MinimalistFaceView extends BaseFaceView {
 
+    function initialize() {
+        BaseFaceView.initialize();
+    }
+
     // MinimalistFace has no additional overrides needed beyond BaseFaceView
     // All logic is inherited from BaseFaceView
 

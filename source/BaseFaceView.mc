@@ -1,5 +1,6 @@
 import Toybox.Graphics;
 import Toybox.Lang;
+import Toybox.Math;
 import Toybox.System;
 import Toybox.WatchUi;
 import Toybox.Time;
@@ -11,22 +12,22 @@ class BaseFaceView extends WatchUi.WatchFace {
 
     private const COLOR_BG = 0x000000;
 
-    private var isSleeping = false;
+    protected var isSleeping = false;
 
     // Last rendered values: skip redraws when nothing visible changed
-    private var lastTime = null;
-    private var lastDate = null;
-    private var lastBattery = null;
-    private var batteryStr = "";
+    protected var lastTime = null;
+    protected var lastDate = null;
+    protected var lastBattery = null;
+    protected var batteryStr = "";
 
     // Battery is polled at most once per minute
-    private var batteryPct = -1;
-    private var batteryMinute = -1;
+    protected var batteryPct = -1;
+    protected var batteryMinute = -1;
 
     // Cached layout references (avoid findDrawableById every tick)
-    private var timeLabel = null;
-    private var dateLabel = null;
-    private var batteryLabel = null;
+    protected var timeLabel = null;
+    protected var dateLabel = null;
+    protected var batteryLabel = null;
 
     function initialize() {
         WatchFace.initialize();
@@ -84,5 +85,79 @@ class BaseFaceView extends WatchUi.WatchFace {
         else if (dow == 5) { return "Th"; }
         else if (dow == 6) { return "F"; }
         else { return "Sa"; }
+    }
+
+    // Main execution loop using the layout tree
+    function onUpdate(dc as Dc) as Void {
+        if (isSleeping) {
+            dc.setColor(COLOR_BG, COLOR_BG);
+            dc.clear();
+            return;
+        }
+
+        bindLabels();
+
+        var clockTime = System.getClockTime();
+        var now = Time.now();
+
+        var is24Hour = System.getDeviceSettings().is24Hour;
+        var hours = clockTime.hour;
+        if (!is24Hour) {
+            hours = hours % 12;
+            hours = (hours == 0) ? 12 : hours;
+        }
+        var timeStr = hours.format("%02d") + clockTime.min.format("%02d");
+
+        var greg = Gregorian.info(now, Time.FORMAT_SHORT);
+        var dateStr = getDayCode(greg.day_of_week) + "." + greg.month.format("%02d") + "." + greg.day.format("%02d") + "." + (greg.year % 100).format("%02d");
+
+        if (batteryPct < 0 || clockTime.min != batteryMinute) {
+            batteryPct = System.getSystemStats().battery.toNumber();
+            batteryMinute = clockTime.min;
+
+            var filledBars = Math.ceil(batteryPct / 10.0).toNumber();
+            if (filledBars < 0) {
+                filledBars = 0;
+            }
+            if (filledBars > 10) {
+                filledBars = 10;
+            }
+
+            batteryStr = "";
+            for (var i = 0; i < 10; i++) {
+                if (i < filledBars) {
+                    batteryStr = batteryStr + "|";
+                } else {
+                    batteryStr = batteryStr + ".";
+                }
+            }
+        }
+
+        if (timeStr.equals(lastTime) && dateStr.equals(lastDate) && batteryStr.equals(lastBattery)) {
+            return;
+        }
+
+        var oldTime = lastTime;
+        var oldDate = lastDate;
+        var oldBattery = lastBattery;
+
+        lastTime = timeStr;
+        lastDate = dateStr;
+        lastBattery = batteryStr;
+
+        dc.setColor(COLOR_BG, COLOR_BG);
+        dc.clear();
+
+        if (timeLabel != null && !timeStr.equals(oldTime)) {
+            timeLabel.setText(timeStr);
+        }
+        if (dateLabel != null && !dateStr.equals(oldDate)) {
+            dateLabel.setText(dateStr);
+        }
+        if (batteryLabel != null && !batteryStr.equals(oldBattery)) {
+            batteryLabel.setText(batteryStr);
+        }
+
+        View.onUpdate(dc);
     }
 }

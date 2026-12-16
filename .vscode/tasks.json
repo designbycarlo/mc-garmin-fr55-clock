@@ -25,12 +25,10 @@
     {
       "label": "Run: Simulator (fr55)",
       "type": "shell",
-      "command": "monkeydoapp",
+      "command": "monkeydo",
       "args": [
-        "-d",
-        "fr55",
-        "-f",
-        "bin/MinimalistFace.prg"
+        "bin/MinimalistFace.prg",
+        "fr55"
       ],
       "dependsOn": "Build: Forerunner 55",
       "group": "test",
@@ -80,12 +78,10 @@
     {
       "label": "Run: Simulator (BrutalistFace, fr55)",
       "type": "shell",
-      "command": "monkeydoapp",
+      "command": "monkeydo",
       "args": [
-        "-d",
-        "fr55",
-        "-f",
-        "bin/BrutalistFace.prg"
+        "bin/BrutalistFace.prg",
+        "fr55"
       ],
       "dependsOn": "Build: BrutalistFace (fr55)",
       "group": "test",

@@ -8,6 +8,10 @@ import Toybox.Time.Gregorian;
 // Extends BaseFaceView for shared logic BrutalistFace-specific overrides
 class BrutalistFaceView extends BaseFaceView {
 
+    function initialize() {
+        BaseFaceView.initialize();
+    }
+
     // BrutalistFace has no additional overrides needed beyond BaseFaceView
     // All logic is inherited from BaseFaceView
 
