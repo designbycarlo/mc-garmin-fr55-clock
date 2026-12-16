@@ -1,39 +1,39 @@
-[ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Graphics,1,14,22]; ]
+[ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock-MinimalistFace\source\MinimalistFaceView.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Graphics,1,14,22]; ]
 import Toybox.Graphics;
-[ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Lang,2,14,18]; ]
+[ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock-MinimalistFace\source\MinimalistFaceView.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Lang,2,14,18]; ]
 import Toybox.Lang;
-[ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [System,3,14,20]; ]
+[ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock-MinimalistFace\source\MinimalistFaceView.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [System,3,14,20]; ]
 import Toybox.System;
-[ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [WatchUi,4,14,21]; ]
+[ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock-MinimalistFace\source\MinimalistFaceView.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [WatchUi,4,14,21]; ]
 import Toybox.WatchUi;
-[ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc"; @line = 5; @symbol_importdef<0> = [Toybox,5,7,13]; @symbol_importdef<1> = [Time,5,14,18]; ]
+[ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock-MinimalistFace\source\MinimalistFaceView.mc"; @line = 5; @symbol_importdef<0> = [Toybox,5,7,13]; @symbol_importdef<1> = [Time,5,14,18]; ]
 import Toybox.Time;
-[ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc"; @line = 6; @symbol_importdef<0> = [Toybox,6,7,13]; @symbol_importdef<1> = [Time,6,14,18]; @symbol_importdef<2> = [Gregorian,6,19,28]; ]
+[ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock-MinimalistFace\source\MinimalistFaceView.mc"; @line = 6; @symbol_importdef<0> = [Toybox,6,7,13]; @symbol_importdef<1> = [Time,6,14,18]; @symbol_importdef<2> = [Gregorian,6,19,28]; ]
 import Toybox.Time.Gregorian;
-[ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc"; @line = 9; @symbol_classdef = [MinimalistFaceView,9,6,24]; @symbol_extends<0> = [BaseFaceView,9,33,45]; ]
+[ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock-MinimalistFace\source\MinimalistFaceView.mc"; @line = 9; @symbol_classdef = [MinimalistFaceView,9,6,24]; @symbol_extends<0> = [BaseFaceView,9,33,45]; ]
 class MinimalistFaceView extends BaseFaceView {
-    [ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc"; @line = 9; ]
+    [ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock-MinimalistFace\source\MinimalistFaceView.mc"; @line = 9; ]
     <init> {
     }
-    [ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc"; @line = 9; ]
+    [ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock-MinimalistFace\source\MinimalistFaceView.mc"; @line = 9; ]
     static
     <init> {
     }
-    [ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc"; @line = 11; @symbol_functiondef = [initialize,11,13,23]; ]
+    [ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock-MinimalistFace\source\MinimalistFaceView.mc"; @line = 11; @symbol_functiondef = [initialize,11,13,23]; ]
     function initialize() as Void {
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_11_26_13_4_start:
-[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 12 8 ]
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_MinimalistFace_source_MinimalistFaceView_mc_11_26_13_4_start:
+[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock-MinimalistFace\source\MinimalistFaceView.mc" 12 8 ]
         symbol [ BaseFaceView %tmp.2 12 8 20 ];
         %tmp.2 = getv ? :BaseFaceView;
         symbol [ initialize %tmp.3 12 21 31 ];
         %tmp.3 = getv function %tmp.2 :initialize;
         invoke %tmp.2 %tmp.3();
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_11_26_13_4_stop:
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_MinimalistFace_source_MinimalistFaceView_mc_11_26_13_4_stop:
     }
-    [ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc"; @line = 20; @symbol_functiondef = [onLayout,20,13,21]; @symbol_param<0> = [dc,20,22,24]; @symbol_param<0>_type<0> = [Dc,20,28,30]; ]
+    [ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock-MinimalistFace\source\MinimalistFaceView.mc"; @line = 20; @symbol_functiondef = [onLayout,20,13,21]; @symbol_param<0> = [dc,20,22,24]; @symbol_param<0>_type<0> = [Dc,20,28,30]; ]
     function onLayout(dc as Dc) as Void {
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_20_40_22_4_start:
-[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 21 8 ]
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_MinimalistFace_source_MinimalistFaceView_mc_20_40_22_4_start:
+[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock-MinimalistFace\source\MinimalistFaceView.mc" 21 8 ]
         %tmp.1 = self;
         symbol [ setLayout %tmp.2 21 8 17 ];
         %tmp.2 = getv function %tmp.1 :setLayout;
@@ -47,9 +47,9 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceVie
         symbol [ dc %tmp.7 21 40 42 ];
         %tmp.8 = invoke %tmp.5 %tmp.6(%tmp.7);
         invoke %tmp.1 %tmp.2(%tmp.8);
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_20_40_22_4_stop:
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_MinimalistFace_source_MinimalistFaceView_mc_20_40_22_4_stop:
     }
 }
-[ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc"; @line = 1; ]
+[ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock-MinimalistFace\source\MinimalistFaceView.mc"; @line = 1; ]
 <init> {
 }

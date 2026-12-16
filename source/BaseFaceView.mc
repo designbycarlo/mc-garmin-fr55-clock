@@ -124,12 +124,8 @@ class BaseFaceView extends WatchUi.WatchFace {
             }
 
             batteryStr = "";
-            for (var i = 0; i < 10; i++) {
-                if (i < filledBars) {
-                    batteryStr = batteryStr + "|";
-                } else {
-                    batteryStr = batteryStr + ".";
-                }
+            for (var i = 0; i < filledBars; i++) {
+                batteryStr = batteryStr + ".";
             }
         }
 
