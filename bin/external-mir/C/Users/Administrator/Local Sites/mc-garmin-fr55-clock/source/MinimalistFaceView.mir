@@ -220,155 +220,153 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceVie
         %tmp.35 = getv function %tmp.34 :format;
         %tmp.36 = "%02d";
         %tmp.37 = invoke %tmp.34 %tmp.35(%tmp.36);
-        %tmp.38 = ".";
-        %tmp.39 = add %tmp.37 %tmp.38;
-        %tmp.40 = lgetv %clockTime.1;
-        symbol [ clockTime %tmp.40 62 51 60 ];
-        symbol [ min %tmp.41 62 61 64 ];
-        %tmp.41 = getv %tmp.40 :min;
-        symbol [ format %tmp.42 62 65 71 ];
-        %tmp.42 = getv function %tmp.41 :format;
-        %tmp.43 = "%02d";
-        %tmp.44 = invoke %tmp.41 %tmp.42(%tmp.43);
-        %tmp.45 = add %tmp.39 %tmp.44;
-        lputv %timeStr.5 %tmp.45;
+        %tmp.38 = lgetv %clockTime.1;
+        symbol [ clockTime %tmp.38 62 45 54 ];
+        symbol [ min %tmp.39 62 55 58 ];
+        %tmp.39 = getv %tmp.38 :min;
+        symbol [ format %tmp.40 62 59 65 ];
+        %tmp.40 = getv function %tmp.39 :format;
+        %tmp.41 = "%02d";
+        %tmp.42 = invoke %tmp.39 %tmp.40(%tmp.41);
+        %tmp.43 = add %tmp.37 %tmp.42;
+        lputv %timeStr.5 %tmp.43;
         symbol [ timeStr %timeStr.5 62 12 19 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 65 8 ]
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_stop" ]
         %greg.6 = local;
         symbol [ greg %greg.6 65 12 16 ];
-        symbol [ Gregorian %tmp.46 65 19 28 ];
-        %tmp.46 = getm $.Toybox.Time.Gregorian;
-        symbol [ info %tmp.47 65 29 33 ];
-        %tmp.47 = getv function %tmp.46 :info;
-        %tmp.48 = lgetv %now.2;
-        symbol [ now %tmp.48 65 34 37 ];
-        symbol [ Time %tmp.49 65 39 43 ];
-        %tmp.49 = getm $.Toybox.Time;
-        symbol [ FORMAT_SHORT %tmp.50 65 44 56 ];
-        %tmp.50 = getv %tmp.49 :FORMAT_SHORT;
-        %tmp.51 = invoke %tmp.46 %tmp.47(%tmp.48, %tmp.50);
-        lputv %greg.6 %tmp.51;
+        symbol [ Gregorian %tmp.44 65 19 28 ];
+        %tmp.44 = getm $.Toybox.Time.Gregorian;
+        symbol [ info %tmp.45 65 29 33 ];
+        %tmp.45 = getv function %tmp.44 :info;
+        %tmp.46 = lgetv %now.2;
+        symbol [ now %tmp.46 65 34 37 ];
+        symbol [ Time %tmp.47 65 39 43 ];
+        %tmp.47 = getm $.Toybox.Time;
+        symbol [ FORMAT_SHORT %tmp.48 65 44 56 ];
+        %tmp.48 = getv %tmp.47 :FORMAT_SHORT;
+        %tmp.49 = invoke %tmp.44 %tmp.45(%tmp.46, %tmp.48);
+        lputv %greg.6 %tmp.49;
         symbol [ greg %greg.6 65 12 16 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 66 8 ]
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_stop" ]
         %dowCode.7 = local;
         symbol [ dowCode %dowCode.7 66 12 19 ];
-        %tmp.52 = "";
-        lputv %dowCode.7 %tmp.52;
+        %tmp.50 = "";
+        lputv %dowCode.7 %tmp.50;
         symbol [ dowCode %dowCode.7 66 12 19 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 67 8 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_67_8_73_31_if_stmt:
-        %tmp.53 = lgetv %greg.6;
-        symbol [ greg %tmp.53 67 12 16 ];
-        symbol [ day_of_week %tmp.54 67 17 28 ];
-        %tmp.54 = getv %tmp.53 :day_of_week;
-        %tmp.55 = 1;
-        %tmp.56 = eq %tmp.54 %tmp.55;
-        bf %tmp.56 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_67_8_73_31_if_false;
+        %tmp.51 = lgetv %greg.6;
+        symbol [ greg %tmp.51 67 12 16 ];
+        symbol [ day_of_week %tmp.52 67 17 28 ];
+        %tmp.52 = getv %tmp.51 :day_of_week;
+        %tmp.53 = 1;
+        %tmp.54 = eq %tmp.52 %tmp.53;
+        bf %tmp.54 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_67_8_73_31_if_false;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_67_8_73_31_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_67_35_67_53_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 67 37 ]
-        %tmp.57 = "SU";
-        lputv %dowCode.7 %tmp.57;
+        %tmp.55 = "SU";
+        lputv %dowCode.7 %tmp.55;
         symbol [ dowCode %dowCode.7 67 37 44 ];
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_67_35_67_53_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_67_8_73_31_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_67_8_73_31_if_false:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 68 13 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_68_13_73_31_if_stmt:
-        %tmp.58 = lgetv %greg.6;
-        symbol [ greg %tmp.58 68 17 21 ];
-        symbol [ day_of_week %tmp.59 68 22 33 ];
-        %tmp.59 = getv %tmp.58 :day_of_week;
-        %tmp.60 = 2;
-        %tmp.61 = eq %tmp.59 %tmp.60;
-        bf %tmp.61 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_68_13_73_31_if_false;
+        %tmp.56 = lgetv %greg.6;
+        symbol [ greg %tmp.56 68 17 21 ];
+        symbol [ day_of_week %tmp.57 68 22 33 ];
+        %tmp.57 = getv %tmp.56 :day_of_week;
+        %tmp.58 = 2;
+        %tmp.59 = eq %tmp.57 %tmp.58;
+        bf %tmp.59 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_68_13_73_31_if_false;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_68_13_73_31_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_68_40_68_57_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 68 42 ]
-        %tmp.62 = "M";
-        lputv %dowCode.7 %tmp.62;
+        %tmp.60 = "M";
+        lputv %dowCode.7 %tmp.60;
         symbol [ dowCode %dowCode.7 68 42 49 ];
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_68_40_68_57_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_68_13_73_31_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_68_13_73_31_if_false:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 69 13 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_69_13_73_31_if_stmt:
-        %tmp.63 = lgetv %greg.6;
-        symbol [ greg %tmp.63 69 17 21 ];
-        symbol [ day_of_week %tmp.64 69 22 33 ];
-        %tmp.64 = getv %tmp.63 :day_of_week;
-        %tmp.65 = 3;
-        %tmp.66 = eq %tmp.64 %tmp.65;
-        bf %tmp.66 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_69_13_73_31_if_false;
+        %tmp.61 = lgetv %greg.6;
+        symbol [ greg %tmp.61 69 17 21 ];
+        symbol [ day_of_week %tmp.62 69 22 33 ];
+        %tmp.62 = getv %tmp.61 :day_of_week;
+        %tmp.63 = 3;
+        %tmp.64 = eq %tmp.62 %tmp.63;
+        bf %tmp.64 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_69_13_73_31_if_false;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_69_13_73_31_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_69_40_69_57_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 69 42 ]
-        %tmp.67 = "T";
-        lputv %dowCode.7 %tmp.67;
+        %tmp.65 = "T";
+        lputv %dowCode.7 %tmp.65;
         symbol [ dowCode %dowCode.7 69 42 49 ];
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_69_40_69_57_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_69_13_73_31_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_69_13_73_31_if_false:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 70 13 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_70_13_73_31_if_stmt:
-        %tmp.68 = lgetv %greg.6;
-        symbol [ greg %tmp.68 70 17 21 ];
-        symbol [ day_of_week %tmp.69 70 22 33 ];
-        %tmp.69 = getv %tmp.68 :day_of_week;
-        %tmp.70 = 4;
-        %tmp.71 = eq %tmp.69 %tmp.70;
-        bf %tmp.71 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_70_13_73_31_if_false;
+        %tmp.66 = lgetv %greg.6;
+        symbol [ greg %tmp.66 70 17 21 ];
+        symbol [ day_of_week %tmp.67 70 22 33 ];
+        %tmp.67 = getv %tmp.66 :day_of_week;
+        %tmp.68 = 4;
+        %tmp.69 = eq %tmp.67 %tmp.68;
+        bf %tmp.69 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_70_13_73_31_if_false;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_70_13_73_31_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_70_40_70_57_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 70 42 ]
-        %tmp.72 = "W";
-        lputv %dowCode.7 %tmp.72;
+        %tmp.70 = "W";
+        lputv %dowCode.7 %tmp.70;
         symbol [ dowCode %dowCode.7 70 42 49 ];
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_70_40_70_57_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_70_13_73_31_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_70_13_73_31_if_false:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 71 13 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_71_13_73_31_if_stmt:
-        %tmp.73 = lgetv %greg.6;
-        symbol [ greg %tmp.73 71 17 21 ];
-        symbol [ day_of_week %tmp.74 71 22 33 ];
-        %tmp.74 = getv %tmp.73 :day_of_week;
-        %tmp.75 = 5;
-        %tmp.76 = eq %tmp.74 %tmp.75;
-        bf %tmp.76 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_71_13_73_31_if_false;
+        %tmp.71 = lgetv %greg.6;
+        symbol [ greg %tmp.71 71 17 21 ];
+        symbol [ day_of_week %tmp.72 71 22 33 ];
+        %tmp.72 = getv %tmp.71 :day_of_week;
+        %tmp.73 = 5;
+        %tmp.74 = eq %tmp.72 %tmp.73;
+        bf %tmp.74 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_71_13_73_31_if_false;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_71_13_73_31_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_71_40_71_58_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 71 42 ]
-        %tmp.77 = "TH";
-        lputv %dowCode.7 %tmp.77;
+        %tmp.75 = "TH";
+        lputv %dowCode.7 %tmp.75;
         symbol [ dowCode %dowCode.7 71 42 49 ];
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_71_40_71_58_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_71_13_73_31_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_71_13_73_31_if_false:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 72 13 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_72_13_73_31_if_stmt:
-        %tmp.78 = lgetv %greg.6;
-        symbol [ greg %tmp.78 72 17 21 ];
-        symbol [ day_of_week %tmp.79 72 22 33 ];
-        %tmp.79 = getv %tmp.78 :day_of_week;
-        %tmp.80 = 6;
-        %tmp.81 = eq %tmp.79 %tmp.80;
-        bf %tmp.81 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_72_13_73_31_if_else_false;
+        %tmp.76 = lgetv %greg.6;
+        symbol [ greg %tmp.76 72 17 21 ];
+        symbol [ day_of_week %tmp.77 72 22 33 ];
+        %tmp.77 = getv %tmp.76 :day_of_week;
+        %tmp.78 = 6;
+        %tmp.79 = eq %tmp.77 %tmp.78;
+        bf %tmp.79 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_72_13_73_31_if_else_false;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_72_13_73_31_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_72_40_72_57_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 72 42 ]
-        %tmp.82 = "F";
-        lputv %dowCode.7 %tmp.82;
+        %tmp.80 = "F";
+        lputv %dowCode.7 %tmp.80;
         symbol [ dowCode %dowCode.7 72 42 49 ];
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_72_40_72_57_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_72_13_73_31_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_72_13_73_31_if_else_false:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_73_13_73_31_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 73 15 ]
-        %tmp.83 = "SA";
-        lputv %dowCode.7 %tmp.83;
+        %tmp.81 = "SA";
+        lputv %dowCode.7 %tmp.81;
         symbol [ dowCode %dowCode.7 73 15 22 ];
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_73_13_73_31_stop:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_72_13_73_31_if_end:
@@ -381,115 +379,115 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceVie
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_stop" ]
         %dateStr.8 = local;
         symbol [ dateStr %dateStr.8 74 12 19 ];
-        %tmp.84 = lgetv %dowCode.7;
-        symbol [ dowCode %tmp.84 74 22 29 ];
-        %tmp.85 = ".";
-        %tmp.86 = add %tmp.84 %tmp.85;
-        %tmp.87 = lgetv %greg.6;
-        symbol [ greg %tmp.87 74 38 42 ];
-        symbol [ month %tmp.88 74 43 48 ];
-        %tmp.88 = getv %tmp.87 :month;
-        symbol [ format %tmp.89 74 49 55 ];
-        %tmp.89 = getv function %tmp.88 :format;
-        %tmp.90 = "%02d";
-        %tmp.91 = invoke %tmp.88 %tmp.89(%tmp.90);
-        %tmp.92 = add %tmp.86 %tmp.91;
-        %tmp.93 = ".";
-        %tmp.94 = add %tmp.92 %tmp.93;
-        %tmp.95 = lgetv %greg.6;
-        symbol [ greg %tmp.95 74 72 76 ];
-        symbol [ day %tmp.96 74 77 80 ];
-        %tmp.96 = getv %tmp.95 :day;
-        symbol [ format %tmp.97 74 81 87 ];
-        %tmp.97 = getv function %tmp.96 :format;
-        %tmp.98 = "%02d";
-        %tmp.99 = invoke %tmp.96 %tmp.97(%tmp.98);
-        %tmp.100 = add %tmp.94 %tmp.99;
-        %tmp.101 = ".";
-        %tmp.102 = add %tmp.100 %tmp.101;
-        %tmp.103 = lgetv %greg.6;
-        symbol [ greg %tmp.103 74 105 109 ];
-        symbol [ year %tmp.104 74 110 114 ];
-        %tmp.104 = getv %tmp.103 :year;
-        %tmp.105 = 100;
-        %tmp.106 = mod %tmp.104 %tmp.105;
-        symbol [ format %tmp.107 74 122 128 ];
-        %tmp.107 = getv function %tmp.106 :format;
-        %tmp.108 = "%02d";
-        %tmp.109 = invoke %tmp.106 %tmp.107(%tmp.108);
-        %tmp.110 = add %tmp.102 %tmp.109;
-        lputv %dateStr.8 %tmp.110;
+        %tmp.82 = lgetv %dowCode.7;
+        symbol [ dowCode %tmp.82 74 22 29 ];
+        %tmp.83 = ".";
+        %tmp.84 = add %tmp.82 %tmp.83;
+        %tmp.85 = lgetv %greg.6;
+        symbol [ greg %tmp.85 74 38 42 ];
+        symbol [ month %tmp.86 74 43 48 ];
+        %tmp.86 = getv %tmp.85 :month;
+        symbol [ format %tmp.87 74 49 55 ];
+        %tmp.87 = getv function %tmp.86 :format;
+        %tmp.88 = "%02d";
+        %tmp.89 = invoke %tmp.86 %tmp.87(%tmp.88);
+        %tmp.90 = add %tmp.84 %tmp.89;
+        %tmp.91 = ".";
+        %tmp.92 = add %tmp.90 %tmp.91;
+        %tmp.93 = lgetv %greg.6;
+        symbol [ greg %tmp.93 74 72 76 ];
+        symbol [ day %tmp.94 74 77 80 ];
+        %tmp.94 = getv %tmp.93 :day;
+        symbol [ format %tmp.95 74 81 87 ];
+        %tmp.95 = getv function %tmp.94 :format;
+        %tmp.96 = "%02d";
+        %tmp.97 = invoke %tmp.94 %tmp.95(%tmp.96);
+        %tmp.98 = add %tmp.92 %tmp.97;
+        %tmp.99 = ".";
+        %tmp.100 = add %tmp.98 %tmp.99;
+        %tmp.101 = lgetv %greg.6;
+        symbol [ greg %tmp.101 74 105 109 ];
+        symbol [ year %tmp.102 74 110 114 ];
+        %tmp.102 = getv %tmp.101 :year;
+        %tmp.103 = 100;
+        %tmp.104 = mod %tmp.102 %tmp.103;
+        symbol [ format %tmp.105 74 122 128 ];
+        %tmp.105 = getv function %tmp.104 :format;
+        %tmp.106 = "%02d";
+        %tmp.107 = invoke %tmp.104 %tmp.105(%tmp.106);
+        %tmp.108 = add %tmp.100 %tmp.107;
+        lputv %dateStr.8 %tmp.108;
         symbol [ dateStr %dateStr.8 74 12 19 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 77 8 ]
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_stop" ]
         %sysStats.9 = local;
         symbol [ sysStats %sysStats.9 77 12 20 ];
-        symbol [ System %tmp.111 77 23 29 ];
-        %tmp.111 = getm $.Toybox.System;
-        symbol [ getSystemStats %tmp.112 77 30 44 ];
-        %tmp.112 = getv function %tmp.111 :getSystemStats;
-        %tmp.113 = invoke %tmp.111 %tmp.112();
-        lputv %sysStats.9 %tmp.113;
+        symbol [ System %tmp.109 77 23 29 ];
+        %tmp.109 = getm $.Toybox.System;
+        symbol [ getSystemStats %tmp.110 77 30 44 ];
+        %tmp.110 = getv function %tmp.109 :getSystemStats;
+        %tmp.111 = invoke %tmp.109 %tmp.110();
+        lputv %sysStats.9 %tmp.111;
         symbol [ sysStats %sysStats.9 77 12 20 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 78 8 ]
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_stop" ]
         %batteryPct.10 = local;
         symbol [ batteryPct %batteryPct.10 78 12 22 ];
-        %tmp.114 = lgetv %sysStats.9;
-        symbol [ sysStats %tmp.114 78 25 33 ];
-        symbol [ battery %tmp.115 78 34 41 ];
-        %tmp.115 = getv %tmp.114 :battery;
-        symbol [ toNumber %tmp.116 78 42 50 ];
-        %tmp.116 = getv function %tmp.115 :toNumber;
-        %tmp.117 = invoke %tmp.115 %tmp.116();
-        lputv %batteryPct.10 %tmp.117;
+        %tmp.112 = lgetv %sysStats.9;
+        symbol [ sysStats %tmp.112 78 25 33 ];
+        symbol [ battery %tmp.113 78 34 41 ];
+        %tmp.113 = getv %tmp.112 :battery;
+        symbol [ toNumber %tmp.114 78 42 50 ];
+        %tmp.114 = getv function %tmp.113 :toNumber;
+        %tmp.115 = invoke %tmp.113 %tmp.114();
+        lputv %batteryPct.10 %tmp.115;
         symbol [ batteryPct %batteryPct.10 78 12 22 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 79 8 ]
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_stop" ]
         %filledBars.11 = local;
         symbol [ filledBars %filledBars.11 79 12 22 ];
-        symbol [ Math %tmp.118 79 25 29 ];
-        %tmp.118 = getm $.Toybox.Math;
-        symbol [ ceil %tmp.119 79 30 34 ];
-        %tmp.119 = getv function %tmp.118 :ceil;
-        %tmp.120 = lgetv %batteryPct.10;
-        symbol [ batteryPct %tmp.120 79 35 45 ];
-        %tmp.121 = 10.0;
-        %tmp.122 = div %tmp.120 %tmp.121;
-        %tmp.123 = invoke %tmp.118 %tmp.119(%tmp.122);
-        symbol [ toNumber %tmp.124 79 54 62 ];
-        %tmp.124 = getv function %tmp.123 :toNumber;
-        %tmp.125 = invoke %tmp.123 %tmp.124();
-        lputv %filledBars.11 %tmp.125;
+        symbol [ Math %tmp.116 79 25 29 ];
+        %tmp.116 = getm $.Toybox.Math;
+        symbol [ ceil %tmp.117 79 30 34 ];
+        %tmp.117 = getv function %tmp.116 :ceil;
+        %tmp.118 = lgetv %batteryPct.10;
+        symbol [ batteryPct %tmp.118 79 35 45 ];
+        %tmp.119 = 10.0;
+        %tmp.120 = div %tmp.118 %tmp.119;
+        %tmp.121 = invoke %tmp.116 %tmp.117(%tmp.120);
+        symbol [ toNumber %tmp.122 79 54 62 ];
+        %tmp.122 = getv function %tmp.121 :toNumber;
+        %tmp.123 = invoke %tmp.121 %tmp.122();
+        lputv %filledBars.11 %tmp.123;
         symbol [ filledBars %filledBars.11 79 12 22 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 80 8 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_80_8_80_46_if_stmt:
-        %tmp.126 = lgetv %filledBars.11;
-        symbol [ filledBars %tmp.126 80 12 22 ];
-        %tmp.127 = 0;
-        %tmp.128 = lt %tmp.126 %tmp.127;
-        bf %tmp.128 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_80_8_80_46_if_end;
+        %tmp.124 = lgetv %filledBars.11;
+        symbol [ filledBars %tmp.124 80 12 22 ];
+        %tmp.125 = 0;
+        %tmp.126 = lt %tmp.124 %tmp.125;
+        bf %tmp.126 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_80_8_80_46_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_80_8_80_46_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_80_28_80_46_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 80 30 ]
-        %tmp.129 = 0;
-        lputv %filledBars.11 %tmp.129;
+        %tmp.127 = 0;
+        lputv %filledBars.11 %tmp.127;
         symbol [ filledBars %filledBars.11 80 30 40 ];
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_80_28_80_46_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_80_8_80_46_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_80_8_80_46_if_end:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 81 8 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_81_8_81_48_if_stmt:
-        %tmp.130 = lgetv %filledBars.11;
-        symbol [ filledBars %tmp.130 81 12 22 ];
-        %tmp.131 = 10;
-        %tmp.132 = gt %tmp.130 %tmp.131;
-        bf %tmp.132 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_81_8_81_48_if_end;
+        %tmp.128 = lgetv %filledBars.11;
+        symbol [ filledBars %tmp.128 81 12 22 ];
+        %tmp.129 = 10;
+        %tmp.130 = gt %tmp.128 %tmp.129;
+        bf %tmp.130 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_81_8_81_48_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_81_8_81_48_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_81_29_81_48_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 81 31 ]
-        %tmp.133 = 10;
-        lputv %filledBars.11 %tmp.133;
+        %tmp.131 = 10;
+        lputv %filledBars.11 %tmp.131;
         symbol [ filledBars %filledBars.11 81 31 41 ];
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_81_29_81_48_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_81_8_81_48_if_end;
@@ -498,8 +496,8 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceVie
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_stop" ]
         %batStr.12 = local;
         symbol [ batStr %batStr.12 82 12 18 ];
-        %tmp.134 = "";
-        lputv %batStr.12 %tmp.134;
+        %tmp.132 = "";
+        lputv %batStr.12 %tmp.132;
         symbol [ batStr %batStr.12 82 12 18 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 83 8 ]
         for @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_83_8_85_8_for_test @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_83_8_85_8_for_incr @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_83_8_85_8_for_end;
@@ -507,32 +505,32 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceVie
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_83_8_85_8_for_begin" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_83_8_85_8_for_end" ]
         %i.13 = local;
         symbol [ i %i.13 83 17 18 ];
-        %tmp.135 = 0;
-        lputv %i.13 %tmp.135;
+        %tmp.133 = 0;
+        lputv %i.13 %tmp.133;
         symbol [ i %i.13 83 17 18 ];
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_83_8_85_8_for_test:
-        %tmp.136 = lgetv %i.13;
-        symbol [ i %tmp.136 83 24 25 ];
-        %tmp.137 = lgetv %filledBars.11;
-        symbol [ filledBars %tmp.137 83 28 38 ];
-        %tmp.138 = lt %tmp.136 %tmp.137;
-        bf %tmp.138 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_83_8_85_8_for_end;
+        %tmp.134 = lgetv %i.13;
+        symbol [ i %tmp.134 83 24 25 ];
+        %tmp.135 = lgetv %filledBars.11;
+        symbol [ filledBars %tmp.135 83 28 38 ];
+        %tmp.136 = lt %tmp.134 %tmp.135;
+        bf %tmp.136 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_83_8_85_8_for_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_83_8_85_8_for_begin:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_83_45_85_8_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 84 12 ]
-        %tmp.139 = lgetv %batStr.12;
-        symbol [ batStr %tmp.139 84 21 27 ];
-        %tmp.140 = ".";
-        %tmp.141 = add %tmp.139 %tmp.140;
-        lputv %batStr.12 %tmp.141;
+        %tmp.137 = lgetv %batStr.12;
+        symbol [ batStr %tmp.137 84 21 27 ];
+        %tmp.138 = ".";
+        %tmp.139 = add %tmp.137 %tmp.138;
+        lputv %batStr.12 %tmp.139;
         symbol [ batStr %batStr.12 84 12 18 ];
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_83_45_85_8_stop:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_83_8_85_8_for_incr:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 83 ]
-        %tmp.144 = lgetv %i.13;
-        symbol [ i %tmp.144 83 40 41 ];
-        %tmp.145 = add %tmp.144 1;
-        lputv %i.13 %tmp.145;
+        %tmp.142 = lgetv %i.13;
+        symbol [ i %tmp.142 83 40 41 ];
+        %tmp.143 = add %tmp.142 1;
+        lputv %i.13 %tmp.143;
         symbol [ i %i.13 83 40 41 ];
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_83_8_85_8_for_test;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_83_8_85_8_for_end:
@@ -540,52 +538,52 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceVie
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_stop" ]
         %info.14 = local;
         symbol [ info %info.14 88 12 16 ];
-        symbol [ Activity %tmp.146 88 19 27 ];
-        %tmp.146 = getm $.Toybox.Activity;
-        symbol [ getActivityInfo %tmp.147 88 28 43 ];
-        %tmp.147 = getv function %tmp.146 :getActivityInfo;
-        %tmp.148 = invoke %tmp.146 %tmp.147();
-        lputv %info.14 %tmp.148;
+        symbol [ Activity %tmp.144 88 19 27 ];
+        %tmp.144 = getm $.Toybox.Activity;
+        symbol [ getActivityInfo %tmp.145 88 28 43 ];
+        %tmp.145 = getv function %tmp.144 :getActivityInfo;
+        %tmp.146 = invoke %tmp.144 %tmp.145();
+        lputv %info.14 %tmp.146;
         symbol [ info %info.14 88 12 16 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 89 8 ]
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_stop" ]
         %hrStr.15 = local;
         symbol [ hrStr %hrStr.15 89 12 17 ];
-        %tmp.149 = "--";
-        lputv %hrStr.15 %tmp.149;
+        %tmp.147 = "--";
+        lputv %hrStr.15 %tmp.147;
         symbol [ hrStr %hrStr.15 89 12 17 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 90 8 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_90_8_92_8_if_stmt:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_90_12_90_53_begin:
-        %tmp.150 = lgetv %info.14;
-        symbol [ info %tmp.150 90 12 16 ];
-        %tmp.151 = null;
-        %tmp.152 = ne %tmp.150 %tmp.151;
-        bf %tmp.152 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_90_8_92_8_if_end;
+        %tmp.148 = lgetv %info.14;
+        symbol [ info %tmp.148 90 12 16 ];
+        %tmp.149 = null;
+        %tmp.150 = ne %tmp.148 %tmp.149;
+        bf %tmp.150 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_90_8_92_8_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_90_28_90_53_true:
-        %tmp.153 = lgetv %info.14;
-        symbol [ info %tmp.153 90 28 32 ];
-        %tmp.154 = as %tmp.153 { (!Null) };
-        symbol [ currentHeartRate %tmp.155 90 33 49 ];
-        %tmp.155 = getv %tmp.154 :currentHeartRate;
-        %tmp.156 = null;
-        %tmp.157 = ne %tmp.155 %tmp.156;
-        push %tmp.157;
+        %tmp.151 = lgetv %info.14;
+        symbol [ info %tmp.151 90 28 32 ];
+        %tmp.152 = as %tmp.151 { (!Null) };
+        symbol [ currentHeartRate %tmp.153 90 33 49 ];
+        %tmp.153 = getv %tmp.152 :currentHeartRate;
+        %tmp.154 = null;
+        %tmp.155 = ne %tmp.153 %tmp.154;
+        push %tmp.155;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_90_28_90_53_end:
-        %tmp.158 = phi [%tmp.152 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_90_12_90_53_begin] [%tmp.157 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_90_28_90_53_true] [%tmp.158 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_90_28_90_53_end];
-        bf %tmp.158 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_90_8_92_8_if_end;
+        %tmp.156 = phi [%tmp.150 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_90_12_90_53_begin] [%tmp.155 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_90_28_90_53_true] [%tmp.156 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_90_28_90_53_end];
+        bf %tmp.156 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_90_8_92_8_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_90_8_92_8_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_90_59_92_8_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 91 12 ]
-        %tmp.159 = lgetv %info.14;
-        symbol [ info %tmp.159 91 20 24 ];
-        %tmp.160 = as %tmp.159 { (!Null) };
-        symbol [ currentHeartRate %tmp.161 91 25 41 ];
-        %tmp.161 = getv %tmp.160 :currentHeartRate;
-        symbol [ toString %tmp.162 91 42 50 ];
-        %tmp.162 = getv function %tmp.161 :toString;
-        %tmp.163 = invoke %tmp.161 %tmp.162();
-        lputv %hrStr.15 %tmp.163;
+        %tmp.157 = lgetv %info.14;
+        symbol [ info %tmp.157 91 20 24 ];
+        %tmp.158 = as %tmp.157 { (!Null) };
+        symbol [ currentHeartRate %tmp.159 91 25 41 ];
+        %tmp.159 = getv %tmp.158 :currentHeartRate;
+        symbol [ toString %tmp.160 91 42 50 ];
+        %tmp.160 = getv function %tmp.159 :toString;
+        %tmp.161 = invoke %tmp.159 %tmp.160();
+        lputv %hrStr.15 %tmp.161;
         symbol [ hrStr %hrStr.15 91 12 17 ];
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_90_59_92_8_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_90_8_92_8_if_end;
@@ -594,150 +592,150 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceVie
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_stop" ]
         %timeLabel.16 = local;
         symbol [ timeLabel %timeLabel.16 96 12 21 ];
-        symbol [ View %tmp.165 96 27 31 ];
-        %tmp.165 = getv ? :View;
-        symbol [ findDrawableById %tmp.166 96 32 48 ];
-        %tmp.166 = getv function %tmp.165 :findDrawableById;
-        %tmp.167 = "HoursAndMinutes";
-        %tmp.168 = invoke %tmp.165 %tmp.166(%tmp.167);
-        %tmp.169 = as %tmp.168 Text;
-        symbol [ Text %tmp.169 96 71 75 ];
-        lputv %timeLabel.16 %tmp.169;
+        symbol [ View %tmp.163 96 27 31 ];
+        %tmp.163 = getv ? :View;
+        symbol [ findDrawableById %tmp.164 96 32 48 ];
+        %tmp.164 = getv function %tmp.163 :findDrawableById;
+        %tmp.165 = "HoursAndMinutes";
+        %tmp.166 = invoke %tmp.163 %tmp.164(%tmp.165);
+        %tmp.167 = as %tmp.166 Text;
+        symbol [ Text %tmp.167 96 71 75 ];
+        lputv %timeLabel.16 %tmp.167;
         symbol [ timeLabel %timeLabel.16 96 12 21 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 97 8 ]
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_stop" ]
         %dateLabel.17 = local;
         symbol [ dateLabel %dateLabel.17 97 12 21 ];
-        symbol [ View %tmp.171 97 27 31 ];
-        %tmp.171 = getv ? :View;
-        symbol [ findDrawableById %tmp.172 97 32 48 ];
-        %tmp.172 = getv function %tmp.171 :findDrawableById;
-        %tmp.173 = "Date";
-        %tmp.174 = invoke %tmp.171 %tmp.172(%tmp.173);
-        %tmp.175 = as %tmp.174 Text;
-        symbol [ Text %tmp.175 97 60 64 ];
-        lputv %dateLabel.17 %tmp.175;
+        symbol [ View %tmp.169 97 27 31 ];
+        %tmp.169 = getv ? :View;
+        symbol [ findDrawableById %tmp.170 97 32 48 ];
+        %tmp.170 = getv function %tmp.169 :findDrawableById;
+        %tmp.171 = "Date";
+        %tmp.172 = invoke %tmp.169 %tmp.170(%tmp.171);
+        %tmp.173 = as %tmp.172 Text;
+        symbol [ Text %tmp.173 97 60 64 ];
+        lputv %dateLabel.17 %tmp.173;
         symbol [ dateLabel %dateLabel.17 97 12 21 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 98 8 ]
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_stop" ]
         %batteryLabel.18 = local;
         symbol [ batteryLabel %batteryLabel.18 98 12 24 ];
-        symbol [ View %tmp.177 98 27 31 ];
-        %tmp.177 = getv ? :View;
-        symbol [ findDrawableById %tmp.178 98 32 48 ];
-        %tmp.178 = getv function %tmp.177 :findDrawableById;
-        %tmp.179 = "Battery";
-        %tmp.180 = invoke %tmp.177 %tmp.178(%tmp.179);
-        %tmp.181 = as %tmp.180 Text;
-        symbol [ Text %tmp.181 98 63 67 ];
-        lputv %batteryLabel.18 %tmp.181;
+        symbol [ View %tmp.175 98 27 31 ];
+        %tmp.175 = getv ? :View;
+        symbol [ findDrawableById %tmp.176 98 32 48 ];
+        %tmp.176 = getv function %tmp.175 :findDrawableById;
+        %tmp.177 = "Battery";
+        %tmp.178 = invoke %tmp.175 %tmp.176(%tmp.177);
+        %tmp.179 = as %tmp.178 Text;
+        symbol [ Text %tmp.179 98 63 67 ];
+        lputv %batteryLabel.18 %tmp.179;
         symbol [ batteryLabel %batteryLabel.18 98 12 24 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 99 8 ]
         [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_stop" ]
         %heartRateLabel.19 = local;
         symbol [ heartRateLabel %heartRateLabel.19 99 12 26 ];
-        symbol [ View %tmp.183 99 29 33 ];
-        %tmp.183 = getv ? :View;
-        symbol [ findDrawableById %tmp.184 99 34 50 ];
-        %tmp.184 = getv function %tmp.183 :findDrawableById;
-        %tmp.185 = "HeartRate";
-        %tmp.186 = invoke %tmp.183 %tmp.184(%tmp.185);
-        %tmp.187 = as %tmp.186 Text;
-        symbol [ Text %tmp.187 99 67 71 ];
-        lputv %heartRateLabel.19 %tmp.187;
+        symbol [ View %tmp.181 99 29 33 ];
+        %tmp.181 = getv ? :View;
+        symbol [ findDrawableById %tmp.182 99 34 50 ];
+        %tmp.182 = getv function %tmp.181 :findDrawableById;
+        %tmp.183 = "HeartRate";
+        %tmp.184 = invoke %tmp.181 %tmp.182(%tmp.183);
+        %tmp.185 = as %tmp.184 Text;
+        symbol [ Text %tmp.185 99 67 71 ];
+        lputv %heartRateLabel.19 %tmp.185;
         symbol [ heartRateLabel %heartRateLabel.19 99 12 26 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 101 8 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_101_8_101_64_if_stmt:
-        %tmp.188 = lgetv %timeLabel.16;
-        symbol [ timeLabel %tmp.188 101 12 21 ];
-        %tmp.189 = null;
-        %tmp.190 = ne %tmp.188 %tmp.189;
-        bf %tmp.190 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_101_8_101_64_if_end;
+        %tmp.186 = lgetv %timeLabel.16;
+        symbol [ timeLabel %tmp.186 101 12 21 ];
+        %tmp.187 = null;
+        %tmp.188 = ne %tmp.186 %tmp.187;
+        bf %tmp.188 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_101_8_101_64_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_101_8_101_64_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_101_31_101_64_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 101 36 ]
-        %tmp.191 = lgetv %timeLabel.16;
-        symbol [ timeLabel %tmp.191 101 36 45 ];
-        %tmp.192 = as %tmp.191 { (!Null) };
-        symbol [ setText %tmp.193 101 46 53 ];
-        %tmp.193 = getv function %tmp.192 :setText;
-        %tmp.194 = lgetv %timeStr.5;
-        symbol [ timeStr %tmp.194 101 54 61 ];
-        invoke %tmp.192 %tmp.193(%tmp.194);
+        %tmp.189 = lgetv %timeLabel.16;
+        symbol [ timeLabel %tmp.189 101 36 45 ];
+        %tmp.190 = as %tmp.189 { (!Null) };
+        symbol [ setText %tmp.191 101 46 53 ];
+        %tmp.191 = getv function %tmp.190 :setText;
+        %tmp.192 = lgetv %timeStr.5;
+        symbol [ timeStr %tmp.192 101 54 61 ];
+        invoke %tmp.190 %tmp.191(%tmp.192);
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_101_31_101_64_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_101_8_101_64_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_101_8_101_64_if_end:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 102 8 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_102_8_102_64_if_stmt:
-        %tmp.195 = lgetv %dateLabel.17;
-        symbol [ dateLabel %tmp.195 102 12 21 ];
-        %tmp.196 = null;
-        %tmp.197 = ne %tmp.195 %tmp.196;
-        bf %tmp.197 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_102_8_102_64_if_end;
+        %tmp.193 = lgetv %dateLabel.17;
+        symbol [ dateLabel %tmp.193 102 12 21 ];
+        %tmp.194 = null;
+        %tmp.195 = ne %tmp.193 %tmp.194;
+        bf %tmp.195 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_102_8_102_64_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_102_8_102_64_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_102_31_102_64_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 102 36 ]
-        %tmp.198 = lgetv %dateLabel.17;
-        symbol [ dateLabel %tmp.198 102 36 45 ];
-        %tmp.199 = as %tmp.198 { (!Null) };
-        symbol [ setText %tmp.200 102 46 53 ];
-        %tmp.200 = getv function %tmp.199 :setText;
-        %tmp.201 = lgetv %dateStr.8;
-        symbol [ dateStr %tmp.201 102 54 61 ];
-        invoke %tmp.199 %tmp.200(%tmp.201);
+        %tmp.196 = lgetv %dateLabel.17;
+        symbol [ dateLabel %tmp.196 102 36 45 ];
+        %tmp.197 = as %tmp.196 { (!Null) };
+        symbol [ setText %tmp.198 102 46 53 ];
+        %tmp.198 = getv function %tmp.197 :setText;
+        %tmp.199 = lgetv %dateStr.8;
+        symbol [ dateStr %tmp.199 102 54 61 ];
+        invoke %tmp.197 %tmp.198(%tmp.199);
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_102_31_102_64_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_102_8_102_64_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_102_8_102_64_if_end:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 103 8 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_103_8_103_66_if_stmt:
-        %tmp.202 = lgetv %batteryLabel.18;
-        symbol [ batteryLabel %tmp.202 103 12 24 ];
-        %tmp.203 = null;
-        %tmp.204 = ne %tmp.202 %tmp.203;
-        bf %tmp.204 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_103_8_103_66_if_end;
+        %tmp.200 = lgetv %batteryLabel.18;
+        symbol [ batteryLabel %tmp.200 103 12 24 ];
+        %tmp.201 = null;
+        %tmp.202 = ne %tmp.200 %tmp.201;
+        bf %tmp.202 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_103_8_103_66_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_103_8_103_66_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_103_34_103_66_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 103 36 ]
-        %tmp.205 = lgetv %batteryLabel.18;
-        symbol [ batteryLabel %tmp.205 103 36 48 ];
-        %tmp.206 = as %tmp.205 { (!Null) };
-        symbol [ setText %tmp.207 103 49 56 ];
-        %tmp.207 = getv function %tmp.206 :setText;
-        %tmp.208 = lgetv %batStr.12;
-        symbol [ batStr %tmp.208 103 57 63 ];
-        invoke %tmp.206 %tmp.207(%tmp.208);
+        %tmp.203 = lgetv %batteryLabel.18;
+        symbol [ batteryLabel %tmp.203 103 36 48 ];
+        %tmp.204 = as %tmp.203 { (!Null) };
+        symbol [ setText %tmp.205 103 49 56 ];
+        %tmp.205 = getv function %tmp.204 :setText;
+        %tmp.206 = lgetv %batStr.12;
+        symbol [ batStr %tmp.206 103 57 63 ];
+        invoke %tmp.204 %tmp.205(%tmp.206);
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_103_34_103_66_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_103_8_103_66_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_103_8_103_66_if_end:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 104 8 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_104_8_104_69_if_stmt:
-        %tmp.209 = lgetv %heartRateLabel.19;
-        symbol [ heartRateLabel %tmp.209 104 12 26 ];
-        %tmp.210 = null;
-        %tmp.211 = ne %tmp.209 %tmp.210;
-        bf %tmp.211 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_104_8_104_69_if_end;
+        %tmp.207 = lgetv %heartRateLabel.19;
+        symbol [ heartRateLabel %tmp.207 104 12 26 ];
+        %tmp.208 = null;
+        %tmp.209 = ne %tmp.207 %tmp.208;
+        bf %tmp.209 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_104_8_104_69_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_104_8_104_69_if_true:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_104_36_104_69_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 104 38 ]
-        %tmp.212 = lgetv %heartRateLabel.19;
-        symbol [ heartRateLabel %tmp.212 104 38 52 ];
-        %tmp.213 = as %tmp.212 { (!Null) };
-        symbol [ setText %tmp.214 104 53 60 ];
-        %tmp.214 = getv function %tmp.213 :setText;
-        %tmp.215 = lgetv %hrStr.15;
-        symbol [ hrStr %tmp.215 104 61 66 ];
-        invoke %tmp.213 %tmp.214(%tmp.215);
+        %tmp.210 = lgetv %heartRateLabel.19;
+        symbol [ heartRateLabel %tmp.210 104 38 52 ];
+        %tmp.211 = as %tmp.210 { (!Null) };
+        symbol [ setText %tmp.212 104 53 60 ];
+        %tmp.212 = getv function %tmp.211 :setText;
+        %tmp.213 = lgetv %hrStr.15;
+        symbol [ hrStr %tmp.213 104 61 66 ];
+        invoke %tmp.211 %tmp.212(%tmp.213);
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_104_36_104_69_stop:
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_104_8_104_69_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_104_8_104_69_if_end:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\MinimalistFaceView.mc" 108 8 ]
-        symbol [ View %tmp.217 108 8 12 ];
-        %tmp.217 = getv ? :View;
-        symbol [ onUpdate %tmp.218 108 13 21 ];
-        %tmp.218 = getv function %tmp.217 :onUpdate;
-        %tmp.219 = lgetv %dc;
-        symbol [ dc %tmp.219 108 22 24 ];
-        invoke %tmp.217 %tmp.218(%tmp.219);
+        symbol [ View %tmp.215 108 8 12 ];
+        %tmp.215 = getv ? :View;
+        symbol [ onUpdate %tmp.216 108 13 21 ];
+        %tmp.216 = getv function %tmp.215 :onUpdate;
+        %tmp.217 = lgetv %dc;
+        symbol [ dc %tmp.217 108 22 24 ];
+        invoke %tmp.215 %tmp.216(%tmp.217);
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_MinimalistFaceView_mc_40_40_109_4_stop:
     }
 }
