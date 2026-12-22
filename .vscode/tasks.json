@@ -9,7 +9,7 @@
         "-f",
         "monkey.jungle",
         "-o",
-        "C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\MinimalistFace_1.prg",
+        "C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\MinimalistFace.prg",
         "-d",
         "fr55",
         "-y",
@@ -27,7 +27,7 @@
       "type": "shell",
       "command": "monkeydo",
       "args": [
-        "C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\MinimalistFace_1.prg",
+        "C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\MinimalistFace.prg",
         "fr55"
       ],
       "dependsOn": "Build: Forerunner 55",
@@ -43,7 +43,7 @@
         "-f",
         "monkey.jungle",
         "-o",
-        "C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\MinimalistFace_1.prg",
+        "C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\MinimalistFace.prg",
         "-d",
         "fr55",
         "-y",
