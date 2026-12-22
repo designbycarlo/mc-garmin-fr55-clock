@@ -300,7 +300,7 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_8
     }
     [ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc"; @line = 91; @symbol_functiondef = [onUpdate,91,13,21]; @symbol_param<0> = [dc,91,22,24]; @symbol_param<0>_type<0> = [Dc,91,28,30]; ]
     function onUpdate(dc as Dc) as Void {
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_162_4_start:
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_158_4_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 92 8 ]
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_92_8_96_8_if_stmt:
         symbol [ isSleeping %tmp.2 92 12 22 ];
@@ -335,7 +335,7 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_9
         %tmp.12 = getv function %tmp.11 :bindLabels;
         invoke %tmp.11 %tmp.12();
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 100 8 ]
-        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_162_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_162_4_stop" ]
+        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_158_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_158_4_stop" ]
         %clockTime.1 = local;
         symbol [ clockTime %clockTime.1 100 12 21 ];
         symbol [ System %tmp.13 100 24 30 ];
@@ -346,7 +346,7 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_9
         lputv %clockTime.1 %tmp.15;
         symbol [ clockTime %clockTime.1 100 12 21 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 101 8 ]
-        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_162_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_162_4_stop" ]
+        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_158_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_158_4_stop" ]
         %now.2 = local;
         symbol [ now %now.2 101 12 15 ];
         symbol [ Time %tmp.16 101 18 22 ];
@@ -357,7 +357,7 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_9
         lputv %now.2 %tmp.18;
         symbol [ now %now.2 101 12 15 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 103 8 ]
-        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_162_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_162_4_stop" ]
+        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_158_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_158_4_stop" ]
         %is24Hour.3 = local;
         symbol [ is24Hour %is24Hour.3 103 12 20 ];
         symbol [ System %tmp.19 103 23 29 ];
@@ -370,7 +370,7 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_9
         lputv %is24Hour.3 %tmp.22;
         symbol [ is24Hour %is24Hour.3 103 12 20 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 104 8 ]
-        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_162_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_162_4_stop" ]
+        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_158_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_158_4_stop" ]
         %hours.4 = local;
         symbol [ hours %hours.4 104 12 17 ];
         %tmp.23 = lgetv %clockTime.1;
@@ -417,7 +417,7 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_1
         goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_105_8_108_8_if_end;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_105_8_108_8_if_end:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 109 8 ]
-        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_162_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_162_4_stop" ]
+        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_158_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_158_4_stop" ]
         %timeStr.5 = local;
         symbol [ timeStr %timeStr.5 109 12 19 ];
         %tmp.36 = lgetv %hours.4;
@@ -438,7 +438,7 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_1
         lputv %timeStr.5 %tmp.45;
         symbol [ timeStr %timeStr.5 109 12 19 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 111 8 ]
-        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_162_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_162_4_stop" ]
+        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_158_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_158_4_stop" ]
         %greg.6 = local;
         symbol [ greg %greg.6 111 12 16 ];
         symbol [ Gregorian %tmp.46 111 19 28 ];
@@ -455,7 +455,7 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_1
         lputv %greg.6 %tmp.51;
         symbol [ greg %greg.6 111 12 16 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 112 8 ]
-        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_162_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_162_4_stop" ]
+        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_158_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_158_4_stop" ]
         %dateStr.7 = local;
         symbol [ dateStr %dateStr.7 112 12 19 ];
         %tmp.52 = self;
@@ -504,13 +504,13 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_1
         lputv %dateStr.7 %tmp.82;
         symbol [ dateStr %dateStr.7 112 12 19 ];
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 114 8 ]
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_8_134_8_if_stmt:
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_8_130_8_if_stmt:
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_12_114_47_begin:
         symbol [ batteryPct %tmp.84 114 12 22 ];
         %tmp.84 = getv ? :batteryPct;
         %tmp.85 = 0;
         %tmp.86 = lt %tmp.84 %tmp.85;
-        bt %tmp.86 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_8_134_8_if_true;
+        bt %tmp.86 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_8_130_8_if_true;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_30_114_47_false:
         %tmp.87 = lgetv %clockTime.1;
         symbol [ clockTime %tmp.87 114 30 39 ];
@@ -522,9 +522,9 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_1
         push %tmp.91;
 C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_30_114_47_end:
         %tmp.92 = phi [%tmp.86 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_12_114_47_begin] [%tmp.91 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_30_114_47_false] [%tmp.92 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_30_114_47_end];
-        bf %tmp.92 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_8_134_8_if_end;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_8_134_8_if_true:
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_62_134_8_start:
+        bf %tmp.92 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_8_130_8_if_end;
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_8_130_8_if_true:
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_62_130_8_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 115 12 ]
         symbol [ System %tmp.93 115 25 31 ];
         %tmp.93 = getm $.Toybox.System;
@@ -546,7 +546,7 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_1
         symbol [ batteryMinute ? 116 12 25 ];
         putv self :batteryMinute %tmp.100;
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 118 12 ]
-        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_62_134_8_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_62_134_8_stop" ]
+        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_62_130_8_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_62_130_8_stop" ]
         %filledBars.8 = local;
         symbol [ filledBars %filledBars.8 118 16 26 ];
         symbol [ Math %tmp.101 118 29 33 ];
@@ -600,274 +600,252 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_1
         symbol [ batteryStr ? 126 12 22 ];
         putv self :batteryStr %tmp.118;
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 127 12 ]
-        for @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_133_12_for_test @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_133_12_for_incr @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_133_12_for_end;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_133_12_for_init:
-        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_133_12_for_begin" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_133_12_for_end" ]
+        for @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_129_12_for_test @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_129_12_for_incr @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_129_12_for_end;
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_129_12_for_init:
+        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_129_12_for_begin" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_129_12_for_end" ]
         %i.9 = local;
         symbol [ i %i.9 127 21 22 ];
         %tmp.119 = 0;
         lputv %i.9 %tmp.119;
         symbol [ i %i.9 127 21 22 ];
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_133_12_for_test:
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_129_12_for_test:
         %tmp.120 = lgetv %i.9;
         symbol [ i %tmp.120 127 28 29 ];
-        %tmp.121 = 10;
+        %tmp.121 = lgetv %filledBars.8;
+        symbol [ filledBars %tmp.121 127 32 42 ];
         %tmp.122 = lt %tmp.120 %tmp.121;
-        bf %tmp.122 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_133_12_for_end;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_133_12_for_begin:
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_41_133_12_start:
+        bf %tmp.122 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_129_12_for_end;
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_129_12_for_begin:
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_49_129_12_start:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 128 16 ]
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_128_16_132_16_if_stmt:
-        %tmp.123 = lgetv %i.9;
-        symbol [ i %tmp.123 128 20 21 ];
-        %tmp.124 = lgetv %filledBars.8;
-        symbol [ filledBars %tmp.124 128 24 34 ];
-        %tmp.125 = lt %tmp.123 %tmp.124;
-        bf %tmp.125 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_128_16_132_16_if_else_false;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_128_16_132_16_if_true:
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_128_36_130_16_start:
-[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 129 20 ]
-        symbol [ batteryStr %tmp.127 129 33 43 ];
-        %tmp.127 = getv ? :batteryStr;
-        %tmp.128 = "|";
-        %tmp.129 = add %tmp.127 %tmp.128;
-        symbol [ batteryStr ? 129 20 30 ];
-        putv self :batteryStr %tmp.129;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_128_36_130_16_stop:
-        goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_128_16_132_16_if_end;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_128_16_132_16_if_else_false:
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_130_23_132_16_start:
-[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 131 20 ]
-        symbol [ batteryStr %tmp.131 131 33 43 ];
-        %tmp.131 = getv ? :batteryStr;
-        %tmp.132 = ".";
-        %tmp.133 = add %tmp.131 %tmp.132;
-        symbol [ batteryStr ? 131 20 30 ];
-        putv self :batteryStr %tmp.133;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_130_23_132_16_stop:
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_128_16_132_16_if_end:
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_41_133_12_stop:
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_133_12_for_incr:
+        symbol [ batteryStr %tmp.124 128 29 39 ];
+        %tmp.124 = getv ? :batteryStr;
+        %tmp.125 = ".";
+        %tmp.126 = add %tmp.124 %tmp.125;
+        symbol [ batteryStr ? 128 16 26 ];
+        putv self :batteryStr %tmp.126;
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_49_129_12_stop:
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_129_12_for_incr:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 127 ]
-        %tmp.136 = lgetv %i.9;
-        symbol [ i %tmp.136 127 36 37 ];
-        %tmp.137 = add %tmp.136 1;
-        lputv %i.9 %tmp.137;
-        symbol [ i %i.9 127 36 37 ];
-        goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_133_12_for_test;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_133_12_for_end:
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_62_134_8_stop:
-        goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_8_134_8_if_end;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_8_134_8_if_end:
-[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 136 8 ]
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_136_8_138_8_if_stmt:
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_136_12_136_97_begin:
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_136_12_136_63_begin:
-        %tmp.138 = lgetv %timeStr.5;
-        symbol [ timeStr %tmp.138 136 12 19 ];
-        symbol [ equals %tmp.139 136 20 26 ];
-        %tmp.139 = getv function %tmp.138 :equals;
-        symbol [ lastTime %tmp.141 136 27 35 ];
-        %tmp.141 = getv ? :lastTime;
-        %tmp.142 = invoke %tmp.138 %tmp.139(%tmp.141);
-        bf %tmp.142 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_136_8_138_8_if_end;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_136_40_136_63_true:
-        %tmp.143 = lgetv %dateStr.7;
-        symbol [ dateStr %tmp.143 136 40 47 ];
-        symbol [ equals %tmp.144 136 48 54 ];
+        %tmp.129 = lgetv %i.9;
+        symbol [ i %tmp.129 127 44 45 ];
+        %tmp.130 = add %tmp.129 1;
+        lputv %i.9 %tmp.130;
+        symbol [ i %i.9 127 44 45 ];
+        goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_129_12_for_test;
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_127_12_129_12_for_end:
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_62_130_8_stop:
+        goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_8_130_8_if_end;
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_114_8_130_8_if_end:
+[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 132 8 ]
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_132_8_134_8_if_stmt:
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_132_12_132_97_begin:
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_132_12_132_63_begin:
+        %tmp.131 = lgetv %timeStr.5;
+        symbol [ timeStr %tmp.131 132 12 19 ];
+        symbol [ equals %tmp.132 132 20 26 ];
+        %tmp.132 = getv function %tmp.131 :equals;
+        symbol [ lastTime %tmp.134 132 27 35 ];
+        %tmp.134 = getv ? :lastTime;
+        %tmp.135 = invoke %tmp.131 %tmp.132(%tmp.134);
+        bf %tmp.135 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_132_8_134_8_if_end;
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_132_40_132_63_true:
+        %tmp.136 = lgetv %dateStr.7;
+        symbol [ dateStr %tmp.136 132 40 47 ];
+        symbol [ equals %tmp.137 132 48 54 ];
+        %tmp.137 = getv function %tmp.136 :equals;
+        symbol [ lastDate %tmp.139 132 55 63 ];
+        %tmp.139 = getv ? :lastDate;
+        %tmp.140 = invoke %tmp.136 %tmp.137(%tmp.139);
+        push %tmp.140;
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_132_40_132_63_end:
+        %tmp.141 = phi [%tmp.135 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_132_12_132_63_begin] [%tmp.140 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_132_40_132_63_true] [%tmp.141 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_132_40_132_63_end];
+        bf %tmp.141 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_132_8_134_8_if_end;
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_132_68_132_97_true:
+        symbol [ batteryStr %tmp.143 132 68 78 ];
+        %tmp.143 = getv ? :batteryStr;
+        symbol [ equals %tmp.144 132 79 85 ];
         %tmp.144 = getv function %tmp.143 :equals;
-        symbol [ lastDate %tmp.146 136 55 63 ];
-        %tmp.146 = getv ? :lastDate;
+        symbol [ lastBattery %tmp.146 132 86 97 ];
+        %tmp.146 = getv ? :lastBattery;
         %tmp.147 = invoke %tmp.143 %tmp.144(%tmp.146);
         push %tmp.147;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_136_40_136_63_end:
-        %tmp.148 = phi [%tmp.142 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_136_12_136_63_begin] [%tmp.147 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_136_40_136_63_true] [%tmp.148 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_136_40_136_63_end];
-        bf %tmp.148 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_136_8_138_8_if_end;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_136_68_136_97_true:
-        symbol [ batteryStr %tmp.150 136 68 78 ];
-        %tmp.150 = getv ? :batteryStr;
-        symbol [ equals %tmp.151 136 79 85 ];
-        %tmp.151 = getv function %tmp.150 :equals;
-        symbol [ lastBattery %tmp.153 136 86 97 ];
-        %tmp.153 = getv ? :lastBattery;
-        %tmp.154 = invoke %tmp.150 %tmp.151(%tmp.153);
-        push %tmp.154;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_136_68_136_97_end:
-        %tmp.155 = phi [%tmp.148 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_136_12_136_97_begin] [%tmp.154 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_136_68_136_97_true] [%tmp.155 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_136_68_136_97_end];
-        bf %tmp.155 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_136_8_138_8_if_end;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_136_8_138_8_if_true:
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_136_100_138_8_start:
-[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 137 12 ]
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_132_68_132_97_end:
+        %tmp.148 = phi [%tmp.141 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_132_12_132_97_begin] [%tmp.147 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_132_68_132_97_true] [%tmp.148 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_132_68_132_97_end];
+        bf %tmp.148 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_132_8_134_8_if_end;
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_132_8_134_8_if_true:
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_132_100_134_8_start:
+[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 133 12 ]
         ret ?;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_136_100_138_8_stop:
-        goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_136_8_138_8_if_end;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_136_8_138_8_if_end:
-[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 140 8 ]
-        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_162_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_162_4_stop" ]
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_132_100_134_8_stop:
+        goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_132_8_134_8_if_end;
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_132_8_134_8_if_end:
+[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 136 8 ]
+        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_158_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_158_4_stop" ]
         %oldTime.10 = local;
-        symbol [ oldTime %oldTime.10 140 12 19 ];
-        symbol [ lastTime %tmp.157 140 22 30 ];
-        %tmp.157 = getv ? :lastTime;
-        lputv %oldTime.10 %tmp.157;
-        symbol [ oldTime %oldTime.10 140 12 19 ];
-[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 141 8 ]
-        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_162_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_162_4_stop" ]
+        symbol [ oldTime %oldTime.10 136 12 19 ];
+        symbol [ lastTime %tmp.150 136 22 30 ];
+        %tmp.150 = getv ? :lastTime;
+        lputv %oldTime.10 %tmp.150;
+        symbol [ oldTime %oldTime.10 136 12 19 ];
+[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 137 8 ]
+        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_158_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_158_4_stop" ]
         %oldDate.11 = local;
-        symbol [ oldDate %oldDate.11 141 12 19 ];
-        symbol [ lastDate %tmp.159 141 22 30 ];
-        %tmp.159 = getv ? :lastDate;
-        lputv %oldDate.11 %tmp.159;
-        symbol [ oldDate %oldDate.11 141 12 19 ];
-[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 142 8 ]
-        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_162_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_162_4_stop" ]
+        symbol [ oldDate %oldDate.11 137 12 19 ];
+        symbol [ lastDate %tmp.152 137 22 30 ];
+        %tmp.152 = getv ? :lastDate;
+        lputv %oldDate.11 %tmp.152;
+        symbol [ oldDate %oldDate.11 137 12 19 ];
+[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 138 8 ]
+        [ "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_158_4_start" "C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_158_4_stop" ]
         %oldBattery.12 = local;
-        symbol [ oldBattery %oldBattery.12 142 12 22 ];
-        symbol [ lastBattery %tmp.161 142 25 36 ];
-        %tmp.161 = getv ? :lastBattery;
-        lputv %oldBattery.12 %tmp.161;
-        symbol [ oldBattery %oldBattery.12 142 12 22 ];
+        symbol [ oldBattery %oldBattery.12 138 12 22 ];
+        symbol [ lastBattery %tmp.154 138 25 36 ];
+        %tmp.154 = getv ? :lastBattery;
+        lputv %oldBattery.12 %tmp.154;
+        symbol [ oldBattery %oldBattery.12 138 12 22 ];
+[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 140 8 ]
+        %tmp.155 = lgetv %timeStr.5;
+        symbol [ timeStr %tmp.155 140 19 26 ];
+        symbol [ lastTime ? 140 8 16 ];
+        putv self :lastTime %tmp.155;
+[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 141 8 ]
+        %tmp.156 = lgetv %dateStr.7;
+        symbol [ dateStr %tmp.156 141 19 26 ];
+        symbol [ lastDate ? 141 8 16 ];
+        putv self :lastDate %tmp.156;
+[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 142 8 ]
+        symbol [ batteryStr %tmp.158 142 22 32 ];
+        %tmp.158 = getv ? :batteryStr;
+        symbol [ lastBattery ? 142 8 19 ];
+        putv self :lastBattery %tmp.158;
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 144 8 ]
-        %tmp.162 = lgetv %timeStr.5;
-        symbol [ timeStr %tmp.162 144 19 26 ];
-        symbol [ lastTime ? 144 8 16 ];
-        putv self :lastTime %tmp.162;
+        %tmp.159 = lgetv %dc;
+        symbol [ dc %tmp.159 144 8 10 ];
+        symbol [ setColor %tmp.160 144 11 19 ];
+        %tmp.160 = getv function %tmp.159 :setColor;
+        symbol [ COLOR_BG %tmp.162 144 20 28 ];
+        %tmp.162 = getv ? :COLOR_BG;
+        symbol [ COLOR_BG %tmp.164 144 30 38 ];
+        %tmp.164 = getv ? :COLOR_BG;
+        invoke %tmp.159 %tmp.160(%tmp.162, %tmp.164);
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 145 8 ]
-        %tmp.163 = lgetv %dateStr.7;
-        symbol [ dateStr %tmp.163 145 19 26 ];
-        symbol [ lastDate ? 145 8 16 ];
-        putv self :lastDate %tmp.163;
-[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 146 8 ]
-        symbol [ batteryStr %tmp.165 146 22 32 ];
-        %tmp.165 = getv ? :batteryStr;
-        symbol [ lastBattery ? 146 8 19 ];
-        putv self :lastBattery %tmp.165;
-[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 148 8 ]
-        %tmp.166 = lgetv %dc;
-        symbol [ dc %tmp.166 148 8 10 ];
-        symbol [ setColor %tmp.167 148 11 19 ];
-        %tmp.167 = getv function %tmp.166 :setColor;
-        symbol [ COLOR_BG %tmp.169 148 20 28 ];
-        %tmp.169 = getv ? :COLOR_BG;
-        symbol [ COLOR_BG %tmp.171 148 30 38 ];
-        %tmp.171 = getv ? :COLOR_BG;
-        invoke %tmp.166 %tmp.167(%tmp.169, %tmp.171);
-[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 149 8 ]
-        %tmp.172 = lgetv %dc;
-        symbol [ dc %tmp.172 149 8 10 ];
-        symbol [ clear %tmp.173 149 11 16 ];
-        %tmp.173 = getv function %tmp.172 :clear;
-        invoke %tmp.172 %tmp.173();
-[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 151 8 ]
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_151_8_153_8_if_stmt:
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_151_12_151_56_begin:
-        symbol [ timeLabel %tmp.175 151 12 21 ];
-        %tmp.175 = getv ? :timeLabel;
-        %tmp.176 = null;
-        %tmp.177 = ne %tmp.175 %tmp.176;
-        bf %tmp.177 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_151_8_153_8_if_end;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_151_33_151_56_true:
-        %tmp.178 = lgetv %timeStr.5;
-        symbol [ timeStr %tmp.178 151 34 41 ];
-        symbol [ equals %tmp.179 151 42 48 ];
-        %tmp.179 = getv function %tmp.178 :equals;
-        %tmp.180 = lgetv %oldTime.10;
-        symbol [ oldTime %tmp.180 151 49 56 ];
-        %tmp.181 = invoke %tmp.178 %tmp.179(%tmp.180);
-        %tmp.182 = not %tmp.181;
-        push %tmp.182;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_151_33_151_56_end:
-        %tmp.183 = phi [%tmp.177 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_151_12_151_56_begin] [%tmp.182 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_151_33_151_56_true] [%tmp.183 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_151_33_151_56_end];
-        bf %tmp.183 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_151_8_153_8_if_end;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_151_8_153_8_if_true:
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_151_59_153_8_start:
-[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 152 12 ]
-        symbol [ timeLabel %tmp.185 152 12 21 ];
-        %tmp.185 = getv ? :timeLabel;
-        symbol [ setText %tmp.186 152 22 29 ];
-        %tmp.186 = getv function %tmp.185 :setText;
-        %tmp.187 = lgetv %timeStr.5;
-        symbol [ timeStr %tmp.187 152 30 37 ];
-        invoke %tmp.185 %tmp.186(%tmp.187);
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_151_59_153_8_stop:
-        goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_151_8_153_8_if_end;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_151_8_153_8_if_end:
-[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 154 8 ]
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_154_8_156_8_if_stmt:
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_154_12_154_56_begin:
-        symbol [ dateLabel %tmp.189 154 12 21 ];
-        %tmp.189 = getv ? :dateLabel;
-        %tmp.190 = null;
-        %tmp.191 = ne %tmp.189 %tmp.190;
-        bf %tmp.191 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_154_8_156_8_if_end;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_154_33_154_56_true:
-        %tmp.192 = lgetv %dateStr.7;
-        symbol [ dateStr %tmp.192 154 34 41 ];
-        symbol [ equals %tmp.193 154 42 48 ];
-        %tmp.193 = getv function %tmp.192 :equals;
-        %tmp.194 = lgetv %oldDate.11;
-        symbol [ oldDate %tmp.194 154 49 56 ];
-        %tmp.195 = invoke %tmp.192 %tmp.193(%tmp.194);
-        %tmp.196 = not %tmp.195;
-        push %tmp.196;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_154_33_154_56_end:
-        %tmp.197 = phi [%tmp.191 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_154_12_154_56_begin] [%tmp.196 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_154_33_154_56_true] [%tmp.197 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_154_33_154_56_end];
-        bf %tmp.197 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_154_8_156_8_if_end;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_154_8_156_8_if_true:
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_154_59_156_8_start:
-[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 155 12 ]
-        symbol [ dateLabel %tmp.199 155 12 21 ];
-        %tmp.199 = getv ? :dateLabel;
-        symbol [ setText %tmp.200 155 22 29 ];
-        %tmp.200 = getv function %tmp.199 :setText;
-        %tmp.201 = lgetv %dateStr.7;
-        symbol [ dateStr %tmp.201 155 30 37 ];
-        invoke %tmp.199 %tmp.200(%tmp.201);
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_154_59_156_8_stop:
-        goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_154_8_156_8_if_end;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_154_8_156_8_if_end:
+        %tmp.165 = lgetv %dc;
+        symbol [ dc %tmp.165 145 8 10 ];
+        symbol [ clear %tmp.166 145 11 16 ];
+        %tmp.166 = getv function %tmp.165 :clear;
+        invoke %tmp.165 %tmp.166();
+[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 147 8 ]
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_147_8_149_8_if_stmt:
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_147_12_147_56_begin:
+        symbol [ timeLabel %tmp.168 147 12 21 ];
+        %tmp.168 = getv ? :timeLabel;
+        %tmp.169 = null;
+        %tmp.170 = ne %tmp.168 %tmp.169;
+        bf %tmp.170 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_147_8_149_8_if_end;
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_147_33_147_56_true:
+        %tmp.171 = lgetv %timeStr.5;
+        symbol [ timeStr %tmp.171 147 34 41 ];
+        symbol [ equals %tmp.172 147 42 48 ];
+        %tmp.172 = getv function %tmp.171 :equals;
+        %tmp.173 = lgetv %oldTime.10;
+        symbol [ oldTime %tmp.173 147 49 56 ];
+        %tmp.174 = invoke %tmp.171 %tmp.172(%tmp.173);
+        %tmp.175 = not %tmp.174;
+        push %tmp.175;
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_147_33_147_56_end:
+        %tmp.176 = phi [%tmp.170 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_147_12_147_56_begin] [%tmp.175 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_147_33_147_56_true] [%tmp.176 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_147_33_147_56_end];
+        bf %tmp.176 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_147_8_149_8_if_end;
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_147_8_149_8_if_true:
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_147_59_149_8_start:
+[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 148 12 ]
+        symbol [ timeLabel %tmp.178 148 12 21 ];
+        %tmp.178 = getv ? :timeLabel;
+        symbol [ setText %tmp.179 148 22 29 ];
+        %tmp.179 = getv function %tmp.178 :setText;
+        %tmp.180 = lgetv %timeStr.5;
+        symbol [ timeStr %tmp.180 148 30 37 ];
+        invoke %tmp.178 %tmp.179(%tmp.180);
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_147_59_149_8_stop:
+        goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_147_8_149_8_if_end;
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_147_8_149_8_if_end:
+[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 150 8 ]
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_150_8_152_8_if_stmt:
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_150_12_150_56_begin:
+        symbol [ dateLabel %tmp.182 150 12 21 ];
+        %tmp.182 = getv ? :dateLabel;
+        %tmp.183 = null;
+        %tmp.184 = ne %tmp.182 %tmp.183;
+        bf %tmp.184 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_150_8_152_8_if_end;
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_150_33_150_56_true:
+        %tmp.185 = lgetv %dateStr.7;
+        symbol [ dateStr %tmp.185 150 34 41 ];
+        symbol [ equals %tmp.186 150 42 48 ];
+        %tmp.186 = getv function %tmp.185 :equals;
+        %tmp.187 = lgetv %oldDate.11;
+        symbol [ oldDate %tmp.187 150 49 56 ];
+        %tmp.188 = invoke %tmp.185 %tmp.186(%tmp.187);
+        %tmp.189 = not %tmp.188;
+        push %tmp.189;
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_150_33_150_56_end:
+        %tmp.190 = phi [%tmp.184 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_150_12_150_56_begin] [%tmp.189 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_150_33_150_56_true] [%tmp.190 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_150_33_150_56_end];
+        bf %tmp.190 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_150_8_152_8_if_end;
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_150_8_152_8_if_true:
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_150_59_152_8_start:
+[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 151 12 ]
+        symbol [ dateLabel %tmp.192 151 12 21 ];
+        %tmp.192 = getv ? :dateLabel;
+        symbol [ setText %tmp.193 151 22 29 ];
+        %tmp.193 = getv function %tmp.192 :setText;
+        %tmp.194 = lgetv %dateStr.7;
+        symbol [ dateStr %tmp.194 151 30 37 ];
+        invoke %tmp.192 %tmp.193(%tmp.194);
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_150_59_152_8_stop:
+        goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_150_8_152_8_if_end;
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_150_8_152_8_if_end:
+[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 153 8 ]
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_153_8_155_8_if_stmt:
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_153_12_153_65_begin:
+        symbol [ batteryLabel %tmp.196 153 12 24 ];
+        %tmp.196 = getv ? :batteryLabel;
+        %tmp.197 = null;
+        %tmp.198 = ne %tmp.196 %tmp.197;
+        bf %tmp.198 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_153_8_155_8_if_end;
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_153_36_153_65_true:
+        symbol [ batteryStr %tmp.200 153 37 47 ];
+        %tmp.200 = getv ? :batteryStr;
+        symbol [ equals %tmp.201 153 48 54 ];
+        %tmp.201 = getv function %tmp.200 :equals;
+        %tmp.202 = lgetv %oldBattery.12;
+        symbol [ oldBattery %tmp.202 153 55 65 ];
+        %tmp.203 = invoke %tmp.200 %tmp.201(%tmp.202);
+        %tmp.204 = not %tmp.203;
+        push %tmp.204;
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_153_36_153_65_end:
+        %tmp.205 = phi [%tmp.198 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_153_12_153_65_begin] [%tmp.204 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_153_36_153_65_true] [%tmp.205 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_153_36_153_65_end];
+        bf %tmp.205 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_153_8_155_8_if_end;
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_153_8_155_8_if_true:
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_153_68_155_8_start:
+[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 154 12 ]
+        symbol [ batteryLabel %tmp.207 154 12 24 ];
+        %tmp.207 = getv ? :batteryLabel;
+        symbol [ setText %tmp.208 154 25 32 ];
+        %tmp.208 = getv function %tmp.207 :setText;
+        symbol [ batteryStr %tmp.210 154 33 43 ];
+        %tmp.210 = getv ? :batteryStr;
+        invoke %tmp.207 %tmp.208(%tmp.210);
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_153_68_155_8_stop:
+        goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_153_8_155_8_if_end;
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_153_8_155_8_if_end:
 [ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 157 8 ]
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_157_8_159_8_if_stmt:
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_157_12_157_65_begin:
-        symbol [ batteryLabel %tmp.203 157 12 24 ];
-        %tmp.203 = getv ? :batteryLabel;
-        %tmp.204 = null;
-        %tmp.205 = ne %tmp.203 %tmp.204;
-        bf %tmp.205 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_157_8_159_8_if_end;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_157_36_157_65_true:
-        symbol [ batteryStr %tmp.207 157 37 47 ];
-        %tmp.207 = getv ? :batteryStr;
-        symbol [ equals %tmp.208 157 48 54 ];
-        %tmp.208 = getv function %tmp.207 :equals;
-        %tmp.209 = lgetv %oldBattery.12;
-        symbol [ oldBattery %tmp.209 157 55 65 ];
-        %tmp.210 = invoke %tmp.207 %tmp.208(%tmp.209);
-        %tmp.211 = not %tmp.210;
-        push %tmp.211;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_157_36_157_65_end:
-        %tmp.212 = phi [%tmp.205 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_157_12_157_65_begin] [%tmp.211 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_157_36_157_65_true] [%tmp.212 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_157_36_157_65_end];
-        bf %tmp.212 @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_157_8_159_8_if_end;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_157_8_159_8_if_true:
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_157_68_159_8_start:
-[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 158 12 ]
-        symbol [ batteryLabel %tmp.214 158 12 24 ];
-        %tmp.214 = getv ? :batteryLabel;
-        symbol [ setText %tmp.215 158 25 32 ];
-        %tmp.215 = getv function %tmp.214 :setText;
-        symbol [ batteryStr %tmp.217 158 33 43 ];
-        %tmp.217 = getv ? :batteryStr;
-        invoke %tmp.214 %tmp.215(%tmp.217);
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_157_68_159_8_stop:
-        goto @C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_157_8_159_8_if_end;
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_157_8_159_8_if_end:
-[ "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc" 161 8 ]
-        symbol [ View %tmp.219 161 8 12 ];
-        %tmp.219 = getv ? :View;
-        symbol [ onUpdate %tmp.220 161 13 21 ];
-        %tmp.220 = getv function %tmp.219 :onUpdate;
-        %tmp.221 = lgetv %dc;
-        symbol [ dc %tmp.221 161 22 24 ];
-        invoke %tmp.219 %tmp.220(%tmp.221);
-C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_162_4_stop:
+        symbol [ View %tmp.212 157 8 12 ];
+        %tmp.212 = getv ? :View;
+        symbol [ onUpdate %tmp.213 157 13 21 ];
+        %tmp.213 = getv function %tmp.212 :onUpdate;
+        %tmp.214 = lgetv %dc;
+        symbol [ dc %tmp.214 157 22 24 ];
+        invoke %tmp.212 %tmp.213(%tmp.214);
+C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_source_BaseFaceView_mc_91_40_158_4_stop:
     }
 }
 [ @file = "C:\Users\Administrator\Local Sites\mc-garmin-fr55-clock\source\BaseFaceView.mc"; @line = 1; ]

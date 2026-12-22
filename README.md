@@ -1,13 +1,11 @@
 # MinimalistFace — Garmin Connect IQ Watch Face
 
-<img src="scrnsht/Screenshot%202026-12-13%20121037.png" width="311" alt="BrutalistFace Preview">
-
 A clean, dark high-contrast minimalist watch face tailored for Garmin memory-in-pixel (MIP) displays.
 
 ## What it shows
 - **Ultra-Large Time (HH:MM):** Rendered using a prominent 75pt Archivo custom typography layer.
 - **Date String:** Highly scannable layout featuring localized Day of Week, Day, and Month.
-- **Battery Status:** 10 vertical bars (one per 10%), filled to match the current battery level.
+- **Battery Status:** Numerical battery life indicator paired with a clean, low-profile linear progress bar.
 - **Ambient Sleep Mode:** A complete screen black-out optimization when entering low-power mode (wrist down), maximizing battery endurance.
 
 ## Setup
