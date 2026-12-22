@@ -59,7 +59,7 @@ class MinimalistFaceView extends WatchUi.WatchFace {
             hours = hours % 12;
             hours = (hours == 0) ? 12 : hours;
         }
-        var timeStr = hours.format("%02d") + ":" + clockTime.min.format("%02d");
+        var timeStr = hours.format("%02d") + "." + clockTime.min.format("%02d");
 
         // Calculate Date - DOW.MM.DD.YY (e.g., TH.12.22.26)
         var greg = Gregorian.info(now, Time.FORMAT_SHORT);

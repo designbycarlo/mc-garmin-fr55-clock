@@ -405,8 +405,8 @@ C__Users_Administrator_Local_Sites_mc_garmin_fr55_clock_bin_gen_006_B3869_00_sou
             symbol [ font %tmp.48 41 300 304 const ];
             symbol [ Graphics %tmp.49 41 306 314 ];
             %tmp.49 = getm $.Toybox.Graphics;
-            symbol [ FONT_NUMBER_THAI_HOT %tmp.50 41 315 335 ];
-            %tmp.50 = getv %tmp.49 :FONT_NUMBER_THAI_HOT;
+            symbol [ FONT_NUMBER_HOT %tmp.50 41 315 330 ];
+            %tmp.50 = getv %tmp.49 :FONT_NUMBER_HOT;
             %tmp.51 = dup %tmp.46;
             %tmp.52 = aputv %tmp.51 %tmp.48 %tmp.50;
             %tmp.7 = newc %tmp.10 (%tmp.52);
