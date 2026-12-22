@@ -2,6 +2,7 @@ import Toybox.Graphics;
 import Toybox.Activity;
 import Toybox.ActivityMonitor;
 import Toybox.Lang;
+import Toybox.Math;
 import Toybox.System;
 import Toybox.WatchUi;
 import Toybox.Time;
@@ -60,15 +61,28 @@ class MinimalistFaceView extends WatchUi.WatchFace {
         }
         var timeStr = hours.format("%02d") + ":" + clockTime.min.format("%02d");
 
-        // Calculate Date
-        var greg = Gregorian.info(now, Time.FORMAT_MEDIUM);
-        var dayOfWeekStr = (greg.day_of_week instanceof Lang.String) ? greg.day_of_week.toUpper() : greg.day_of_week;
-        var monthStr = (greg.month instanceof Lang.String) ? greg.month.toUpper() : greg.month;
-        var dateStr = Lang.format("$1$ $2$ $3$", [dayOfWeekStr, greg.day.format("%02d"), monthStr]);
+        // Calculate Date - DOW.MM.DD.YY (e.g., TH.12.22.26)
+        var greg = Gregorian.info(now, Time.FORMAT_SHORT);
+        var dowCode = "";
+        if (greg.day_of_week == 1) { dowCode = "SU"; }
+        else if (greg.day_of_week == 2) { dowCode = "M"; }
+        else if (greg.day_of_week == 3) { dowCode = "T"; }
+        else if (greg.day_of_week == 4) { dowCode = "W"; }
+        else if (greg.day_of_week == 5) { dowCode = "TH"; }
+        else if (greg.day_of_week == 6) { dowCode = "F"; }
+        else { dowCode = "SA"; }
+        var dateStr = dowCode + "." + greg.month.format("%02d") + "." + greg.day.format("%02d") + "." + (greg.year % 100).format("%02d");
 
-        // Calculate Battery
+        // Calculate Battery - 10% per period "."
         var sysStats = System.getSystemStats();
-        var batStr   = sysStats.battery.toNumber().format("%d") + "%";
+        var batteryPct = sysStats.battery.toNumber();
+        var filledBars = Math.ceil(batteryPct / 10.0).toNumber();
+        if (filledBars < 0) { filledBars = 0; }
+        if (filledBars > 10) { filledBars = 10; }
+        var batStr = "";
+        for (var i = 0; i < filledBars; i++) {
+            batStr = batStr + ".";
+        }
 
         // Calculate Heart Rate
         var info = Activity.getActivityInfo();
