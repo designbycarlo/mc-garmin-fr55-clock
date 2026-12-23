@@ -111,7 +111,11 @@ class BaseFaceView extends WatchUi.WatchFace {
             hours = hours % 12;
             hours = (hours == 0) ? 12 : hours;
         }
-        var timeStr = hours.format("%02d") + clockTime.min.format("%02d");
+        // Add space between each number digit for proportional spacing
+// e.g., "1 2 3 4" instead of "1234"
+var timeStr = hours.format("%02d").replace(/(.)/g, "$1 ") + clockTime.min.format("%02d").replace(/(.)/g, "$1 ");
+// Trim trailing space
+timeStr = timeStr.trim();
 
         var greg = Gregorian.info(now, Time.FORMAT_SHORT);
         var dateStr = getDayCode(greg.day_of_week) + "." + greg.month.format("%02d") + "." + greg.day.format("%02d") + "." + (greg.year % 100).format("%02d");

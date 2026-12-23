@@ -76,7 +76,11 @@ class MinimalistFaceView extends WatchUi.WatchFace {
             hours = hours % 12;
             hours = (hours == 0) ? 12 : hours;
         }
-        var timeStr = hours.format("%02d") + clockTime.min.format("%02d");
+        // Add space between each number digit for proportional spacing
+// e.g., "1 2 3 4" instead of "1234"
+var timeStr = hours.format("%02d").replace(/(.)/g, "$1 ") + clockTime.min.format("%02d").replace(/(.)/g, "$1 ");
+// Trim trailing space
+timeStr = timeStr.trim();
 
         // Calculate Date - DOW.MM.DD.YY (e.g., TH.12.22.26)
         var greg = Gregorian.info(now, Time.FORMAT_SHORT);
