@@ -16,8 +16,13 @@ A clean, dark high-contrast minimalist watch face tailored for Garmin memory-in-
 
 ### Fonts & Resources
 This project relies on a custom typography bundle. Ensure you have the asset file configured in your project resource path:
-* File destination: `resources/fonts/Archivo_75pt.fnt` (and its companion `.png` texture glyph sheet)
-* Reference ID: mapped inside `resources.xml` under `<font id="BigFont" ... />`
+
+- `resources/fonts/Archivo_75pt.fnt` (and its companion `.png` texture glyph sheet) - Original font
+- `resources/fonts/MINIMALHARD.fnt` (and its companion `.png` texture glyph sheet) - New minimalist font
+- Reference IDs mapped inside `resources.xml` under respective `<font id="...">` entries
+
+**Layout updates:**
+- `resources/layouts/layout.xml` can use either font for HoursAndMinutes, Date, and Battery labels
 
 ### Build & Run
 ```bash
