@@ -161,56 +161,34 @@
         <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BaseFaceView.mc" id="26" lineNum="153" parent="globals/BaseFaceView" pc="268438000" symbol="onUpdate"/>
         <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BaseFaceView.mc" id="26" lineNum="154" parent="globals/BaseFaceView" pc="268438036" symbol="onUpdate"/>
         <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\source\\BaseFaceView.mc" id="26" lineNum="157" parent="globals/BaseFaceView" pc="268438065" symbol="onUpdate"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="27" lineNum="36" parent="globals/Rez/Layouts" pc="268438090" symbol="WatchFace"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="27" lineNum="37" parent="globals/Rez/Layouts" pc="268438102" symbol="WatchFace"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="27" lineNum="39" parent="globals/Rez/Layouts" pc="268438115" symbol="WatchFace"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="27" lineNum="41" parent="globals/Rez/Layouts" pc="268438128" symbol="WatchFace"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="27" lineNum="43" parent="globals/Rez/Layouts" pc="268438246" symbol="WatchFace"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="27" lineNum="45" parent="globals/Rez/Layouts" pc="268438364" symbol="WatchFace"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="27" lineNum="47" parent="globals/Rez/Layouts" pc="268438482" symbol="WatchFace"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="27" lineNum="49" parent="globals/Rez/Layouts" pc="268438597" symbol="WatchFace"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="28" lineNum="19" parent="globals/Rez/Layouts" pc="268438644" symbol="WatchFaceBrutalist"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="28" lineNum="20" parent="globals/Rez/Layouts" pc="268438656" symbol="WatchFaceBrutalist"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="28" lineNum="21" parent="globals/Rez/Layouts" pc="268438697" symbol="WatchFaceBrutalist"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="28" lineNum="22" parent="globals/Rez/Layouts" pc="268438738" symbol="WatchFaceBrutalist"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="28" lineNum="23" parent="globals/Rez/Layouts" pc="268438779" symbol="WatchFaceBrutalist"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="28" lineNum="25" parent="globals/Rez/Layouts" pc="268438792" symbol="WatchFaceBrutalist"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="28" lineNum="27" parent="globals/Rez/Layouts" pc="268438805" symbol="WatchFaceBrutalist"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="28" lineNum="29" parent="globals/Rez/Layouts" pc="268438920" symbol="WatchFaceBrutalist"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="28" lineNum="31" parent="globals/Rez/Layouts" pc="268439035" symbol="WatchFaceBrutalist"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="28" lineNum="33" parent="globals/Rez/Layouts" pc="268439150" symbol="WatchFaceBrutalist"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="29" lineNum="52" parent="globals/Rez/Layouts" pc="268439187" symbol="WatchFaceMinimFace"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="29" lineNum="53" parent="globals/Rez/Layouts" pc="268439199" symbol="WatchFaceMinimFace"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="29" lineNum="54" parent="globals/Rez/Layouts" pc="268439240" symbol="WatchFaceMinimFace"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="29" lineNum="55" parent="globals/Rez/Layouts" pc="268439281" symbol="WatchFaceMinimFace"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="29" lineNum="57" parent="globals/Rez/Layouts" pc="268439294" symbol="WatchFaceMinimFace"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="29" lineNum="59" parent="globals/Rez/Layouts" pc="268439307" symbol="WatchFaceMinimFace"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="29" lineNum="61" parent="globals/Rez/Layouts" pc="268439422" symbol="WatchFaceMinimFace"/>
-        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="29" lineNum="63" parent="globals/Rez/Layouts" pc="268439537" symbol="WatchFaceMinimFace"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="27" lineNum="13" parent="globals/Rez/Layouts" pc="268438090" symbol="WatchFace"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="27" lineNum="14" parent="globals/Rez/Layouts" pc="268438102" symbol="WatchFace"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="27" lineNum="16" parent="globals/Rez/Layouts" pc="268438115" symbol="WatchFace"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="27" lineNum="18" parent="globals/Rez/Layouts" pc="268438128" symbol="WatchFace"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="27" lineNum="20" parent="globals/Rez/Layouts" pc="268438246" symbol="WatchFace"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="27" lineNum="22" parent="globals/Rez/Layouts" pc="268438364" symbol="WatchFace"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="27" lineNum="24" parent="globals/Rez/Layouts" pc="268438482" symbol="WatchFace"/>
+        <entry filename="C:\\Users\\Administrator\\Local Sites\\mc-garmin-fr55-clock\\bin\\gen\\006-B3869-00\\source\\Rez.mcgen" id="27" lineNum="26" parent="globals/Rez/Layouts" pc="268438597" symbol="WatchFace"/>
     </pcToLineNum>
     <symbolTable>
-        <entry field="true" id="12" symbol="batteryLabel"/>
+        <entry field="true" id="11" symbol="batteryLabel"/>
         <entry id="8388639" module="true" symbol="Graphics"/>
-        <entry field="true" id="29" symbol="matrixDate"/>
         <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
-        <entry field="true" id="20" symbol="isSleeping"/>
-        <entry id="26" method="true" symbol="WatchFaceBrutalist"/>
-        <entry field="true" id="23" symbol="lastTime"/>
-        <entry field="true" id="15" symbol="batteryStr"/>
+        <entry field="true" id="19" symbol="isSleeping"/>
+        <entry field="true" id="22" symbol="lastTime"/>
+        <entry field="true" id="14" symbol="batteryStr"/>
         <entry id="8388924" module="true" symbol="Gregorian"/>
         <entry field="true" id="8388611" module="true" symbol="Toybox"/>
-        <entry field="true" id="30" symbol="matrixTime"/>
-        <entry id="16" method="true" symbol="bindLabels"/>
-        <entry field="true" id="21" symbol="lastBattery"/>
-        <entry field="true" id="31" symbol="AppName"/>
+        <entry id="15" method="true" symbol="bindLabels"/>
+        <entry field="true" id="20" symbol="lastBattery"/>
+        <entry field="true" id="25" symbol="AppName"/>
         <entry id="8388633" module="true" symbol="ActivityMonitor"/>
-        <entry id="6" module="true" symbol="globals/Rez/Strings"/>
-        <entry id="8388772" module="true" object="true" symbol="Fonts"/>
+        <entry id="5" module="true" symbol="globals/Rez/Strings"/>
         <entry id="8388631" module="true" symbol="Activity"/>
         <entry id="8388648" module="true" symbol="WatchUi"/>
         <entry id="2" module="true" symbol="globals/Rez"/>
-        <entry field="true" id="24" symbol="timeLabel"/>
-        <entry field="true" id="17" symbol="dateLabel"/>
+        <entry field="true" id="23" symbol="timeLabel"/>
+        <entry field="true" id="16" symbol="dateLabel"/>
         <entry id="8389124" method="true" symbol="onUpdate"/>
         <entry id="8389375" method="true" object="true" symbol="WatchFace"/>
         <entry field="true" id="8389065" symbol="locY"/>
@@ -218,26 +196,25 @@
         <entry id="8388771" module="true" object="true" symbol="Drawables"/>
         <entry id="8389348" symbol="font"/>
         <entry id="8389275" method="true" symbol="getApp"/>
-        <entry id="5" module="true" symbol="globals/Rez/Layouts"/>
+        <entry id="4" module="true" symbol="globals/Rez/Layouts"/>
         <entry id="8389122" method="true" symbol="onLayout"/>
-        <entry field="true" id="11" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;isSleeping&gt;"/>
+        <entry field="true" id="10" symbol="&lt;globals/MinimalistFaceView/&lt;&gt;isSleeping&gt;"/>
         <entry id="8389376" method="true" symbol="onEnterSleep"/>
         <entry field="true" id="8389063" symbol="identifier"/>
         <entry id="8389349" symbol="justification"/>
         <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
-        <entry id="27" method="true" symbol="WatchFaceMinimFace"/>
-        <entry id="19" method="true" symbol="invalidateCache"/>
+        <entry id="18" method="true" symbol="invalidateCache"/>
         <entry id="8389377" method="true" symbol="onExitSleep"/>
         <entry id="8388644" module="true" symbol="System"/>
-        <entry field="true" id="13" symbol="batteryMinute"/>
+        <entry field="true" id="12" symbol="batteryMinute"/>
         <entry id="8388645" module="true" symbol="Time"/>
         <entry id="8388769" module="true" object="true" symbol="Rez"/>
         <entry id="8388640" module="true" symbol="Lang"/>
-        <entry field="true" id="25" symbol="LauncherIcon"/>
+        <entry field="true" id="24" symbol="LauncherIcon"/>
         <entry id="8388610" symbol="statics"/>
         <entry id="8389123" method="true" symbol="onShow"/>
-        <entry id="9" object="true" symbol="MinimalistFaceView"/>
-        <entry field="true" id="14" symbol="batteryPct"/>
+        <entry id="8" object="true" symbol="MinimalistFaceView"/>
+        <entry field="true" id="13" symbol="batteryPct"/>
         <entry id="8389350" module="true" symbol="globals"/>
         <entry id="8388770" module="true" object="true" symbol="Strings"/>
         <entry id="8388702" method="true" symbol="initialize"/>
@@ -246,15 +223,13 @@
         <entry id="8389280" method="true" symbol="getInitialView"/>
         <entry id="8389281" method="true" symbol="onStop"/>
         <entry field="true" id="8389347" symbol="color"/>
-        <entry id="8" object="true" symbol="MinimalistFaceApp"/>
-        <entry id="10" module="true" symbol="Layouts"/>
-        <entry id="4" module="true" symbol="globals/Rez/Fonts"/>
-        <entry id="7" object="true" symbol="BaseFaceView"/>
+        <entry id="7" object="true" symbol="MinimalistFaceApp"/>
+        <entry id="9" module="true" symbol="Layouts"/>
+        <entry id="6" object="true" symbol="BaseFaceView"/>
         <entry id="8389125" method="true" symbol="onHide"/>
-        <entry field="true" id="28" symbol="matrixBattery"/>
-        <entry field="true" id="22" symbol="lastDate"/>
+        <entry field="true" id="21" symbol="lastDate"/>
         <entry id="8388635" module="true" symbol="Application"/>
-        <entry id="18" method="true" symbol="&lt;globals/BaseFaceView/&lt;&gt;getDayCode&gt;"/>
+        <entry id="17" method="true" symbol="&lt;globals/BaseFaceView/&lt;&gt;getDayCode&gt;"/>
     </symbolTable>
     <localVars>
         <entry arg="true" endPc="268435639" name="dc" stackId="1" startPc="268435596"/>
@@ -299,41 +274,21 @@
         <entry endPc="268438643" name="rez_cmp_local_text_Date" stackId="5" startPc="268438102"/>
         <entry endPc="268438643" name="rez_cmp_local_text_Battery" stackId="6" startPc="268438102"/>
         <entry endPc="268438643" name="rez_cmp_local_text_HeartRate" stackId="7" startPc="268438102"/>
-        <entry arg="true" endPc="268439186" name="dc" stackId="1" startPc="268438644"/>
-        <entry endPc="268439186" name="local_Rez_Fonts_matrixTime" stackId="2" startPc="268438656"/>
-        <entry endPc="268439186" name="local_Rez_Fonts_matrixDate" stackId="3" startPc="268438656"/>
-        <entry endPc="268439186" name="local_Rez_Fonts_matrixBattery" stackId="4" startPc="268438656"/>
-        <entry endPc="268439186" name="rez_cmp_local_var_dc_getHeight" stackId="5" startPc="268438656"/>
-        <entry endPc="268439186" name="rez_cmp_local_var_dc_getWidth" stackId="6" startPc="268438656"/>
-        <entry endPc="268439186" name="rez_cmp_local_text_HoursAndMinutes" stackId="7" startPc="268438656"/>
-        <entry endPc="268439186" name="rez_cmp_local_text_Date" stackId="8" startPc="268438656"/>
-        <entry endPc="268439186" name="rez_cmp_local_text_Battery" stackId="9" startPc="268438656"/>
-        <entry arg="true" endPc="268439563" name="dc" stackId="1" startPc="268439187"/>
-        <entry endPc="268439563" name="local_Rez_Fonts_matrixTime" stackId="2" startPc="268439199"/>
-        <entry endPc="268439563" name="local_Rez_Fonts_matrixBattery" stackId="3" startPc="268439199"/>
-        <entry endPc="268439563" name="rez_cmp_local_var_dc_getHeight" stackId="4" startPc="268439199"/>
-        <entry endPc="268439563" name="rez_cmp_local_var_dc_getWidth" stackId="5" startPc="268439199"/>
-        <entry endPc="268439563" name="rez_cmp_local_text_HoursAndMinutes" stackId="6" startPc="268439199"/>
-        <entry endPc="268439563" name="rez_cmp_local_text_Battery" stackId="7" startPc="268439199"/>
     </localVars>
     <deviceInfo deviceVersion="3d0fb192a2cf01699aefd0f384af3f527e5885bd" partNumber="006-B3869-00"/>
     <annotations>
         <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
-        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="matrixBattery"/>
-        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="matrixTime"/>
-        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="matrixDate"/>
         <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
     </annotations>
     <dataEntryOffsetMappings>
-        <dataEntry label="globals" offset="71" parentId="" symbolId="globals" type="module"/>
-        <dataEntry label="globals/Rez" offset="150" parentId="globals" symbolId="Rez" type="module"/>
-        <dataEntry label="globals/MinimalistFaceView" offset="213" parentId="globals" symbolId="MinimalistFaceView" type="class"/>
-        <dataEntry label="globals/MinimalistFaceApp" offset="316" parentId="globals" symbolId="MinimalistFaceApp" type="class"/>
-        <dataEntry label="globals/BaseFaceView" offset="387" parentId="globals" symbolId="BaseFaceView" type="class"/>
-        <dataEntry label="globals/Rez/Drawables" offset="586" parentId="Rez" symbolId="Drawables" type="module"/>
-        <dataEntry label="globals/Rez/Layouts" offset="625" parentId="Rez" symbolId="Layouts" type="module"/>
-        <dataEntry label="globals/Rez/Fonts" offset="680" parentId="Rez" symbolId="Fonts" type="module"/>
-        <dataEntry label="globals/Rez/Strings" offset="735" parentId="Rez" symbolId="Strings" type="module"/>
+        <dataEntry label="globals" offset="63" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/Rez" offset="142" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/MinimalistFaceView" offset="197" parentId="globals" symbolId="MinimalistFaceView" type="class"/>
+        <dataEntry label="globals/MinimalistFaceApp" offset="300" parentId="globals" symbolId="MinimalistFaceApp" type="class"/>
+        <dataEntry label="globals/BaseFaceView" offset="371" parentId="globals" symbolId="BaseFaceView" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="570" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Layouts" offset="609" parentId="Rez" symbolId="Layouts" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="648" parentId="Rez" symbolId="Strings" type="module"/>
     </dataEntryOffsetMappings>
     <functions>
         <functionEntry accessMode="public" endPc="268435485" name="getApp" startPc="268435460">
@@ -355,9 +310,6 @@
             <documentation/>
         </functionEntry>
         <functionEntry accessMode="public" name="&lt;init&gt;" parent="Layouts">
-            <documentation/>
-        </functionEntry>
-        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Fonts">
             <documentation/>
         </functionEntry>
         <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
@@ -434,14 +386,6 @@
             <documentation/>
         </functionEntry>
         <functionEntry accessMode="public" endPc="268438643" name="WatchFace" parent="Layouts" startPc="268438090">
-            <param id="dc"/>
-            <documentation/>
-        </functionEntry>
-        <functionEntry accessMode="public" endPc="268439186" name="WatchFaceBrutalist" parent="Layouts" startPc="268438644">
-            <param id="dc"/>
-            <documentation/>
-        </functionEntry>
-        <functionEntry accessMode="public" endPc="268439563" name="WatchFaceMinimFace" parent="Layouts" startPc="268439187">
             <param id="dc"/>
             <documentation/>
         </functionEntry>
