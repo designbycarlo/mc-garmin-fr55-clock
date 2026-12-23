@@ -12,6 +12,10 @@ class MinimalistFaceView extends WatchUi.WatchFace {
 
     private const COLOR_BG = 0x000000;
     private var isSleeping = false; 
+    // Sized font variants for FR55
+    private var fontTime52 = null;
+    private var fontDate22 = null;  // Used for both Date and Battery (22pt)
+    private var fontHR12 = null;
 
     function initialize() {
         WatchFace.initialize();
@@ -20,6 +24,19 @@ class MinimalistFaceView extends WatchUi.WatchFace {
     // 1. Inflate and bind the XML layout resource tree structure
     function onLayout(dc as Dc) as Void {
         setLayout(Rez.Layouts.WatchFace(dc));
+        
+        // Load all sized MinimalHardFont variants
+        if (Rez has :Fonts) {
+            if (Rez.Fonts has :MinimalHardTime52) {
+                fontTime52 = WatchUi.loadResource(Rez.Fonts.MinimalHardTime52);
+            }
+            if (Rez.Fonts has :MinimalHardDate22) {
+                fontDate22 = WatchUi.loadResource(Rez.Fonts.MinimalHardDate22);
+            }
+            if (Rez.Fonts has :MinimalHardHR12) {
+                fontHR12 = WatchUi.loadResource(Rez.Fonts.MinimalHardHR12);
+            }
+        }
     }
 
     function onShow() as Void {}
@@ -73,16 +90,10 @@ class MinimalistFaceView extends WatchUi.WatchFace {
         else { dowCode = "SA"; }
         var dateStr = dowCode + "." + greg.month.format("%02d") + "." + greg.day.format("%02d") + "." + (greg.year % 100).format("%02d");
 
-        // Calculate Battery - 10% per period "."
+        // Calculate Battery - percentage format (e.g., "50%")
         var sysStats = System.getSystemStats();
         var batteryPct = sysStats.battery.toNumber();
-        var filledBars = Math.ceil(batteryPct / 10.0).toNumber();
-        if (filledBars < 0) { filledBars = 0; }
-        if (filledBars > 10) { filledBars = 10; }
-        var batStr = "";
-        for (var i = 0; i < filledBars; i++) {
-            batStr = batStr + ".";
-        }
+        var batStr = batteryPct.format("%d") + "%";
 
         // Calculate Heart Rate
         var info = Activity.getActivityInfo();
@@ -98,10 +109,50 @@ class MinimalistFaceView extends WatchUi.WatchFace {
         var batteryLabel = View.findDrawableById("Battery") as Text;
         var heartRateLabel = View.findDrawableById("HeartRate") as Text;
 
-        if (timeLabel != null) {    timeLabel.setText(timeStr); }
-        if (dateLabel != null) {    dateLabel.setText(dateStr); }
-        if (batteryLabel != null) { batteryLabel.setText(batStr); }
-        if (heartRateLabel != null) { heartRateLabel.setText(hrStr); }
+        // Apply sized fonts to layout labels
+        if (timeLabel != null) {
+            if (fontTime52 != null) {
+                timeLabel.setFont(fontTime52);
+            }
+            timeLabel.setText(timeStr); 
+        }
+        
+        if (dateLabel != null) {
+            if (fontDate22 != null) {
+                dateLabel.setFont(fontDate22);
+            }
+            dateLabel.setText(dateStr); 
+        }
+        
+        if (batteryLabel != null) {
+            if (fontDate22 != null) {
+                batteryLabel.setFont(fontDate22);  // Use 22pt font for battery too
+            }
+            batteryLabel.setText(batStr); 
+        }
+        
+        if (heartRateLabel != null) {
+            if (fontHR12 != null) {
+                heartRateLabel.setFont(fontHR12);
+            }
+            heartRateLabel.setText(hrStr); 
+        }
+        
+        // ALSO manually draw with sized fonts as fallback
+        // (Layout system may reset font from XML each frame)
+        if (fontTime52 != null) {
+            dc.setColor(0xFFFFFF, Graphics.COLOR_TRANSPARENT);
+            dc.drawText(dc.getWidth()/2, dc.getHeight() * 40 / 100, fontTime52, timeStr, Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
+        }
+        if (fontDate22 != null) {
+            dc.drawText(dc.getWidth()/2, dc.getHeight() * 62 / 100, fontDate22, dateStr, Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
+        }
+        if (fontDate22 != null) {
+            dc.drawText(dc.getWidth()/2, dc.getHeight() * 75 / 100, fontDate22, batStr, Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
+        }
+        if (fontHR12 != null) {
+            dc.drawText(dc.getWidth()/2, 195, fontHR12, hrStr, Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER);
+        }
 
         // ── EXECUTE LAYOUT RENDER ────────────────────────────
         // Calls parent framework to draw XML labels with specified alignments automatically

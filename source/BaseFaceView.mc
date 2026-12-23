@@ -37,6 +37,11 @@ class BaseFaceView extends WatchUi.WatchFace {
     function onLayout(dc as Dc) as Void {
         // Subclasses should call super.onLayout(dc) or implement their own
         // Typical: setLayout(Rez.Layouts.WatchFace(dc));
+        
+        // Load custom minimal hard font - Safe check
+        if (Rez has :Fonts && Rez.Fonts has :MinimalHardFont) {
+            timeLabel = WatchUi.loadResource(Rez.Fonts.MinimalHardFont);
+        }
     }
 
     function onShow() as Void {

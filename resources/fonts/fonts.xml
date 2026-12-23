@@ -1,2 +1,10 @@
 <resources>
+    <fonts>
+        <font id="BigFont" filename="GEIST_RND.fnt" />
+        <font id="MinimalHardFont" filename="MINIMALHARD.fnt" />
+        <!-- Sized variants for FR55 (208x208) -->
+        <font id="MinimalHardTime52" filename="MINIMALHARD_time_52.fnt" />
+        <font id="MinimalHardDate22" filename="MINIMALHARD_date_22.fnt" />
+        <font id="MinimalHardHR12" filename="MINIMALHARD_hr_12.fnt" />
+    </fonts>
 </resources>
