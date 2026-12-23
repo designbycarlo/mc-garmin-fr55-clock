@@ -1,10 +1,10 @@
 <resources>
     <layout id="WatchFace">
-        <label id="HoursAndMinutes" x="center" y="40%" font="Graphics.FONT_NUMBER_HOT" color="0xFFFFFF" justification="Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER" />
+        <label id="HoursAndMinutes" x="center" y="40%" font="GtekMinimalTime52" color="0xFFFFFF" justification="Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER" />
 
-        <label id="Date" x="center" y="62%" font="Graphics.FONT_MEDIUM" color="0xFFFFFF" justification="Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER" />
+        <label id="Date" x="center" y="62%" font="GtekMinimalDate22" color="0xFFFFFF" justification="Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER" />
         
-        <label id="Battery" x="center" y="75%" font="Graphics.FONT_SMALL" color="0xFFFFFF" justification="Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER" />
+        <label id="Battery" x="center" y="75%" font="GtekMinimalBattery16" color="0xFFFFFF" justification="Graphics.TEXT_JUSTIFY_CENTER | Graphics.TEXT_JUSTIFY_VCENTER" />
 
         <label id="HeartRate" x="center" y="195" font="Graphics.FONT_TINY" justification="Graphics.TEXT_JUSTIFY_CENTER" color="0xFFFFFF" />
 
